@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1" name="achp" description="Aleksa's and Halid's model.">
+  <customUserInfoDefinitions/>
+  <users>
+    <user userName="agency.manager">
+      <firstName>Jhon</firstName>
+      <jobTitle>Government Registration Manager</jobTitle>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="agency.primary">
+      <jobTitle>Codification Attorney</jobTitle>
+      <manager>User1</manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="agency.secondary">
+      <jobTitle>Secondary Attorney</jobTitle>
+      <manager>User1</manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="government.prime">
+      <jobTitle>Prime Minister</jobTitle>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="government.employee">
+      <jobTitle>Government Employee</jobTitle>
+      <manager>User4</manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+  </users>
+  <roles>
+    <role name="Member">
+      <displayName>Member</displayName>
+      <description>Generic Role that every User in the system has. All user separation (given permissions) is done with Groups and Subgroups.</description>
+    </role>
+  </roles>
+  <groups>
+    <group name="Agency">
+      <displayName>Agency</displayName>
+      <description></description>
+    </group>
+    <group name="Government">
+      <displayName>Government</displayName>
+    </group>
+    <group name="GovernmentRegistrationManager" parentPath="/Agency">
+      <displayName>Government Registration Manager</displayName>
+      <description>Reviews the initial Service Offer&#xD;
+Signs the Contract with the Government</description>
+    </group>
+    <group name="PrimeMinister" parentPath="/Government">
+      <displayName>Prime Minister</displayName>
+      <description>Signs the Contract with the Agency</description>
+    </group>
+    <group name="CodificationAttorney" parentPath="/Agency">
+      <displayName>Codification Attorney</displayName>
+      <description>Codifies a Law</description>
+    </group>
+    <group name="Employee" parentPath="/Government">
+      <displayName>Employee</displayName>
+      <description>Initiate a process for Government registration&#xD;
+Initiate a process for Law Codification</description>
+    </group>
+  </groups>
+  <memberships>
+    <membership>
+      <userName>agency.manager</userName>
+      <roleName>Member</roleName>
+      <groupName>GovernmentRegistrationManager</groupName>
+      <groupParentPath>/Agency</groupParentPath>
+    </membership>
+    <membership>
+      <userName>agency.primary</userName>
+      <roleName>Member</roleName>
+      <groupName>CodificationAttorney</groupName>
+      <groupParentPath>/Agency</groupParentPath>
+    </membership>
+    <membership>
+      <userName>agency.secondary</userName>
+      <roleName>Member</roleName>
+      <groupName>CodificationAttorney</groupName>
+      <groupParentPath>/Agency</groupParentPath>
+    </membership>
+    <membership>
+      <userName>government.prime</userName>
+      <roleName>Member</roleName>
+      <groupName>PrimeMinister</groupName>
+      <groupParentPath>/Government</groupParentPath>
+    </membership>
+    <membership>
+      <userName>government.employee</userName>
+      <roleName>Member</roleName>
+      <groupName>Employee</groupName>
+      <groupParentPath>/Government</groupParentPath>
+    </membership>
+  </memberships>
+</organization:Organization>
