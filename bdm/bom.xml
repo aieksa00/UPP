@@ -2,22 +2,21 @@
 <businessObjectModel xmlns="http://documentation.bonitasoft.com/bdm-xml-schema/1.0" modelVersion="1.0" productVersion="8.0.0">
     <businessObjects>
         <businessObject qualifiedName="rs.wepublishlaws.model.Contract">
-            <description>Da li da se ovde stavi provera da li je ugovor placen?&#13;
-Kako da dinamicki racunamo totalnu cenu ugovora?</description>
+            <description></description>
             <fields>
                 <field type="STRING" length="255" name="totalPrice" nullable="false" collection="false"/>
                 <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.ContractItem" fetchType="EAGER" name="contractItems" nullable="true" collection="true"/>
                 <field type="BOOLEAN" length="255" name="signedByGovernment" nullable="true" collection="false"/>
                 <field type="BOOLEAN" length="255" name="signedByAgency" nullable="true" collection="false"/>
                 <field type="BOOLEAN" length="255" name="isPayed" nullable="true" collection="false"/>
+                <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Government" fetchType="LAZY" name="government" nullable="true" collection="false"/>
             </fields>
             <uniqueConstraints/>
             <queries/>
             <indexes/>
         </businessObject>
         <businessObject qualifiedName="rs.wepublishlaws.model.ContractComment">
-            <description>Da li da bude agregacija ili kompozicija?&#13;
-Ili da se komentari cuvaju u listi Comments unutar samog ugovora (Contract)</description>
+            <description></description>
             <fields>
                 <field type="STRING" length="255" name="text" nullable="false" collection="false"/>
                 <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Contract" fetchType="LAZY" name="contract" nullable="false" collection="false"/>
@@ -31,6 +30,15 @@ Ili da se komentari cuvaju u listi Comments unutar samog ugovora (Contract)</des
                 <field type="STRING" length="255" name="name" nullable="false" collection="false"/>
                 <field type="DOUBLE" length="255" name="price" nullable="false" collection="false"/>
                 <field type="DOUBLE" length="255" name="yearlyPrice" nullable="false" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ContractTerminationForm">
+            <fields>
+                <field type="LONG" length="255" name="userId" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="terminationReason" nullable="false" collection="false"/>
             </fields>
             <uniqueConstraints/>
             <queries/>
@@ -61,8 +69,7 @@ scannedLaw -&gt; bi trebalo da bude slika .jpg/.png...</description>
                     <description></description>
                 </field>
                 <field type="STRING" length="255" name="codificationInstructions" nullable="true" collection="false"/>
-                <field type="BOOLEAN" length="255" name="isReviewedByAgency" nullable="true" collection="false"/>
-                <field type="BOOLEAN" length="255" name="isApprovedByGovernment" nullable="true" collection="false"/>
+                <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Government" fetchType="LAZY" name="government" nullable="false" collection="false"/>
             </fields>
             <uniqueConstraints/>
             <queries/>
@@ -96,7 +103,7 @@ scannedLaw -&gt; bi trebalo da bude slika .jpg/.png...</description>
             <indexes/>
         </businessObject>
         <businessObject qualifiedName="rs.wepublishlaws.model.ServiceOffer">
-            <description>Da li nekako povezati vladu sa ponudom?</description>
+            <description></description>
             <fields>
                 <field type="DOUBLE" length="255" name="totalPrice" nullable="true" collection="false"/>
                 <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.ServiceOfferItem" fetchType="EAGER" name="serviceOfferItems" nullable="true" collection="true"/>

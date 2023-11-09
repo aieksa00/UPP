@@ -12,7 +12,7 @@
     </user>
     <user userName="agency.primary">
       <jobTitle>Codification Attorney</jobTitle>
-      <manager>User1</manager>
+      <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
@@ -20,7 +20,7 @@
     </user>
     <user userName="agency.secondary">
       <jobTitle>Secondary Attorney</jobTitle>
-      <manager>User1</manager>
+      <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
@@ -35,7 +35,14 @@
     </user>
     <user userName="government.employee">
       <jobTitle>Government Employee</jobTitle>
-      <manager>User4</manager>
+      <manager>government.prime</manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="agency.emloyee">
+      <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
@@ -74,6 +81,9 @@ Signs the Contract with the Government</description>
       <description>Initiate a process for Government registration&#xD;
 Initiate a process for Law Codification</description>
     </group>
+    <group name="Employee" parentPath="/Agency">
+      <displayName>Employee</displayName>
+    </group>
   </groups>
   <memberships>
     <membership>
@@ -105,6 +115,12 @@ Initiate a process for Law Codification</description>
       <roleName>Member</roleName>
       <groupName>Employee</groupName>
       <groupParentPath>/Government</groupParentPath>
+    </membership>
+    <membership>
+      <userName>agency.emloyee</userName>
+      <roleName>Member</roleName>
+      <groupName>Employee</groupName>
+      <groupParentPath>/Agency</groupParentPath>
     </membership>
   </memberships>
 </organization:Organization>
