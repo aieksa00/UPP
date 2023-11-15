@@ -83,6 +83,7 @@ Initiate a process for Law Codification</description>
     </group>
     <group name="Employee" parentPath="/Agency">
       <displayName>Employee</displayName>
+      <description>Registers new Governments</description>
     </group>
   </groups>
   <memberships>
