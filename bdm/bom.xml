@@ -10,6 +10,7 @@
                 <field type="BOOLEAN" length="255" name="signedByAgency" nullable="true" collection="false"/>
                 <field type="BOOLEAN" length="255" name="isPayed" nullable="true" collection="false"/>
                 <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Government" fetchType="LAZY" name="government" nullable="true" collection="false"/>
+                <field type="BOOLEAN" length="255" name="isApprovedByGovernment" nullable="true" collection="false"/>
             </fields>
             <uniqueConstraints/>
             <queries/>
