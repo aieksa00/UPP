@@ -65,8 +65,8 @@
             <inputs xmi:type="process:ContractInput" xmi:id="_O6_U4JBwEe6zLYrBZH05Sw" name="approve" type="BOOLEAN">
               <mapping xmi:type="process:ContractInputMapping" xmi:id="_O6_U4ZBwEe6zLYrBZH05Sw"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_htG5oJB8Ee6zLYrBZH05Sw" name="govReportFormInput" type="COMPLEX" dataReference="govReportForm" createMode="false">
-              <inputs xmi:type="process:ContractInput" xmi:id="_htG5oZB8Ee6zLYrBZH05Sw" name="terminationReason" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_AwMrUJCKEe6zLYrBZH05Sw" name="govReportFormInput" type="COMPLEX" dataReference="govReportForm">
+              <inputs xmi:type="process:ContractInput" xmi:id="_AwMrUZCKEe6zLYrBZH05Sw" name="terminationReason"/>
             </inputs>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_bDEsq4-iEe6hUZWolPIO4A" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -147,6 +147,17 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_IR8v8o-iEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_IR8v8Y-iEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_IR8v84-iEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_HP9kEpCKEe6zLYrBZH05Sw">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_HP9kE5CKEe6zLYrBZH05Sw" name="agencyReportForm" content="agencyReportForm" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ContractTerminationForm">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_HP9kFJCKEe6zLYrBZH05Sw" name="agencyReportForm" dataType="_16xZ84-gEe6hUZWolPIO4A" className="rs.wepublishlaws.model.ContractTerminationForm"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_HP9kFZCKEe6zLYrBZH05Sw" name="agencyReportFormInput.terminationReason" content="agencyReportFormInput?.terminationReason" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_HP9kFpCKEe6zLYrBZH05Sw" name="agencyReportFormInput" type="COMPLEX"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_HP9kF5CKEe6zLYrBZH05Sw" type="JAVA_METHOD" expression="setTerminationReason">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_IR9XAI-iEe6hUZWolPIO4A" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_IR9XAY-iEe6hUZWolPIO4A" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
           <cardinalityExpression xmi:type="expression:Expression" xmi:id="_IR9XAo-iEe6hUZWolPIO4A" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -156,8 +167,8 @@
             <targetForm xmi:type="expression:Expression" xmi:id="_IR9XB4-iEe6hUZWolPIO4A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_IR9XBY-iEe6hUZWolPIO4A">
-            <inputs xmi:type="process:ContractInput" xmi:id="_I4HzgJBwEe6zLYrBZH05Sw" name="agencyReportFormInput" type="COMPLEX" dataReference="agencyReportForm">
-              <inputs xmi:type="process:ContractInput" xmi:id="_I4HzgZBwEe6zLYrBZH05Sw" name="terminationReason"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_HP9kEJCKEe6zLYrBZH05Sw" name="agencyReportFormInput" type="COMPLEX" dataReference="agencyReportForm">
+              <inputs xmi:type="process:ContractInput" xmi:id="_HP9kEZCKEe6zLYrBZH05Sw" name="terminationReason"/>
             </inputs>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_IR9XCI-iEe6hUZWolPIO4A" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>

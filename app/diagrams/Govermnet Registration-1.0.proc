@@ -97,13 +97,6 @@
           <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lEI4DEe6oJNYCkEJN7w">
             <targetForm xmi:type="expression:Expression" xmi:id="_cOAIYI7WEe6Zct0Q5EMB3g" name="registerGovernmentForm" content="479bb730-c87b-4d33-9bc1-7dcf01ed556a" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
-          <filters xmi:type="process:ActorFilter" xmi:id="_F0db8JB1Ee6idrAe4Z9Fcw" name="GovernmentEmployeeInitiator" definitionId="bonita-actorfilter-initiator" definitionVersion="1.0">
-            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_F0eDAJB1Ee6idrAe4Z9Fcw" definitionId="bonita-actorfilter-initiator" version="1.0">
-              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_F0eDAZB1Ee6idrAe4Z9Fcw" key="autoAssign">
-                <expression xmi:type="expression:Expression" xmi:id="_F0eDApB1Ee6idrAe4Z9Fcw" name="true" content="true" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-              </parameters>
-            </configuration>
-          </filters>
           <contract xmi:type="process:Contract" xmi:id="_pI1lEo4DEe6oJNYCkEJN7w">
             <inputs xmi:type="process:ContractInput" xmi:id="_kXCfYJBzEe6idrAe4Z9Fcw" name="governmentInput" type="COMPLEX" dataReference="government">
               <inputs xmi:type="process:ContractInput" xmi:id="_kXCfYZBzEe6idrAe4Z9Fcw" name="administrationName"/>
@@ -217,7 +210,7 @@
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_x96HU47SEe6Zct0Q5EMB3g">
             <leftOperand xmi:type="expression:Expression" xmi:id="_x96HVI7SEe6Zct0Q5EMB3g" name="contract" content="contract" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Contract">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_x96HVY7SEe6Zct0Q5EMB3g" name="contract" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Contract"/>
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_OAeZIJCLEe6zLYrBZH05Sw" name="contract" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Contract"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_x96HVo7SEe6Zct0Q5EMB3g" name="contractInput.isApprovedByGovernment" content="contractInput?.isApprovedByGovernment" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_x96HV47SEe6Zct0Q5EMB3g" name="contractInput" type="COMPLEX" createMode="false"/>
@@ -232,7 +225,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_v-giqI7PEe6Zct0Q5EMB3g" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_v-gip47PEe6Zct0Q5EMB3g" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_37CUWY7PEe6Zct0Q5EMB3g">
-            <targetForm xmi:type="expression:Expression" xmi:id="_0641sI7SEe6Zct0Q5EMB3g" name="approveContractForm" content="37cceb48-c029-40b5-b021-8c485e7dc3e8" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_0641sI7SEe6Zct0Q5EMB3g" name="createContractForm" content="7f637b72-9e4e-4057-a0b6-d9e30e83f520" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_37CUWI7PEe6Zct0Q5EMB3g">
             <inputs xmi:type="process:ContractInput" xmi:id="_x96HMI7SEe6Zct0Q5EMB3g" name="contractInput" type="COMPLEX" dataReference="contract" createMode="false">
@@ -872,7 +865,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_9dqC6I4gEe6oJNYCkEJN7w" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_9dqC544gEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="__C2v2ZB1Ee6idrAe4Z9Fcw">
-            <targetForm xmi:type="expression:Expression" xmi:id="__C2v2pB1Ee6idrAe4Z9Fcw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="__C2v2pB1Ee6idrAe4Z9Fcw" name="approveContractForm" content="37cceb48-c029-40b5-b021-8c485e7dc3e8" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="__C2v2JB1Ee6idrAe4Z9Fcw"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="__C2v25B1Ee6idrAe4Z9Fcw" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -1042,8 +1035,8 @@
       <data xmi:type="process:Data" xmi:id="_I1EJYJB5Ee6idrAe4Z9Fcw" name="governmentEmail" dataType="_pI2MJ44DEe6oJNYCkEJN7w">
         <defaultValue xmi:type="expression:Expression" xmi:id="_I1EJYZB5Ee6idrAe4Z9Fcw" content=""/>
       </data>
-      <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w">
-        <targetForm xmi:type="expression:Expression" xmi:id="_FgTc8I4cEe6oJNYCkEJN7w" name="registerGovernmentForm" content="479bb730-c87b-4d33-9bc1-7dcf01ed556a" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w" type="NONE">
+        <targetForm xmi:type="expression:Expression" xmi:id="_xdPzwJCLEe6zLYrBZH05Sw" name="registerGovernmentForm" content="479bb730-c87b-4d33-9bc1-7dcf01ed556a" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_pI1lFo4DEe6oJNYCkEJN7w">
         <targetForm xmi:type="expression:Expression" xmi:id="_pI1lF44DEe6oJNYCkEJN7w" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -1156,7 +1149,7 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_LJd_gZB6Ee6idrAe4Z9Fcw"/>
         <condition xmi:type="expression:Expression" xmi:id="_LJd_gpB6Ee6idrAe4Z9Fcw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <actors xmi:type="process:Actor" xmi:id="_tmsY8I4aEe6oJNYCkEJN7w" name="Government Employee" initiator="true"/>
+      <actors xmi:type="process:Actor" xmi:id="_tmsY8I4aEe6oJNYCkEJN7w" name="Government Employee"/>
       <actors xmi:type="process:Actor" xmi:id="_9zfXsI4aEe6oJNYCkEJN7w" name="Agency Employee"/>
       <actors xmi:type="process:Actor" xmi:id="_41BD0I4gEe6oJNYCkEJN7w" name="Agency Manager"/>
       <actors xmi:type="process:Actor" xmi:id="_jbIvYI7UEe6Zct0Q5EMB3g" name="Prime Minister"/>
@@ -1334,7 +1327,7 @@
             </children>
             <children xmi:type="notation:Shape" xmi:id="__C2v3JB1Ee6idrAe4Z9Fcw" type="3005" element="__C2IwJB1Ee6idrAe4Z9Fcw" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="__C3W4ZB1Ee6idrAe4Z9Fcw" type="5005"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__C3W4JB1Ee6idrAe4Z9Fcw" x="639" y="98" width="120" height="60"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__C3W4JB1Ee6idrAe4Z9Fcw" x="639" y="98" width="146" height="73"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_zc6WsY4gEe6oJNYCkEJN7w"/>
