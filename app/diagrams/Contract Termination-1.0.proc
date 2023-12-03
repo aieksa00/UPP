@@ -868,7 +868,7 @@
               <children xmi:type="notation:DecorationNode" xmi:id="_i_RqAI-pEe6hUZWolPIO4A" type="5028">
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_i_SREI-pEe6hUZWolPIO4A" y="5"/>
               </children>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_i_RC8Y-pEe6hUZWolPIO4A" x="1400" y="18"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_i_RC8Y-pEe6hUZWolPIO4A" x="1400" y="10"/>
             </children>
             <children xmi:type="notation:Shape" xmi:id="_ev6Xg4-yEe6QmIT47ofapg" type="3012" element="_ev4iUI-yEe6QmIT47ofapg" fontName="Segoe UI">
               <children xmi:type="notation:DecorationNode" xmi:id="_ev6XhY-yEe6QmIT47ofapg" type="5029">
