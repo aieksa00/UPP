@@ -2,19 +2,131 @@
   "id" : "registerGovernmentForm",
   "name" : "registerGovernmentForm",
   "type" : "form",
-  "uuid" : "479bb730-c87b-4d33-9bc1-7dcf01ed556a",
+  "uuid" : "057d84b3-8501-4529-a4ae-424d6a252852",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1701196318388,
+  "lastUpdate" : 1701625984391,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
+    [
+      {
+        "type" : "container",
+        "dimension" : {
+          "xs" : 12
+        },
+        "propertyValues" : { },
+        "reference" : "b8d83571-d07e-420c-8741-909640a72328",
+        "hasValidationError" : false,
+        "id" : "pbContainer",
+        "rows" : [
+          [
+            {
+              "type" : "component",
+              "dimension" : {
+                "md" : 12,
+                "sm" : 12,
+                "xs" : 12,
+                "lg" : 12
+              },
+              "propertyValues" : {
+                "hidden" : {
+                  "type" : "constant",
+                  "value" : false
+                },
+                "level" : {
+                  "type" : "constant",
+                  "value" : "Level 1"
+                },
+                "cssClasses" : {
+                  "type" : "constant",
+                  "value" : ""
+                },
+                "text" : {
+                  "type" : "interpolation",
+                  "value" : "{{ task.displayName }}"
+                },
+                "alignment" : {
+                  "type" : "constant",
+                  "value" : "center"
+                },
+                "dimension" : {
+                  "type" : "constant",
+                  "value" : 12
+                }
+              },
+              "reference" : "42a40c92-b162-43ca-ba5a-e38b6c5eb31e",
+              "hasValidationError" : false,
+              "id" : "pbTitle",
+              "description" : ""
+            }
+          ],
+          [
+            {
+              "type" : "component",
+              "dimension" : {
+                "md" : 12,
+                "sm" : 12,
+                "xs" : 12,
+                "lg" : 12
+              },
+              "propertyValues" : {
+                "allowHtml" : {
+                  "type" : "constant",
+                  "value" : true
+                },
+                "labelHidden" : {
+                  "type" : "constant",
+                  "value" : true
+                },
+                "hidden" : {
+                  "type" : "constant",
+                  "value" : false
+                },
+                "cssClasses" : {
+                  "type" : "constant",
+                  "value" : ""
+                },
+                "label" : {
+                  "type" : "interpolation"
+                },
+                "text" : {
+                  "type" : "interpolation",
+                  "value" : "{{ task.displayDescription }}"
+                },
+                "alignment" : {
+                  "type" : "constant",
+                  "value" : "left"
+                },
+                "dimension" : {
+                  "type" : "constant",
+                  "value" : 12
+                }
+              },
+              "reference" : "b7180b27-8727-43d7-a416-5f1864430993",
+              "hasValidationError" : false,
+              "id" : "pbText",
+              "description" : ""
+            }
+          ]
+        ]
+      }
+    ],
     [
       {
         "type" : "formContainer",
         "dimension" : {
           "xs" : 12
         },
-        "propertyValues" : { },
-        "reference" : "a703a89d-1a60-4586-9edc-bf74812222e9",
+        "propertyValues" : {
+          "cssClasses" : {
+            "type" : "constant",
+            "value" : ""
+          },
+          "hidden" : {
+            "type" : "constant",
+            "value" : false
+          }
+        },
+        "reference" : "ca829177-851b-4a9c-ad28-99bb791f3a76",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -23,7 +135,7 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "469a05b3-d4b7-42ea-934e-c1e6f2acf73f",
+          "reference" : "3a953fba-d6d2-44b5-80eb-5a02e5145075",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
@@ -51,7 +163,7 @@
                   },
                   "text" : {
                     "type" : "interpolation",
-                    "value" : "Government"
+                    "value" : "Government Information"
                   },
                   "alignment" : {
                     "type" : "constant",
@@ -60,9 +172,13 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
                   }
                 },
-                "reference" : "7a0b3886-81c7-4e63-a833-cd4492785197",
+                "reference" : "07076023-5c3e-4695-857b-db6884034adb",
                 "hasValidationError" : false,
                 "id" : "pbTitle",
                 "description" : ""
@@ -94,7 +210,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "2d054175-9f9e-4141-ae91-72297bec272e",
+                "reference" : "c10fe9eb-807c-47bd-ab1f-c9447d6ad52f",
                 "hasValidationError" : false,
                 "id" : "pbContainer",
                 "rows" : [
@@ -156,7 +272,7 @@
                           "value" : true
                         }
                       },
-                      "reference" : "9611b2b8-514a-4eb4-9d5b-8706907c4182",
+                      "reference" : "2858457a-1164-4249-8246-fa2217d4682b",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
@@ -172,27 +288,27 @@
                         "lg" : 12
                       },
                       "propertyValues" : {
-                        "labelHidden" : {
+                        "cssClasses" : {
                           "type" : "constant",
-                          "value" : false
+                          "value" : ""
                         },
                         "hidden" : {
                           "type" : "constant",
                           "value" : false
                         },
-                        "labelPosition" : {
+                        "disabled" : {
                           "type" : "constant",
-                          "value" : "top"
+                          "value" : false
                         },
-                        "cssClasses" : {
+                        "required" : {
                           "type" : "constant",
-                          "value" : ""
+                          "value" : true
                         },
-                        "labelWidth" : {
+                        "allowHTML" : {
                           "type" : "constant",
-                          "value" : 1
+                          "value" : false
                         },
-                        "readOnly" : {
+                        "labelHidden" : {
                           "type" : "constant",
                           "value" : false
                         },
@@ -200,30 +316,40 @@
                           "type" : "interpolation",
                           "value" : "Administration Level"
                         },
+                        "labelPosition" : {
+                          "type" : "constant",
+                          "value" : "top"
+                        },
+                        "labelWidth" : {
+                          "type" : "constant",
+                          "value" : 1
+                        },
                         "placeholder" : {
+                          "type" : "interpolation"
+                        },
+                        "availableValues" : {
+                          "type" : "constant",
+                          "value" : [
+                            "Opštinska",
+                            "Pokrajinska",
+                            "Gradska",
+                            "Državna"
+                          ]
+                        },
+                        "displayedKey" : {
                           "type" : "constant"
                         },
-                        "type" : {
-                          "type" : "constant",
-                          "value" : "text"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
+                        "returnedKey" : {
+                          "type" : "constant"
                         },
                         "value" : {
                           "type" : "variable",
                           "value" : "formInput.governmentInput.administrationLevel"
-                        },
-                        "required" : {
-                          "type" : "constant",
-                          "value" : true
                         }
                       },
-                      "reference" : "e55ad372-1290-4295-b25f-213bc7092eaa",
+                      "reference" : "824c7750-cb53-40c7-8942-bb5a92441254",
                       "hasValidationError" : false,
-                      "id" : "pbInput",
-                      "description" : ""
+                      "id" : "pbSelect"
                     }
                   ],
                   [
@@ -284,7 +410,7 @@
                           "value" : true
                         }
                       },
-                      "reference" : "ef3727e0-28b7-4340-9a3f-7f9fcf2d3653",
+                      "reference" : "9c52d3dc-2525-4d94-82d2-14ef414e593d",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
@@ -346,9 +472,35 @@
                         "required" : {
                           "type" : "constant",
                           "value" : true
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "minLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "maxLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "debounce" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "min" : {
+                          "type" : "constant"
+                        },
+                        "max" : {
+                          "type" : "constant"
+                        },
+                        "step" : {
+                          "type" : "constant",
+                          "value" : 1
                         }
                       },
-                      "reference" : "25370781-c615-4024-a5a5-7d86134fa1e8",
+                      "reference" : "b711a5cb-0530-4b0e-8427-bb23faf54439",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
@@ -410,9 +562,35 @@
                         "required" : {
                           "type" : "constant",
                           "value" : true
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "minLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "maxLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "debounce" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "min" : {
+                          "type" : "constant"
+                        },
+                        "max" : {
+                          "type" : "constant"
+                        },
+                        "step" : {
+                          "type" : "constant",
+                          "value" : 1
                         }
                       },
-                      "reference" : "d8a701af-11ce-41d5-bb3e-5f9f5c651749",
+                      "reference" : "35c9fb33-1083-4410-96bb-a3b932c0816b",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
@@ -446,7 +624,7 @@
                         },
                         "label" : {
                           "type" : "interpolation",
-                          "value" : "Must Review Laws"
+                          "value" : "Must Review Laws Before Codification"
                         },
                         "dimension" : {
                           "type" : "constant",
@@ -455,15 +633,113 @@
                         "value" : {
                           "type" : "variable",
                           "value" : "formInput.governmentInput.mustReviewLaws"
+                        },
+                        "required" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
                         }
                       },
-                      "reference" : "a1454243-94bd-4b8f-906d-011984e7e8be",
+                      "reference" : "3b4a9cb8-6e7b-4396-a9c0-aacb9d400cca",
                       "hasValidationError" : false,
                       "id" : "pbCheckbox",
                       "description" : ""
                     }
                   ]
                 ]
+              }
+            ],
+            [
+              {
+                "type" : "component",
+                "dimension" : {
+                  "md" : 12,
+                  "sm" : 12,
+                  "xs" : 12,
+                  "lg" : 12
+                },
+                "propertyValues" : {
+                  "labelHidden" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "hidden" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "labelPosition" : {
+                    "type" : "constant",
+                    "value" : "top"
+                  },
+                  "cssClasses" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "labelWidth" : {
+                    "type" : "constant",
+                    "value" : 1
+                  },
+                  "readOnly" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "label" : {
+                    "type" : "interpolation",
+                    "value" : "Government Email Input"
+                  },
+                  "placeholder" : {
+                    "type" : "constant"
+                  },
+                  "type" : {
+                    "type" : "constant",
+                    "value" : "email"
+                  },
+                  "dimension" : {
+                    "type" : "constant",
+                    "value" : 12
+                  },
+                  "value" : {
+                    "type" : "variable",
+                    "value" : "formInput.governmentEmailInput"
+                  },
+                  "required" : {
+                    "type" : "constant",
+                    "value" : true
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "minLength" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "maxLength" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "debounce" : {
+                    "type" : "constant",
+                    "value" : 0
+                  },
+                  "min" : {
+                    "type" : "constant"
+                  },
+                  "max" : {
+                    "type" : "constant"
+                  },
+                  "step" : {
+                    "type" : "constant",
+                    "value" : 1
+                  }
+                },
+                "reference" : "ebc4c51f-5e83-4552-85f9-7ee25b4efbb1",
+                "hasValidationError" : false,
+                "id" : "pbInput",
+                "description" : ""
               }
             ],
             [
@@ -520,7 +796,7 @@
                   },
                   "action" : {
                     "type" : "constant",
-                    "value" : "Start process"
+                    "value" : "Submit task"
                   },
                   "collectionToModify" : {
                     "type" : "variable"
@@ -541,7 +817,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "98798043-6f78-46bb-a0f0-a9468e7922ce",
+                "reference" : "bb6bd333-065e-45e2-bbc9-fb2c82f6d907",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -593,7 +869,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "81512a4c-641d-4736-b975-b08b9f88a63c",
+                "reference" : "cb444f73-ca17-47c9-8888-55d59b4e3630",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -605,6 +881,13 @@
     ]
   ],
   "variables" : {
+    "task" : {
+      "type" : "url",
+      "value" : [
+        "../API/bpm/userTask/{{taskId}}"
+      ],
+      "exposed" : false
+    },
     "formInput" : {
       "type" : "json",
       "value" : [
@@ -616,7 +899,8 @@
         "    \"postalCode\" : \"\",\r",
         "    \"numberOfUsers\" : 0,\r",
         "    \"mustReviewLaws\" : false\r",
-        "  }\r",
+        "  },\r",
+        "  \"governmentEmailInput\" : \"\"\r",
         "}"
       ],
       "exposed" : false
@@ -640,22 +924,37 @@
       "type" : "expression",
       "value" : [
         "return {",
-        "\tgovernmentInput: $data.formInput.governmentInput",
+        "\tgovernmentInput: $data.formInput.governmentInput,",
+        "\tgovernmentEmailInput: $data.formInput.governmentEmailInput",
         "}"
+      ],
+      "exposed" : false
+    },
+    "context" : {
+      "type" : "url",
+      "value" : [
+        "../API/bpm/userTask/{{taskId}}/context"
+      ],
+      "exposed" : false
+    },
+    "taskId" : {
+      "type" : "urlparameter",
+      "value" : [
+        "id"
       ],
       "exposed" : false
     }
   },
   "assets" : [
     {
-      "id" : "bf42c2fc-bfca-4ab7-b8ea-8e9274c0ac06",
+      "id" : "abb3d18d-f5d1-4767-b1a5-788ba4b2194b",
       "name" : "localization.json",
       "type" : "json",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "30fbbc9b-7d1d-4b8c-b375-f4e99fcb3386",
+      "id" : "d6fcfecd-9c63-4b09-bb55-62c9aea242e3",
       "name" : "style.css",
       "type" : "css",
       "order" : 0,

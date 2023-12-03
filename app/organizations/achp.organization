@@ -3,7 +3,8 @@
   <customUserInfoDefinitions/>
   <users>
     <user userName="agency.manager">
-      <firstName>Jhon</firstName>
+      <firstName>Agency</firstName>
+      <lastName>Manager</lastName>
       <jobTitle>Government Registration Manager</jobTitle>
       <personalData/>
       <professionalData/>
@@ -11,6 +12,8 @@
       <customUserInfoValues/>
     </user>
     <user userName="agency.primary">
+      <firstName>Agency</firstName>
+      <lastName>P Attorney</lastName>
       <jobTitle>Codification Attorney</jobTitle>
       <manager>agency.manager</manager>
       <personalData/>
@@ -19,6 +22,8 @@
       <customUserInfoValues/>
     </user>
     <user userName="agency.secondary">
+      <firstName>Agency</firstName>
+      <lastName>S Attorney</lastName>
       <jobTitle>Secondary Attorney</jobTitle>
       <manager>agency.manager</manager>
       <personalData/>
@@ -27,6 +32,8 @@
       <customUserInfoValues/>
     </user>
     <user userName="government.prime">
+      <firstName>Government</firstName>
+      <lastName>Minister</lastName>
       <jobTitle>Prime Minister</jobTitle>
       <personalData/>
       <professionalData/>
@@ -34,6 +41,8 @@
       <customUserInfoValues/>
     </user>
     <user userName="government.employee">
+      <firstName>Government</firstName>
+      <lastName>Employee</lastName>
       <jobTitle>Government Employee</jobTitle>
       <manager>government.prime</manager>
       <personalData/>
@@ -42,6 +51,8 @@
       <customUserInfoValues/>
     </user>
     <user userName="agency.emloyee">
+      <firstName>Agency</firstName>
+      <lastName>Employee</lastName>
       <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>

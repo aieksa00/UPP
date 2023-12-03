@@ -110,6 +110,11 @@
       <artifactId>bonita-connector-rest</artifactId>
       <version>1.3.2</version>
     </dependency>
+    <dependency>
+      <groupId>org.bonitasoft.actorfilter</groupId>
+      <artifactId>bonita-actorfilter-same-task-user</artifactId>
+      <version>1.0.0</version>
+    </dependency>
   </dependencies>
   <build>
     <plugins>
