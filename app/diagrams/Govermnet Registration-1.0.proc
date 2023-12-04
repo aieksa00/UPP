@@ -1014,8 +1014,8 @@
       <data xmi:type="process:Data" xmi:id="_I1EJYJB5Ee6idrAe4Z9Fcw" name="governmentEmail" dataType="_pI2MJ44DEe6oJNYCkEJN7w">
         <defaultValue xmi:type="expression:Expression" xmi:id="_I1EJYZB5Ee6idrAe4Z9Fcw" content=""/>
       </data>
-      <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w" type="NONE">
-        <targetForm xmi:type="expression:Expression" xmi:id="_xdPzwJCLEe6zLYrBZH05Sw" name="registerGovernmentForm" content="479bb730-c87b-4d33-9bc1-7dcf01ed556a" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w">
+        <targetForm xmi:type="expression:Expression" xmi:id="_xdPzwJCLEe6zLYrBZH05Sw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_pI1lFo4DEe6oJNYCkEJN7w">
         <targetForm xmi:type="expression:Expression" xmi:id="_pI1lF44DEe6oJNYCkEJN7w" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>

@@ -126,13 +126,13 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_i_Qb4I-pEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_i_Qb4o-pEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:StartMessageEvent" xmi:id="_ev4iUI-yEe6QmIT47ofapg" name="Start1" outgoing="_u8p7oI-hEe6hUZWolPIO4A">
+        <elements xmi:type="process:StartMessageEvent" xmi:id="_ev4iUI-yEe6QmIT47ofapg" name="Start1" outgoing="_u8p7oI-hEe6hUZWolPIO4A" event="">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_rnDRwY-hEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_rnDRwI-hEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_rnDRwo-hEe6hUZWolPIO4A" name="" content="" returnTypeFixed="true"/>
           <messageContent xmi:type="expression:Operation" xmi:id="_RFoxEJB8Ee6zLYrBZH05Sw">
             <leftOperand xmi:type="expression:Expression" xmi:id="_RFsbcZB8Ee6zLYrBZH05Sw"/>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_RFsbcJB8Ee6zLYrBZH05Sw" content=""/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_RFsbcJB8Ee6zLYrBZH05Sw" name="Start contract termination" content="Start contract termination" type="MESSAGE_ID_TYPE"/>
             <operator xmi:type="expression:Operator" xmi:id="_RFoxEZB8Ee6zLYrBZH05Sw" type="ASSIGNMENT"/>
           </messageContent>
         </elements>
@@ -781,7 +781,7 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_WSjIkZCBEe6zLYrBZH05Sw"/>
         <condition xmi:type="expression:Expression" xmi:id="_WSjIkpCBEe6zLYrBZH05Sw" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <actors xmi:type="process:Actor" xmi:id="_16xZ2o-gEe6hUZWolPIO4A" documentation="Governemnt with contract" name="Government" initiator="true"/>
+      <actors xmi:type="process:Actor" xmi:id="_16xZ2o-gEe6hUZWolPIO4A" documentation="Governemnt with contract" name="Government"/>
       <actors xmi:type="process:Actor" xmi:id="_4082cI-hEe6hUZWolPIO4A" documentation="Agency for law codification" name="Agency"/>
       <contract xmi:type="process:Contract" xmi:id="_16xZ24-gEe6hUZWolPIO4A"/>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_16xZ3I-gEe6hUZWolPIO4A">
