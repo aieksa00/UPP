@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1" name="achp" description="Aleksa's and Halid's model.">
-  <customUserInfoDefinitions/>
+  <customUserInfoDefinitions>
+    <customUserInfoDefinition>
+      <name>Information1</name>
+      <description></description>
+    </customUserInfoDefinition>
+  </customUserInfoDefinitions>
   <users>
     <user userName="agency.manager">
       <firstName>Agency</firstName>
@@ -9,19 +14,29 @@
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
-    <user userName="agency.primary">
+    <user userName="11">
       <firstName>Agency</firstName>
       <lastName>P Attorney</lastName>
       <jobTitle>Codification Attorney</jobTitle>
       <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>
-      <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <password encrypted="false">1</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
-    <user userName="agency.secondary">
+    <user userName="12">
       <firstName>Agency</firstName>
       <lastName>S Attorney</lastName>
       <jobTitle>Secondary Attorney</jobTitle>
@@ -29,7 +44,12 @@
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
     <user userName="government.prime">
       <firstName>Government</firstName>
@@ -38,17 +58,27 @@
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
-    <user userName="government.employee">
+    <user userName="21">
       <firstName>Government</firstName>
       <lastName>Employee</lastName>
       <jobTitle>Government Employee</jobTitle>
       <manager>government.prime</manager>
       <personalData/>
       <professionalData/>
-      <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <password encrypted="false">1</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
     <user userName="agency.emloyee">
       <firstName>Agency</firstName>
@@ -57,7 +87,12 @@
       <personalData/>
       <professionalData/>
       <password encrypted="false">bpm</password>
-      <customUserInfoValues/>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
     </user>
   </users>
   <roles>
@@ -105,13 +140,13 @@ Initiate a process for Law Codification</description>
       <groupParentPath>/Agency</groupParentPath>
     </membership>
     <membership>
-      <userName>agency.primary</userName>
+      <userName>11</userName>
       <roleName>Member</roleName>
       <groupName>CodificationAttorney</groupName>
       <groupParentPath>/Agency</groupParentPath>
     </membership>
     <membership>
-      <userName>agency.secondary</userName>
+      <userName>12</userName>
       <roleName>Member</roleName>
       <groupName>CodificationAttorney</groupName>
       <groupParentPath>/Agency</groupParentPath>
@@ -123,7 +158,7 @@ Initiate a process for Law Codification</description>
       <groupParentPath>/Government</groupParentPath>
     </membership>
     <membership>
-      <userName>government.employee</userName>
+      <userName>21</userName>
       <roleName>Member</roleName>
       <groupName>Employee</groupName>
       <groupParentPath>/Government</groupParentPath>
