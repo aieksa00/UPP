@@ -3610,7 +3610,7 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_F0i_RKlSEe6t1s4qUd1LeA" y="-10"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_F0i_QalSEe6t1s4qUd1LeA" fontName="Segoe UI"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F0i_QqlSEe6t1s4qUd1LeA" points="[-3, -4, -304, -342]$[306, -4, 5, -342]$[306, 332, 5, -6]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F0i_QqlSEe6t1s4qUd1LeA" points="[0, -7, -301, -345]$[306, -7, 5, -345]$[306, 332, 5, -6]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F0jmUKlSEe6t1s4qUd1LeA" id="(1.0,0.6511627906976745)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F0jmUalSEe6t1s4qUd1LeA" id="(0.5547945205479452,0.08333333333333333)"/>
     </edges>
