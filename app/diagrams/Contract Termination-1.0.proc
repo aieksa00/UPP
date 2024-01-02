@@ -738,10 +738,10 @@
           <referencedElements xmi:type="process:Data" xmi:id="_73fj4JBxEe6zLYrBZH05Sw" name="governmentReportApprovalStatus" dataType="_16xZ64-gEe6hUZWolPIO4A"/>
         </condition>
       </connections>
-      <connections xmi:type="process:SequenceFlow" xmi:id="_xd4hMJBwEe6zLYrBZH05Sw" name="Government Rejected" target="_7NwM4JB9Ee6zLYrBZH05Sw" source="_v9wLMJBwEe6zLYrBZH05Sw" isDefault="true">
+      <connections xmi:type="process:SequenceFlow" xmi:id="_xd4hMJBwEe6zLYrBZH05Sw" name="Government Rejected" target="_7NwM4JB9Ee6zLYrBZH05Sw" source="_v9wLMJBwEe6zLYrBZH05Sw">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_xd4hMZBwEe6zLYrBZH05Sw"/>
         <condition xmi:type="expression:Expression" xmi:id="_xd4hMpBwEe6zLYrBZH05Sw" name="RejectedByGovernment()" content="!agencyReportApprovalStatus" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean" returnTypeFixed="true">
-          <referencedElements xmi:type="process:Data" xmi:id="_-eiUEJBwEe6zLYrBZH05Sw" name="agencyReportApprovalStatus" dataType="_16xZ64-gEe6hUZWolPIO4A"/>
+          <referencedElements xmi:type="process:Data" xmi:id="_8BwAwKlXEe6t1s4qUd1LeA" name="agencyReportApprovalStatus" dataType="_16xZ64-gEe6hUZWolPIO4A"/>
         </condition>
       </connections>
       <connections xmi:type="process:SequenceFlow" xmi:id="_LsXf8JB0Ee6zLYrBZH05Sw" target="_VBOFoI-nEe6hUZWolPIO4A" source="_bDEFkI-iEe6hUZWolPIO4A">
