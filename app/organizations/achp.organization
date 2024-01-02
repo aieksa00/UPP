@@ -43,7 +43,7 @@
       <manager>agency.manager</manager>
       <personalData/>
       <professionalData/>
-      <password encrypted="false">bpm</password>
+      <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
           <name>Information1</name>

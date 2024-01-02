@@ -2,9 +2,9 @@
   "id" : "fixLaws",
   "name" : "fixLaws",
   "type" : "form",
-  "uuid" : "ac936757-4f96-4094-9f71-d60450e8bd7d",
+  "uuid" : "2e078953-aaa4-473c-a106-8619fb3d5662",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1703094687884,
+  "lastUpdate" : 1704227924821,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -14,7 +14,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "2a6530a7-e613-44a2-a1be-6114cbb029ee",
+        "reference" : "15409a73-6122-4951-b722-79b902abb46b",
         "hasValidationError" : false,
         "id" : "pbContainer",
         "rows" : [
@@ -53,7 +53,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "5508cf8c-5c3b-4834-8a83-e777fae2296b",
+              "reference" : "ed1ca258-e533-4c4e-b260-5f7d0825fcf9",
               "hasValidationError" : false,
               "id" : "pbTitle",
               "description" : ""
@@ -101,7 +101,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "1123c7ad-fbed-4f50-9171-0af4c450199e",
+              "reference" : "1c09e15e-90fe-4f1f-b48d-8eb10279d5b0",
               "hasValidationError" : false,
               "id" : "pbText",
               "description" : ""
@@ -117,7 +117,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "9c1d09d7-a4c1-44ad-bc92-b135025f153d",
+        "reference" : "75b8c548-97cc-4645-a33e-0cbdfb2e42fe",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -126,7 +126,7 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "c920426d-f5ca-416b-90de-d5bf501a3ddb",
+          "reference" : "33b66f7e-f66f-49bf-a931-da8fd5e38a1b",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
@@ -154,7 +154,7 @@
                   },
                   "text" : {
                     "type" : "interpolation",
-                    "value" : "Codified Laws"
+                    "value" : "Laws Codified"
                   },
                   "alignment" : {
                     "type" : "constant",
@@ -165,7 +165,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "cb5994e5-44fd-424d-9f2d-d23ddffa2dd9",
+                "reference" : "9d78aa2e-ddfa-4db7-acbe-e54dd2588744",
                 "hasValidationError" : false,
                 "id" : "pbTitle",
                 "description" : ""
@@ -183,7 +183,7 @@
                 "propertyValues" : {
                   "repeatedCollection" : {
                     "type" : "variable",
-                    "value" : "codifiedLaws"
+                    "value" : "lawsCodified"
                   },
                   "hidden" : {
                     "type" : "constant",
@@ -198,7 +198,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "f8099e1a-b7a1-4e82-9dc1-ec8a68805f4e",
+                "reference" : "5d823e5c-4b7a-431c-818a-fb5a49a9a776",
                 "hasValidationError" : false,
                 "id" : "pbContainer",
                 "rows" : [
@@ -286,322 +286,10 @@
                           "value" : 1
                         }
                       },
-                      "reference" : "bda08e20-6cb5-47e4-87e7-a57212fa8fb6",
+                      "reference" : "e212a3d9-ae1f-44dd-8c16-03dd99a00988",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "labelPosition" : {
-                          "type" : "constant",
-                          "value" : "top"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "labelWidth" : {
-                          "type" : "constant",
-                          "value" : 1
-                        },
-                        "readOnly" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Scanned Law"
-                        },
-                        "placeholder" : {
-                          "type" : "constant"
-                        },
-                        "type" : {
-                          "type" : "constant",
-                          "value" : "text"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        },
-                        "value" : {
-                          "type" : "variable",
-                          "value" : "$item.scannedLaw"
-                        },
-                        "required" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "minLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "maxLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "debounce" : {
-                          "type" : "constant",
-                          "value" : 0
-                        },
-                        "min" : {
-                          "type" : "constant"
-                        },
-                        "max" : {
-                          "type" : "constant"
-                        },
-                        "step" : {
-                          "type" : "constant",
-                          "value" : 1
-                        }
-                      },
-                      "reference" : "8523dee9-358f-4c22-956b-ce335e4c6213",
-                      "hasValidationError" : false,
-                      "id" : "pbInput",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "allowHtml" : {
-                          "type" : "constant",
-                          "value" : true
-                        },
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "hidden" : {
-                          "type" : "expression",
-                          "value" : "!$item.codificationInstructions"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Codification Instructions"
-                        },
-                        "text" : {
-                          "type" : "interpolation",
-                          "value" : "{{$item.codificationInstructions}}"
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "436359f6-ba2d-46f8-9851-f6d40179ba82",
-                      "hasValidationError" : false,
-                      "id" : "pbText",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "level" : {
-                          "type" : "constant",
-                          "value" : "Level 4"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "text" : {
-                          "type" : "interpolation",
-                          "value" : "Questions"
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "718d7890-8e13-4065-879e-dea277854569",
-                      "hasValidationError" : false,
-                      "id" : "pbTitle",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "container",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "repeatedCollection" : {
-                          "type" : "variable",
-                          "value" : "$item.questions"
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "838bf958-6361-4250-af59-320a01a50a2f",
-                      "hasValidationError" : false,
-                      "id" : "pbContainer",
-                      "rows" : [
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 12,
-                              "sm" : 12,
-                              "xs" : 12,
-                              "lg" : 12
-                            },
-                            "propertyValues" : {
-                              "allowHtml" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "hidden" : {
-                                "type" : "expression",
-                                "value" : "!$item.questionText"
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "Question Text"
-                              },
-                              "text" : {
-                                "type" : "interpolation",
-                                "value" : "{{$item.questionText}}"
-                              },
-                              "alignment" : {
-                                "type" : "constant",
-                                "value" : "left"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 12
-                              }
-                            },
-                            "reference" : "c296cc0d-eba1-4b97-a17d-a111466115b0",
-                            "hasValidationError" : false,
-                            "id" : "pbText",
-                            "description" : ""
-                          }
-                        ],
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 12,
-                              "sm" : 12,
-                              "xs" : 12,
-                              "lg" : 12
-                            },
-                            "propertyValues" : {
-                              "allowHtml" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "hidden" : {
-                                "type" : "expression",
-                                "value" : "!$item.answerText"
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "Answer Text"
-                              },
-                              "text" : {
-                                "type" : "interpolation",
-                                "value" : "{{$item.answerText}}"
-                              },
-                              "alignment" : {
-                                "type" : "constant",
-                                "value" : "left"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 12
-                              }
-                            },
-                            "reference" : "a78bf56a-d389-4921-92ec-2b15e84b7bfa",
-                            "hasValidationError" : false,
-                            "id" : "pbText",
-                            "description" : ""
-                          }
-                        ]
-                      ]
                     }
                   ],
                   [
@@ -639,7 +327,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "45d24e6a-df33-403c-90d2-2f2dc5796f0d",
+                      "reference" : "8403939e-0956-46ba-a963-3765ad3abfef",
                       "hasValidationError" : false,
                       "id" : "pbTitle",
                       "description" : ""
@@ -672,7 +360,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "0dcc7da4-09ce-4439-9de0-de188cbeb3af",
+                      "reference" : "d56dcad8-5981-46a6-b20c-747b6eabcd28",
                       "hasValidationError" : false,
                       "id" : "pbContainer",
                       "rows" : [
@@ -719,7 +407,7 @@
                                 "value" : 12
                               }
                             },
-                            "reference" : "b6dac9fa-fa9e-4962-beac-4a2961236d03",
+                            "reference" : "2c3f1e1f-977a-4ac0-9b09-38c3624d073f",
                             "hasValidationError" : false,
                             "id" : "pbText",
                             "description" : ""
@@ -757,7 +445,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "bf69004d-d910-4034-9d1d-512c254bf116",
+                "reference" : "55490860-7fcc-4d52-a7ae-a5b553d72660",
                 "hasValidationError" : false,
                 "id" : "pbContainer",
                 "rows" : [
@@ -785,7 +473,7 @@
                         },
                         "text" : {
                           "type" : "interpolation",
-                          "value" : "New Laws"
+                          "value" : "Codified Laws"
                         },
                         "alignment" : {
                           "type" : "constant",
@@ -796,7 +484,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "6852d9f1-df9e-4933-92b4-7c5498d1a577",
+                      "reference" : "bfa21824-58d5-4a7b-b0d8-d8b7440f9ef3",
                       "hasValidationError" : false,
                       "id" : "pbTitle",
                       "description" : ""
@@ -814,7 +502,7 @@
                       "propertyValues" : {
                         "repeatedCollection" : {
                           "type" : "variable",
-                          "value" : "context.newLaws_ref"
+                          "value" : "context.codifiedLaws_ref"
                         },
                         "hidden" : {
                           "type" : "constant",
@@ -829,7 +517,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "08929ea9-4f9b-4620-9184-311030b743d5",
+                      "reference" : "26110932-847a-4150-9d83-0fcf6b6ae8ce",
                       "hasValidationError" : false,
                       "id" : "pbContainer",
                       "rows" : [
@@ -871,7 +559,7 @@
                                 "type" : "constant"
                               }
                             },
-                            "reference" : "77b43a2b-0998-4f27-8d6b-686a6571f76f",
+                            "reference" : "41314288-be24-415a-bb52-0f65038a100f",
                             "hasValidationError" : false,
                             "id" : "pbFileViewer",
                             "description" : ""
@@ -909,7 +597,7 @@
                               },
                               "label" : {
                                 "type" : "interpolation",
-                                "value" : "New Laws"
+                                "value" : "Codified Laws"
                               },
                               "placeholder" : {
                                 "type" : "constant",
@@ -932,530 +620,13 @@
                                 "value" : "../API/formFileUpload"
                               }
                             },
-                            "reference" : "1788c55c-e676-4cec-b5bb-ac01bebcc202",
+                            "reference" : "5b3168cb-5ccb-4c6c-9b9f-76d250282791",
                             "hasValidationError" : false,
                             "id" : "pbUpload",
-                            "description" : ""
-                          },
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 1,
-                              "sm" : 1,
-                              "xs" : 1,
-                              "lg" : 1
-                            },
-                            "propertyValues" : {
-                              "removeItem" : {
-                                "type" : "variable",
-                                "value" : "$item"
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "buttonStyle" : {
-                                "type" : "constant",
-                                "value" : "danger"
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "<span class=\"glyphicon glyphicon-remove\"></span>"
-                              },
-                              "dataToSend" : {
-                                "type" : "expression"
-                              },
-                              "allowHTML" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "collectionPosition" : {
-                                "type" : "constant",
-                                "value" : "Item"
-                              },
-                              "targetUrlOnSuccess" : {
-                                "type" : "interpolation"
-                              },
-                              "action" : {
-                                "type" : "constant",
-                                "value" : "Remove from collection"
-                              },
-                              "collectionToModify" : {
-                                "type" : "variable",
-                                "value" : "$collection"
-                              },
-                              "valueToAdd" : {
-                                "type" : "expression"
-                              },
-                              "disabled" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "alignment" : {
-                                "type" : "constant",
-                                "value" : "left"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 1
-                              }
-                            },
-                            "reference" : "3d770c4f-ea18-4442-bf92-2a9cc85b6275",
-                            "hasValidationError" : false,
-                            "id" : "pbButton",
                             "description" : ""
                           }
                         ]
                       ]
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "removeItem" : {
-                          "type" : "variable"
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "buttonStyle" : {
-                          "type" : "constant",
-                          "value" : "primary"
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "<span class=\"glyphicon glyphicon-plus\"></span> Add File"
-                        },
-                        "dataToSend" : {
-                          "type" : "expression"
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : true
-                        },
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "collectionPosition" : {
-                          "type" : "constant"
-                        },
-                        "targetUrlOnSuccess" : {
-                          "type" : "interpolation"
-                        },
-                        "action" : {
-                          "type" : "constant",
-                          "value" : "Add to collection"
-                        },
-                        "collectionToModify" : {
-                          "type" : "variable",
-                          "value" : "context.newLaws_ref"
-                        },
-                        "valueToAdd" : {
-                          "type" : "expression"
-                        },
-                        "disabled" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "bf239929-1075-49a8-9485-4937a2556c25",
-                      "hasValidationError" : false,
-                      "id" : "pbButton",
-                      "description" : ""
-                    }
-                  ]
-                ]
-              }
-            ],
-            [
-              {
-                "type" : "container",
-                "dimension" : {
-                  "md" : 12,
-                  "sm" : 12,
-                  "xs" : 12,
-                  "lg" : 12
-                },
-                "propertyValues" : {
-                  "repeatedCollection" : {
-                    "type" : "variable"
-                  },
-                  "hidden" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "cssClasses" : {
-                    "type" : "constant",
-                    "value" : ""
-                  },
-                  "dimension" : {
-                    "type" : "constant",
-                    "value" : 12
-                  }
-                },
-                "reference" : "834db170-a6ba-4272-b50c-ed8aaface5ec",
-                "hasValidationError" : false,
-                "id" : "pbContainer",
-                "rows" : [
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "level" : {
-                          "type" : "constant",
-                          "value" : "Level 4"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "text" : {
-                          "type" : "interpolation",
-                          "value" : "New Laws Pdfs"
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "263672ee-e561-4671-9c8f-cd89c4abc12f",
-                      "hasValidationError" : false,
-                      "id" : "pbTitle",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "container",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "repeatedCollection" : {
-                          "type" : "variable",
-                          "value" : "context.newLawsPdfs_ref"
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "a097824e-4ef9-4d8a-83cc-975c3d4c56aa",
-                      "hasValidationError" : false,
-                      "id" : "pbContainer",
-                      "rows" : [
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 12,
-                              "sm" : 12,
-                              "xs" : 12,
-                              "lg" : 12
-                            },
-                            "propertyValues" : {
-                              "showPreview" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "document" : {
-                                "type" : "variable",
-                                "value" : "$item"
-                              },
-                              "type" : {
-                                "type" : "constant",
-                                "value" : "Process document"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 12
-                              },
-                              "url" : {
-                                "type" : "constant"
-                              }
-                            },
-                            "reference" : "47f98da4-412a-4fe8-a9a0-803bbc047c97",
-                            "hasValidationError" : false,
-                            "id" : "pbFileViewer",
-                            "description" : ""
-                          }
-                        ],
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 11,
-                              "sm" : 11,
-                              "xs" : 11,
-                              "lg" : 11
-                            },
-                            "propertyValues" : {
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "labelPosition" : {
-                                "type" : "constant",
-                                "value" : "top"
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "labelWidth" : {
-                                "type" : "constant",
-                                "value" : 4
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "New Laws Pdfs"
-                              },
-                              "placeholder" : {
-                                "type" : "constant",
-                                "value" : "Browse to update the file..."
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 11
-                              },
-                              "value" : {
-                                "type" : "variable",
-                                "value" : "$item.newValue"
-                              },
-                              "required" : {
-                                "type" : "expression",
-                                "value" : "!$item.id"
-                              },
-                              "url" : {
-                                "type" : "constant",
-                                "value" : "../API/formFileUpload"
-                              }
-                            },
-                            "reference" : "62e5dd43-889e-4289-bac5-52e8d6995b5f",
-                            "hasValidationError" : false,
-                            "id" : "pbUpload",
-                            "description" : ""
-                          },
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 1,
-                              "sm" : 1,
-                              "xs" : 1,
-                              "lg" : 1
-                            },
-                            "propertyValues" : {
-                              "removeItem" : {
-                                "type" : "variable",
-                                "value" : "$item"
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "buttonStyle" : {
-                                "type" : "constant",
-                                "value" : "danger"
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "<span class=\"glyphicon glyphicon-remove\"></span>"
-                              },
-                              "dataToSend" : {
-                                "type" : "expression"
-                              },
-                              "allowHTML" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "collectionPosition" : {
-                                "type" : "constant",
-                                "value" : "Item"
-                              },
-                              "targetUrlOnSuccess" : {
-                                "type" : "interpolation"
-                              },
-                              "action" : {
-                                "type" : "constant",
-                                "value" : "Remove from collection"
-                              },
-                              "collectionToModify" : {
-                                "type" : "variable",
-                                "value" : "$collection"
-                              },
-                              "valueToAdd" : {
-                                "type" : "expression"
-                              },
-                              "disabled" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "alignment" : {
-                                "type" : "constant",
-                                "value" : "left"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 1
-                              }
-                            },
-                            "reference" : "d42b959c-900f-4873-8029-8f6862ccf169",
-                            "hasValidationError" : false,
-                            "id" : "pbButton",
-                            "description" : ""
-                          }
-                        ]
-                      ]
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "removeItem" : {
-                          "type" : "variable"
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "buttonStyle" : {
-                          "type" : "constant",
-                          "value" : "primary"
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "<span class=\"glyphicon glyphicon-plus\"></span> Add File"
-                        },
-                        "dataToSend" : {
-                          "type" : "expression"
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : true
-                        },
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "collectionPosition" : {
-                          "type" : "constant"
-                        },
-                        "targetUrlOnSuccess" : {
-                          "type" : "interpolation"
-                        },
-                        "action" : {
-                          "type" : "constant",
-                          "value" : "Add to collection"
-                        },
-                        "collectionToModify" : {
-                          "type" : "variable",
-                          "value" : "context.newLawsPdfs_ref"
-                        },
-                        "valueToAdd" : {
-                          "type" : "expression"
-                        },
-                        "disabled" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "5de2b26c-9230-4a28-9d93-ad87ad7e6a74",
-                      "hasValidationError" : false,
-                      "id" : "pbButton",
-                      "description" : ""
                     }
                   ]
                 ]
@@ -1536,7 +707,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "8cb5133b-4907-4ab5-8284-217c2cd25a86",
+                "reference" : "db30867f-0b3b-4380-a296-e0cf8775fcda",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -1588,7 +759,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "4a4ee8dc-72cb-4948-b232-627f8e81198b",
+                "reference" : "b26bd857-b1b6-484e-be2c-8eaa79edebc8",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -1625,21 +796,14 @@
     "formOutput" : {
       "type" : "expression",
       "value" : [
-        "if( $data.codifiedLaws && $data.context ){",
+        "if( $data.lawsCodified && $data.context ){",
         "\treturn {",
-        "\t\t//map codifiedLaws variable to expected task contract input",
-        "\t\tcodifiedLawsInput: $data.codifiedLaws.map( it => ({",
+        "\t\t//map lawsCodified variable to expected task contract input",
+        "\t\tlawsCodifiedInput: $data.lawsCodified.map( it => ({",
         "\t\t\tpersistenceId_string: it.persistenceId_string !== undefined ? it.persistenceId_string : null,",
-        "\t\t\twordFile: it.wordFile !== undefined ? it.wordFile : null,",
-        "\t\t\tscannedLaw: it.scannedLaw !== undefined ? it.scannedLaw : null",
+        "\t\t\twordFile: it.wordFile !== undefined ? it.wordFile : null",
         "\t\t})),",
-        "\t\tnewLawsDocumentInput: $data.context.newLaws_ref.map( doc => ({",
-        "\t\t\tid : doc.id ? doc.id.toString() : null,",
-        "\t\t\tfilename : doc.newValue && doc.newValue.filename ? doc.newValue.filename : null,",
-        "\t\t\ttempPath : doc.newValue && doc.newValue.tempPath ? doc.newValue.tempPath : null,",
-        "\t\t\tcontentType : doc.newValue && doc.newValue.contentType ? doc.newValue.contentType : null",
-        "\t\t})),",
-        "\t\tnewLawsPdfsDocumentInput: $data.context.newLawsPdfs_ref.map( doc => ({",
+        "\t\tcodifiedLawsDocumentInput: $data.context.codifiedLaws_ref.map( doc => ({",
         "\t\t\tid : doc.id ? doc.id.toString() : null,",
         "\t\t\tfilename : doc.newValue && doc.newValue.filename ? doc.newValue.filename : null,",
         "\t\t\ttempPath : doc.newValue && doc.newValue.tempPath ? doc.newValue.tempPath : null,",
@@ -1650,17 +814,17 @@
       ],
       "exposed" : false
     },
-    "codifiedLaws" : {
-      "type" : "url",
-      "value" : [
-        "../{{context.codifiedLaws_ref.link}}"
-      ],
-      "exposed" : false
-    },
     "context" : {
       "type" : "url",
       "value" : [
         "../API/bpm/userTask/{{taskId}}/context"
+      ],
+      "exposed" : false
+    },
+    "lawsCodified" : {
+      "type" : "url",
+      "value" : [
+        "../{{context.lawsCodified_ref.link}}"
       ],
       "exposed" : false
     },
@@ -1674,14 +838,14 @@
   },
   "assets" : [
     {
-      "id" : "fcba1eca-e819-475a-b20b-e77ca8e5b7a4",
+      "id" : "5b4d1bd4-277c-4800-80fa-9375b0b809bf",
       "name" : "style.css",
       "type" : "css",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "d3fcd68e-c741-4672-a212-a699bafd2969",
+      "id" : "cb48f3d4-f2fc-4466-a05f-b6d593d2ffa0",
       "name" : "localization.json",
       "type" : "json",
       "order" : 0,
