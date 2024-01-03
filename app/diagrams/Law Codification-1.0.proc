@@ -8,24 +8,6 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_5JL0NZEZEe60StH_HzAl8Q" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_5JL0NpEZEe60StH_HzAl8Q" name="" content="" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:EndMessageEvent" xmi:id="_-LH5wJLqEe61TNd5fsODAQ" name="Start contract termination" incoming="_mYl0sJzaEe6v066PTcLYHQ" outgoingMessages="_vf9CkJOqEe6BhpaNsaVSQA">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_V022MZFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_V022MJFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
-          <stepSummary xmi:type="expression:Expression" xmi:id="_V022MpFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
-          <events xmi:type="process:Message" xmi:id="_1EWigJLqEe61TNd5fsODAQ" name="Start contract termination">
-            <correlation xmi:type="process:Correlation" xmi:id="_1EWigZLqEe61TNd5fsODAQ">
-              <correlationAssociation xmi:type="expression:TableExpression" xmi:id="_1EWigpLqEe61TNd5fsODAQ"/>
-            </correlation>
-            <targetProcessExpression xmi:type="expression:Expression" xmi:id="_ID3AwKmlEe6Y2JhJQ9iNuw" name="Start Contract Termination Process" content="Start Contract Termination Process"/>
-            <targetElementExpression xmi:type="expression:Expression" xmi:id="_ID2ZsKmlEe6Y2JhJQ9iNuw" name="Start1" content="Start1"/>
-            <messageContent xmi:type="expression:TableExpression" xmi:id="_1EWihZLqEe61TNd5fsODAQ">
-              <expressions xmi:type="expression:ListExpression" xmi:id="_1EWihpLqEe61TNd5fsODAQ">
-                <expressions xmi:type="expression:Expression" xmi:id="_1EWih5LqEe61TNd5fsODAQ" name="processID" content="processID" returnTypeFixed="true"/>
-                <expressions xmi:type="expression:Expression" xmi:id="_1EWiiJLqEe61TNd5fsODAQ" name="Test" content="Test"/>
-              </expressions>
-            </messageContent>
-          </events>
-        </elements>
         <elements xmi:type="process:Task" xmi:id="_OOAREJL3Ee61TNd5fsODAQ" name="Initial Review of Laws And Leave a Comment" outgoing="_mtrsAJL3Ee61TNd5fsODAQ" incoming="_tgk9EJOwEe6BhpaNsaVSQA" actor="_5JL0S5EZEe60StH_HzAl8Q">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_OOAREZL3Ee61TNd5fsODAQ" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_OOAREpL3Ee61TNd5fsODAQ" name="" content="" returnTypeFixed="true"/>
@@ -74,7 +56,7 @@
             <inputs xmi:type="process:ContractInput" xmi:id="_OOARMZL3Ee61TNd5fsODAQ" name="isLawOk" type="BOOLEAN">
               <mapping xmi:type="process:ContractInputMapping" xmi:id="_OOARMpL3Ee61TNd5fsODAQ"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_zMtO4KmoEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_zMtO4KmoEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <inputs xmi:type="process:ContractInput" xmi:id="_LF80kKmsEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true" dataReference="lawsCodified" createMode="false">
               <inputs xmi:type="process:ContractInput" xmi:id="_LF80kamsEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
               <inputs xmi:type="process:ContractInput" xmi:id="_LF80kqmsEe6Y2JhJQ9iNuw" name="wordFile" createMode="false"/>
@@ -152,7 +134,7 @@
                 <inputs xmi:type="process:ContractInput" xmi:id="_FrwVZKmvEe6Y2JhJQ9iNuw" name="commentText" createMode="false"/>
               </inputs>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_GtamsKmvEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_GtamsKmvEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <constraints xmi:type="process:ContractConstraint" xmi:id="_Frw8cKmvEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.comments?.commentText.flatten().every{it!=null}" errorMessage="commentText is mandatory for LawComment" name="mandatory_lawsCodifiedInput_comments_commentText">
               <inputNames>lawsCodifiedInput</inputNames>
             </constraints>
@@ -214,7 +196,7 @@
                 <inputs xmi:type="process:ContractInput" xmi:id="_eLy8tKmvEe6Y2JhJQ9iNuw" name="commentText" createMode="false"/>
               </inputs>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_e8k5YKmvEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_e8k5YKmvEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <constraints xmi:type="process:ContractConstraint" xmi:id="_eLy8tamvEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.comments?.commentText.flatten().every{it!=null}" errorMessage="commentText is mandatory for LawComment" name="mandatory_lawsCodifiedInput_comments_commentText">
               <inputNames>lawsCodifiedInput</inputNames>
             </constraints>
@@ -409,6 +391,45 @@
           <cardinalityExpression xmi:type="expression:Expression" xmi:id="_5rl99JLrEe61TNd5fsODAQ" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_5rl99pLrEe61TNd5fsODAQ" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_5rl99ZLrEe61TNd5fsODAQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:IntermediateThrowMessageEvent" xmi:id="_YNSsAKmxEe6Y2JhJQ9iNuw" name="Start contract termination" incoming="_mYl0sJzaEe6v066PTcLYHQ" outgoingMessages="_vf9CkJOqEe6BhpaNsaVSQA">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_V022MZFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_V022MJFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_V022MpFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
+          <events xmi:type="process:Message" xmi:id="_1EWigJLqEe61TNd5fsODAQ" name="Start contract termination">
+            <correlation xmi:type="process:Correlation" xmi:id="_1EWigZLqEe61TNd5fsODAQ">
+              <correlationAssociation xmi:type="expression:TableExpression" xmi:id="_1EWigpLqEe61TNd5fsODAQ"/>
+            </correlation>
+            <targetProcessExpression xmi:type="expression:Expression" xmi:id="_ID3AwKmlEe6Y2JhJQ9iNuw" name="Start Contract Termination Process" content="Start Contract Termination Process"/>
+            <targetElementExpression xmi:type="expression:Expression" xmi:id="_ID2ZsKmlEe6Y2JhJQ9iNuw" name="Start1" content="Start1"/>
+            <messageContent xmi:type="expression:TableExpression" xmi:id="_1EWihZLqEe61TNd5fsODAQ">
+              <expressions xmi:type="expression:ListExpression" xmi:id="_1EWihpLqEe61TNd5fsODAQ">
+                <expressions xmi:type="expression:Expression" xmi:id="_1EWih5LqEe61TNd5fsODAQ" name="processID" content="processID" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_1EWiiJLqEe61TNd5fsODAQ" name="Test" content="Test"/>
+              </expressions>
+            </messageContent>
+          </events>
+        </elements>
+        <elements xmi:type="process:ScriptTask" xmi:id="_LFj-wKnHEe6Y2JhJQ9iNuw" name="Set File Paths" outgoing="_PvYpkKnHEe6Y2JhJQ9iNuw" incoming="__kec4JLrEe61TNd5fsODAQ">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_LHHd8KnHEe6Y2JhJQ9iNuw" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_LHG24KnHEe6Y2JhJQ9iNuw" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_LHHd8anHEe6Y2JhJQ9iNuw" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_UVnN0KnHEe6Y2JhJQ9iNuw">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_UVnN0anHEe6Y2JhJQ9iNuw" name="allLawsToCodify" content="allLawsToCodify" type="TYPE_VARIABLE" returnType="java.util.List">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_U61awKnHEe6Y2JhJQ9iNuw" name="allLawsToCodify" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_UVnN0qnHEe6Y2JhJQ9iNuw" name="setFilePaths" content="import org.bonitasoft.engine.bpm.document.Document&#xD;&#xA;&#xD;&#xA;import rs.wepublishlaws.model.Law&#xD;&#xA;&#xD;&#xA;List&lt;Law> laws = allLawsToCodify&#xD;&#xA;&#xD;&#xA;for(int i = 0; i &lt; laws.size(); i++) {&#xD;&#xA;&#x9;var document = (Document) (newLaws[i])&#xD;&#xA;&#x9;var pdf = (Document) (newLawsPdfs[i])&#xD;&#xA;&#x9;laws[i].setWordFile(document.getUrl())&#xD;&#xA;&#x9;laws[i].setScannedLaw(pdf.getUrl())&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;return laws;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_uImfMKnREe6Y2JhJQ9iNuw" name="allLawsToCodify" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
+              <referencedElements xmi:type="process:Document" xmi:id="_uIrXsKnREe6Y2JhJQ9iNuw" name="newLaws" multiple="true"/>
+              <referencedElements xmi:type="process:Document" xmi:id="_uIrXsanREe6Y2JhJQ9iNuw" name="newLawsPdfs" multiple="true"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_UVnN06nHEe6Y2JhJQ9iNuw" type="ASSIGNMENT"/>
+          </operations>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_LHHd8qnHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_LHHd86nHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_LHHd9KnHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_LHJTIKnHEe6Y2JhJQ9iNuw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_LHIFAKnHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
         </elements>
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_XYymYJEaEe60StH_HzAl8Q" name="Agency Attorney lane" actor="_PoVh0JEaEe60StH_HzAl8Q">
@@ -624,7 +645,7 @@
                 <inputs xmi:type="process:ContractInput" xmi:id="_GHF4damtEe6Y2JhJQ9iNuw" name="commentText" createMode="false"/>
               </inputs>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_S_XLYKmtEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_S_XLYKmtEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <constraints xmi:type="process:ContractConstraint" xmi:id="_GHHGkKmtEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.wordFile.flatten().every{it!=null}" errorMessage="wordFile is mandatory for Law" name="mandatory_lawsCodifiedInput_wordFile">
               <inputNames>lawsCodifiedInput</inputNames>
             </constraints>
@@ -686,7 +707,7 @@
               <inputs xmi:type="process:ContractInput" xmi:id="_nMNCsamuEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
               <inputs xmi:type="process:ContractInput" xmi:id="_nMNCsqmuEe6Y2JhJQ9iNuw" name="wordFile" createMode="false"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_oInAkKmuEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_oInAkKmuEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <constraints xmi:type="process:ContractConstraint" xmi:id="_nMNCs6muEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.wordFile.flatten().every{it!=null}" errorMessage="wordFile is mandatory for Law" name="mandatory_lawsCodifiedInput_wordFile">
               <inputNames>lawsCodifiedInput</inputNames>
             </constraints>
@@ -703,7 +724,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_Yv3GR5L3Ee61TNd5fsODAQ" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_Yv3GRpL3Ee61TNd5fsODAQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:ScriptTask" xmi:id="_Lfi58JOrEe6BhpaNsaVSQA" name="Change status to received" outgoing="_CkdcEJLsEe61TNd5fsODAQ" incoming="__kec4JLrEe61TNd5fsODAQ">
+        <elements xmi:type="process:ScriptTask" xmi:id="_Lfi58JOrEe6BhpaNsaVSQA" name="Change status to received" outgoing="_CkdcEJLsEe61TNd5fsODAQ" incoming="_PvYpkKnHEe6Y2JhJQ9iNuw">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_CkZxsZLsEe61TNd5fsODAQ" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_CkZxsJLsEe61TNd5fsODAQ" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_CkZxspLsEe61TNd5fsODAQ" name="" content="" returnTypeFixed="true"/>
@@ -920,25 +941,38 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_dOMmEZ9pEe6frM1CbCaWYg" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_dOMmEJ9pEe6frM1CbCaWYg" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_dOMmEp9pEe6frM1CbCaWYg" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_upEWgammEe6Y2JhJQ9iNuw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_upEWgqmmEe6Y2JhJQ9iNuw" name="lawsCodified" content="lawsCodified" type="TYPE_VARIABLE" returnType="java.util.List">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_upE9kKmmEe6Y2JhJQ9iNuw" name="lawsCodified" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
+          <connectors xmi:type="process:Connector" xmi:id="_-23MQKnREe6Y2JhJQ9iNuw" name="Initialize Codified Laws" definitionId="scripting-groovy-script" event="ON_FINISH" definitionVersion="1.0.1">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_-23MQanREe6Y2JhJQ9iNuw" definitionId="scripting-groovy-script" version="1.0.1" modelVersion="7.12.0-004">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_-23MQqnREe6Y2JhJQ9iNuw" key="script">
+                <expression xmi:type="expression:Expression" xmi:id="_-23MQ6nREe6Y2JhJQ9iNuw" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true"/>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_-23MRKnREe6Y2JhJQ9iNuw" key="variables">
+                <expression xmi:type="expression:Expression" xmi:id="_-23MRanREe6Y2JhJQ9iNuw" returnType="java.util.List" returnTypeFixed="true"/>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_-23MRqnREe6Y2JhJQ9iNuw" key="fakeScriptExpression">
+                <expression xmi:type="expression:Expression" xmi:id="_-23MR6nREe6Y2JhJQ9iNuw" name="init_laws_codified" content="import org.bonitasoft.engine.bpm.document.Document&#xD;&#xA;&#xD;&#xA;import rs.wepublishlaws.model.Law&#xD;&#xA;&#xD;&#xA;List&lt;Law> laws = new ArrayList&lt;Law>();&#xD;&#xA;&#xD;&#xA;for(int i = 0; i &lt; codifiedLaws.size(); i++) {&#xD;&#xA;&#x9;var law = new Law();&#xD;&#xA;&#x9;var document = (Document) (codifiedLaws[i]);&#xD;&#xA;&#x9;law.setWordFile(document.getUrl());&#xD;&#xA;&#x9;laws.add(law);&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;return laws;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Object" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Document" xmi:id="_WmEMgKnSEe6Y2JhJQ9iNuw" name="codifiedLaws" multiple="true"/>
+                </expression>
+              </parameters>
+            </configuration>
+            <outputs xmi:type="expression:Operation" xmi:id="_-23MSqnREe6Y2JhJQ9iNuw">
+              <leftOperand xmi:type="expression:Expression" xmi:id="_-23MS6nREe6Y2JhJQ9iNuw" name="lawsCodified" content="lawsCodified" type="TYPE_VARIABLE" returnType="java.util.List">
+                <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_-23MTKnREe6Y2JhJQ9iNuw" name="lawsCodified" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
+              </leftOperand>
+              <rightOperand xmi:type="expression:Expression" xmi:id="_-23MTanREe6Y2JhJQ9iNuw" name="result" content="result" type="CONNECTOR_OUTPUT_TYPE" returnType="java.lang.Object">
+                <referencedElements xmi:type="definition:Output" xmi:id="_-23MTqnREe6Y2JhJQ9iNuw" name="result" type="java.lang.Object"/>
+              </rightOperand>
+              <operator xmi:type="expression:Operator" xmi:id="_-23MT6nREe6Y2JhJQ9iNuw" type="ASSIGNMENT"/>
+            </outputs>
+          </connectors>
+          <operations xmi:type="expression:Operation" xmi:id="_zGUHoKnXEe6Y2JhJQ9iNuw">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_zGUHoanXEe6Y2JhJQ9iNuw" name="codifiedLaws" content="codifiedLaws" type="DOCUMENT_REF_TYPE" returnType="java.util.List">
+              <referencedElements xmi:type="process:Document" xmi:id="_zGUHoqnXEe6Y2JhJQ9iNuw" name="codifiedLaws" multiple="true"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_upE9kammEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" content="def lawList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;lawsCodifiedInput.each{&#xD;&#xA;&#x9;//Add a new composed Law instance&#xD;&#xA;&#x9;lawList.add({ currentLawInput ->&#xD;&#xA;&#x9;&#x9;def lawVar = new rs.wepublishlaws.model.Law()&#xD;&#xA;&#x9;&#x9;lawVar.wordFile = currentLawInput.wordFile&#xD;&#xA;&#x9;&#x9;lawVar.scannedLaw = currentLawInput.scannedLaw&#xD;&#xA;&#x9;&#x9;return lawVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return lawList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_upE9kqmmEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_zGUHo6nXEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" content="codifiedLawsDocumentInput" type="TYPE_CONTRACT_INPUT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_zGUHpKnXEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_upE9k6mmEe6Y2JhJQ9iNuw" type="ASSIGNMENT" expression="addAll">
-              <inputTypes>java.util.Collection</inputTypes>
-            </operator>
-          </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_4iLJoKmmEe6Y2JhJQ9iNuw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_4iLJoammEe6Y2JhJQ9iNuw" name="codifiedLaws" content="codifiedLaws" type="DOCUMENT_REF_TYPE" returnType="java.util.List">
-              <referencedElements xmi:type="process:Document" xmi:id="_4iLJoqmmEe6Y2JhJQ9iNuw" name="codifiedLaws" multiple="true"/>
-            </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_4iLJo6mmEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" content="codifiedLawsDocumentInput" type="TYPE_CONTRACT_INPUT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_4iLJpKmmEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true"/>
-            </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_4iLJpammEe6Y2JhJQ9iNuw" type="DOCUMENT_LIST_SET"/>
+            <operator xmi:type="expression:Operator" xmi:id="_zGUHpanXEe6Y2JhJQ9iNuw" type="DOCUMENT_LIST_SET"/>
           </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_dOMmE59pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_dOMmFJ9pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -946,18 +980,10 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_dOMmF59pEe6frM1CbCaWYg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_dOMmFp9pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_dONNIJ9pEe6frM1CbCaWYg">
-            <targetForm xmi:type="expression:Expression" xmi:id="_6sfsIKmmEe6Y2JhJQ9iNuw" name="CodifyLaws" content="5082b846-b9b2-4b14-a689-315db9e29e1d" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_mHOToKnaEe6Y2JhJQ9iNuw" name="codifyLaws" content="776fcf5a-9fc9-4c62-a8a1-1eddb149e4f0" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_dOMmGJ9pEe6frM1CbCaWYg">
-            <inputs xmi:type="process:ContractInput" xmi:id="_upDvcKmmEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true" dataReference="lawsCodified">
-              <inputs xmi:type="process:ContractInput" xmi:id="_upDvcammEe6Y2JhJQ9iNuw" name="persistenceId_string"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_upDvcqmmEe6Y2JhJQ9iNuw" name="wordFile"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_upDvc6mmEe6Y2JhJQ9iNuw" name="scannedLaw"/>
-            </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_4iKikKmmEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws"/>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_upEWgKmmEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.wordFile.flatten().every{it!=null}" errorMessage="wordFile is mandatory for Law" name="mandatory_lawsCodifiedInput_wordFile">
-              <inputNames>lawsCodifiedInput</inputNames>
-            </constraints>
+            <inputs xmi:type="process:ContractInput" xmi:id="_zGS5gKnXEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_dONNIp9pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
         </elements>
@@ -978,14 +1004,26 @@
             </rightOperand>
             <operator xmi:type="expression:Operator" xmi:id="_wt8Z8p0REe6bo94_mk3qBw" type="ASSIGNMENT"/>
           </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_BtQZIamnEe6Y2JhJQ9iNuw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_BtQZIqmnEe6Y2JhJQ9iNuw" name="codifiedLaws" content="codifiedLaws" type="DOCUMENT_REF_TYPE" returnType="java.util.List">
-              <referencedElements xmi:type="process:Document" xmi:id="_BtQZI6mnEe6Y2JhJQ9iNuw" name="codifiedLaws" multiple="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_8qmotqnUEe6Y2JhJQ9iNuw">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_8qmot6nUEe6Y2JhJQ9iNuw" name="lawsCodified" content="lawsCodified" type="TYPE_VARIABLE" returnType="java.util.List">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8qmouKnUEe6Y2JhJQ9iNuw" name="lawsCodified" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_BtQZJKmnEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" content="codifiedLawsDocumentInput" type="TYPE_CONTRACT_INPUT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_BtQZJamnEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_8qmouanUEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" content="def lawList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;lawsCodifiedInput.each{&#xD;&#xA;&#x9;//Add Law instance&#xD;&#xA;&#x9;lawList.add({ currentLawInput ->&#xD;&#xA;&#x9;&#x9;def lawVar = lawsCodified.find { it.persistenceId.toString() == currentLawInput.persistenceId_string} ?: new rs.wepublishlaws.model.Law()&#xD;&#xA;&#x9;&#x9;lawVar.comments = {&#xD;&#xA;&#x9;&#x9;&#x9;def lawCommentList = []&#xD;&#xA;&#x9;&#x9;&#x9;//For each item collected in multiple input&#xD;&#xA;&#x9;&#x9;&#x9;currentLawInput.comments.each{&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;//Add a new composed LawComment instance&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;lawCommentList.add({ currentLawCommentInput ->&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;def lawCommentVar = lawVar.comments?.find { it.persistenceId.toString() == currentLawCommentInput.persistenceId_string } ?: new rs.wepublishlaws.model.LawComment()&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;lawCommentVar.commentText = currentLawCommentInput.commentText&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return lawCommentVar&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}(it))&#xD;&#xA;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;return lawCommentList}()&#xD;&#xA;&#x9;&#x9;return lawVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return lawList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_8qmouqnUEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true"/>
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8qmou6nUEe6Y2JhJQ9iNuw" name="lawsCodified" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_BtQZJqmnEe6Y2JhJQ9iNuw" type="DOCUMENT_LIST_SET"/>
+            <operator xmi:type="expression:Operator" xmi:id="_8qmovKnUEe6Y2JhJQ9iNuw" type="ASSIGNMENT" expression="addAll">
+              <inputTypes>java.util.Collection</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_UxxnkKnWEe6Y2JhJQ9iNuw">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_UxxnkanWEe6Y2JhJQ9iNuw" name="codifiedLaws" content="codifiedLaws" type="DOCUMENT_REF_TYPE" returnType="java.util.List">
+              <referencedElements xmi:type="process:Document" xmi:id="_UxxnkqnWEe6Y2JhJQ9iNuw" name="codifiedLaws" multiple="true"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_Uxxnk6nWEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" content="codifiedLawsDocumentInput" type="TYPE_CONTRACT_INPUT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_UxxnlKnWEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_UxxnlanWEe6Y2JhJQ9iNuw" type="DOCUMENT_LIST_SET"/>
           </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_HecWpJEnEe60StH_HzAl8Q" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_HecWpZEnEe60StH_HzAl8Q" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -993,19 +1031,21 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_HecWqJEnEe60StH_HzAl8Q" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_HecWp5EnEe60StH_HzAl8Q" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_IrjqCpEnEe60StH_HzAl8Q">
-            <targetForm xmi:type="expression:Expression" xmi:id="_CmK-IKmnEe6Y2JhJQ9iNuw" name="ReviewLawsDuringCodification" content="798d50d0-fa07-4620-a35d-eb3e8cc8232a" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_WSKcQKnWEe6Y2JhJQ9iNuw" name="reviewLawsAfterCodification" content="310767fb-b10a-498b-bf6a-b99ab0cc60a8" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_IrjqCZEnEe60StH_HzAl8Q">
             <inputs xmi:type="process:ContractInput" xmi:id="_rVOo0J0REe6bo94_mk3qBw" name="approved" type="BOOLEAN">
               <mapping xmi:type="process:ContractInputMapping" xmi:id="_rVOo0Z0REe6bo94_mk3qBw"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_AXs7cKmnEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true" dataReference="lawsCodified" createMode="false">
-              <inputs xmi:type="process:ContractInput" xmi:id="_AXs7camnEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_AXs7cqmnEe6Y2JhJQ9iNuw" name="wordFile" createMode="false"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_AXs7c6mnEe6Y2JhJQ9iNuw" name="scannedLaw" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_8qmosKnUEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true" dataReference="lawsCodified" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_8qmosanUEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
+              <inputs xmi:type="process:ContractInput" xmi:id="_8qmosqnUEe6Y2JhJQ9iNuw" name="comments" type="COMPLEX" multiple="true" createMode="false">
+                <inputs xmi:type="process:ContractInput" xmi:id="_8qmos6nUEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_8qmotKnUEe6Y2JhJQ9iNuw" name="commentText" createMode="false"/>
+              </inputs>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_BtQZIKmnEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_AXs7dKmnEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.wordFile.flatten().every{it!=null}" errorMessage="wordFile is mandatory for Law" name="mandatory_lawsCodifiedInput_wordFile">
+            <inputs xmi:type="process:ContractInput" xmi:id="_UxxAgKnWEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_8qmotanUEe6Y2JhJQ9iNuw" expression="lawsCodifiedInput?.comments?.commentText.flatten().every{it!=null}" errorMessage="commentText is mandatory for LawComment" name="mandatory_lawsCodifiedInput_comments_commentText">
               <inputNames>lawsCodifiedInput</inputNames>
             </constraints>
           </contract>
@@ -1058,13 +1098,13 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_CEwDd5L7Ee61TNd5fsODAQ" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_CEwDdpL7Ee61TNd5fsODAQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_HC9p6ZL7Ee61TNd5fsODAQ">
-            <targetForm xmi:type="expression:Expression" xmi:id="_N1erAKmuEe6Y2JhJQ9iNuw" name="reviewChangedLaws1" content="feca8233-359b-44bf-b809-b05568b293bf" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_N1erAKmuEe6Y2JhJQ9iNuw" name="reviewChangedLaws" content="feca8233-359b-44bf-b809-b05568b293bf" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_HC9p6JL7Ee61TNd5fsODAQ">
             <inputs xmi:type="process:ContractInput" xmi:id="_Z8FYcJ0hEe6bo94_mk3qBw" name="approved" type="BOOLEAN">
               <mapping xmi:type="process:ContractInputMapping" xmi:id="_Z8FYcZ0hEe6bo94_mk3qBw"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_w6JkIKmtEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_w6JkIKmtEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" createMode="false"/>
             <inputs xmi:type="process:ContractInput" xmi:id="_MroHAKmuEe6Y2JhJQ9iNuw" name="lawsCodifiedInput" type="COMPLEX" multiple="true" dataReference="lawsCodified" createMode="false">
               <inputs xmi:type="process:ContractInput" xmi:id="_MroHAamuEe6Y2JhJQ9iNuw" name="persistenceId_string" createMode="false"/>
               <inputs xmi:type="process:ContractInput" xmi:id="_MroHAqmuEe6Y2JhJQ9iNuw" name="comments" type="COMPLEX" multiple="true" createMode="false">
@@ -1085,8 +1125,8 @@
         </elements>
       </elements>
       <data xmi:type="process:BusinessObjectData" xmi:id="_xiD1UJEaEe60StH_HzAl8Q" name="allLawsToCodify" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_o0tqcJ3uEe6rf9Dq1HpN-A" name="initAllLawsToCodify()" content="def lawList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;allLawsToCodifyInput.each{&#xD;&#xA;&#x9;//Add a new composed Law instance&#xD;&#xA;&#x9;lawList.add({ currentLawInput ->&#xD;&#xA;&#x9;&#x9;def lawVar = new rs.wepublishlaws.model.Law()&#xD;&#xA;&#x9;&#x9;lawVar.wordFile = currentLawInput.wordFile&#xD;&#xA;&#x9;&#x9;lawVar.scannedLaw = currentLawInput.scannedLaw&#xD;&#xA;&#x9;&#x9;lawVar.codificationInstructions = currentLawInput.codificationInstructions&#xD;&#xA;&#x9;&#x9;return lawVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return lawList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-          <referencedElements xmi:type="process:ContractInput" xmi:id="_o0tqcZ3uEe6rf9Dq1HpN-A" name="allLawsToCodifyInput" type="COMPLEX" multiple="true"/>
+        <defaultValue xmi:type="expression:Expression" xmi:id="_5ZxPQqnCEe6Y2JhJQ9iNuw" name="initAllLawsToCodify()" content="def lawList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;allLawsToCodifyInput.each{&#xD;&#xA;&#x9;//Add a new composed Law instance&#xD;&#xA;&#x9;lawList.add({ currentLawInput ->&#xD;&#xA;&#x9;&#x9;def lawVar = new rs.wepublishlaws.model.Law()&#xD;&#xA;&#x9;&#x9;lawVar.codificationInstructions = currentLawInput.codificationInstructions&#xD;&#xA;&#x9;&#x9;return lawVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return lawList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+          <referencedElements xmi:type="process:ContractInput" xmi:id="_5ZxPQ6nCEe6Y2JhJQ9iNuw" name="allLawsToCodifyInput" type="COMPLEX" multiple="true"/>
         </defaultValue>
       </data>
       <data xmi:type="process:Data" xmi:id="__zZ3MJEeEe60StH_HzAl8Q" name="hasQuestions" dataType="_5JL0XJEZEe60StH_HzAl8Q">
@@ -1106,9 +1146,6 @@
       </data>
       <data xmi:type="process:Data" xmi:id="_xXZ6kJz5Ee6bo94_mk3qBw" name="sendLawAnswers" dataType="_5JL0XJEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_xXZ6kZz5Ee6bo94_mk3qBw" name="false" content="false" returnType="java.lang.Boolean"/>
-      </data>
-      <data xmi:type="process:BusinessObjectData" xmi:id="_KVK9sJ0QEe6bo94_mk3qBw" name="codifiedLaws" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_KVK9sZ0QEe6bo94_mk3qBw" name="init_codifiedLaws()" content="return []" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List"/>
       </data>
       <data xmi:type="process:Data" xmi:id="_AZNcIJ0WEe6bo94_mk3qBw" name="isLawsOk" dataType="_5JL0XJEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_AZNcIZ0WEe6bo94_mk3qBw" content="" returnType="java.lang.Boolean"/>
@@ -1134,14 +1171,11 @@
       <data xmi:type="process:BusinessObjectData" xmi:id="_KaUXsJ9mEe6frM1CbCaWYg" name="lawsCodified" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law">
         <defaultValue xmi:type="expression:Expression" xmi:id="_KaU-wJ9mEe6frM1CbCaWYg" name="" content="" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Object"/>
       </data>
-      <data xmi:type="process:BusinessObjectData" xmi:id="_l6tYUJ9rEe6frM1CbCaWYg" name="lawsCodified1" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_l6tYUZ9rEe6frM1CbCaWYg" name="" content="" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Object"/>
-      </data>
       <formMapping xmi:type="process:FormMapping" xmi:id="_5JL0RJEZEe60StH_HzAl8Q">
-        <targetForm xmi:type="expression:Expression" xmi:id="_DQ5awJ9iEe6frM1CbCaWYg" name="sendLawsToCodify" content="ab012322-25d5-4ee9-b712-579dd5d984fd" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_6Ma0MKnCEe6Y2JhJQ9iNuw" name="sendLawsToCodify" content="ce222039-5ebd-4317-856f-46589da524b1" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_5JL0RpEZEe60StH_HzAl8Q">
-        <targetForm xmi:type="expression:Expression" xmi:id="_5JL0R5EZEe60StH_HzAl8Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_c82qEKm_Ee6Y2JhJQ9iNuw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </overviewFormMapping>
       <connections xmi:type="process:SequenceFlow" xmi:id="_5JL0SJEZEe60StH_HzAl8Q" target="_I5OlQJ3uEe6rf9Dq1HpN-A" source="_5JL0M5EZEe60StH_HzAl8Q">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_5JL0SZEZEe60StH_HzAl8Q"/>
@@ -1199,7 +1233,7 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_PgpUwJLjEe61TNd5fsODAQ"/>
         <condition xmi:type="expression:Expression" xmi:id="_PgpUwZLjEe61TNd5fsODAQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <connections xmi:type="process:SequenceFlow" xmi:id="__kec4JLrEe61TNd5fsODAQ" target="_Lfi58JOrEe6BhpaNsaVSQA" source="_I5OlQJ3uEe6rf9Dq1HpN-A">
+      <connections xmi:type="process:SequenceFlow" xmi:id="__kec4JLrEe61TNd5fsODAQ" target="_LFj-wKnHEe6Y2JhJQ9iNuw" source="_I5OlQJ3uEe6rf9Dq1HpN-A">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="__kfD8JLrEe61TNd5fsODAQ"/>
         <condition xmi:type="expression:Expression" xmi:id="__kfD8ZLrEe61TNd5fsODAQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
@@ -1365,7 +1399,7 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_limA0ZzaEe6v066PTcLYHQ"/>
         <condition xmi:type="expression:Expression" xmi:id="_limA0pzaEe6v066PTcLYHQ" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <connections xmi:type="process:SequenceFlow" xmi:id="_mYl0sJzaEe6v066PTcLYHQ" target="_-LH5wJLqEe61TNd5fsODAQ" source="_l5myoJzaEe6v066PTcLYHQ">
+      <connections xmi:type="process:SequenceFlow" xmi:id="_mYl0sJzaEe6v066PTcLYHQ" target="_YNSsAKmxEe6Y2JhJQ9iNuw" source="_l5myoJzaEe6v066PTcLYHQ">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_mYl0sZzaEe6v066PTcLYHQ"/>
         <condition xmi:type="expression:Expression" xmi:id="_mYl0spzaEe6v066PTcLYHQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
@@ -1387,20 +1421,19 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_gBOuYZ9pEe6frM1CbCaWYg"/>
         <condition xmi:type="expression:Expression" xmi:id="_gBOuYp9pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_PvYpkKnHEe6Y2JhJQ9iNuw" target="_Lfi58JOrEe6BhpaNsaVSQA" source="_LFj-wKnHEe6Y2JhJQ9iNuw">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_PvYpkanHEe6Y2JhJQ9iNuw"/>
+        <condition xmi:type="expression:Expression" xmi:id="_PvYpkqnHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
       <actors xmi:type="process:Actor" xmi:id="_5JL0S5EZEe60StH_HzAl8Q" name="Government Employee" initiator="true"/>
       <actors xmi:type="process:Actor" xmi:id="_PoVh0JEaEe60StH_HzAl8Q" name="Agency Attorney"/>
       <actors xmi:type="process:Actor" xmi:id="_MrEqMJOxEe6BhpaNsaVSQA" name="Second agency employee"/>
       <contract xmi:type="process:Contract" xmi:id="_5JL0TJEZEe60StH_HzAl8Q">
-        <inputs xmi:type="process:ContractInput" xmi:id="_o0scUJ3uEe6rf9Dq1HpN-A" name="allLawsToCodifyInput" type="COMPLEX" multiple="true" dataReference="allLawsToCodify">
-          <inputs xmi:type="process:ContractInput" xmi:id="_o0scUZ3uEe6rf9Dq1HpN-A" name="wordFile"/>
-          <inputs xmi:type="process:ContractInput" xmi:id="_o0scUp3uEe6rf9Dq1HpN-A" name="scannedLaw"/>
-          <inputs xmi:type="process:ContractInput" xmi:id="_o0scU53uEe6rf9Dq1HpN-A" name="codificationInstructions"/>
-        </inputs>
         <inputs xmi:type="process:ContractInput" xmi:id="_pZ1JsJ3uEe6rf9Dq1HpN-A" name="newLawsDocumentInput" type="FILE" multiple="true" dataReference="newLaws"/>
         <inputs xmi:type="process:ContractInput" xmi:id="_qFDQ8J3uEe6rf9Dq1HpN-A" name="newLawsPdfsDocumentInput" type="FILE" multiple="true" dataReference="newLawsPdfs"/>
-        <constraints xmi:type="process:ContractConstraint" xmi:id="_o0tDYJ3uEe6rf9Dq1HpN-A" expression="allLawsToCodifyInput?.wordFile.flatten().every{it!=null}" errorMessage="wordFile is mandatory for Law" name="mandatory_allLawsToCodifyInput_wordFile">
-          <inputNames>allLawsToCodifyInput</inputNames>
-        </constraints>
+        <inputs xmi:type="process:ContractInput" xmi:id="_5ZxPQKnCEe6Y2JhJQ9iNuw" name="allLawsToCodifyInput" type="COMPLEX" multiple="true" dataReference="allLawsToCodify">
+          <inputs xmi:type="process:ContractInput" xmi:id="_5ZxPQanCEe6Y2JhJQ9iNuw" name="codificationInstructions"/>
+        </inputs>
       </contract>
       <documents xmi:type="process:Document" xmi:id="_wrc6AJ3qEe6rf9Dq1HpN-A" name="newLaws" documentType="CONTRACT" multiple="true" contractInput="_pZ1JsJ3uEe6rf9Dq1HpN-A">
         <mimeType xmi:type="expression:Expression" xmi:id="_wrc6AZ3qEe6rf9Dq1HpN-A" name="" content="" returnTypeFixed="true"/>
@@ -2371,7 +2404,7 @@
     <datatypes xmi:type="process:JavaType" xmi:id="_5JL0YpEZEe60StH_HzAl8Q" name="Java_object"/>
     <datatypes xmi:type="process:XMLType" xmi:id="_5JL0Y5EZEe60StH_HzAl8Q" name="XML"/>
     <datatypes xmi:type="process:BusinessObjectType" xmi:id="_5JL0ZJEZEe60StH_HzAl8Q" name="Business_Object"/>
-    <messageConnections xmi:type="process:MessageFlow" xmi:id="_vf9CkJOqEe6BhpaNsaVSQA" name="Start contract termination" target="_r8qiAJOqEe6BhpaNsaVSQA" source="_-LH5wJLqEe61TNd5fsODAQ"/>
+    <messageConnections xmi:type="process:MessageFlow" xmi:id="_vf9CkJOqEe6BhpaNsaVSQA" name="Start contract termination" target="_r8qiAJOqEe6BhpaNsaVSQA" source="_YNSsAKmxEe6Y2JhJQ9iNuw"/>
   </process:MainProcess>
   <notation:Diagram xmi:id="_5JL0ZZEZEe60StH_HzAl8Q" type="Process" element="_5JL0MJEZEe60StH_HzAl8Q" name="MyDiagram" measurementUnit="Pixel">
     <children xmi:type="notation:Node" xmi:id="_8xbVIJOpEe6BhpaNsaVSQA" type="2007" element="_8o4dIJOpEe6BhpaNsaVSQA">
@@ -2405,12 +2438,6 @@
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_5JL0cZEZEe60StH_HzAl8Q" y="5"/>
               </children>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5JL0cpEZEe60StH_HzAl8Q" x="96" y="69"/>
-            </children>
-            <children xmi:type="notation:Shape" xmi:id="_-LJu8pLqEe61TNd5fsODAQ" type="3011" element="_-LH5wJLqEe61TNd5fsODAQ" fontName="Segoe UI">
-              <children xmi:type="notation:DecorationNode" xmi:id="_-LJu9JLqEe61TNd5fsODAQ" type="5028">
-                <layoutConstraint xmi:type="notation:Location" xmi:id="_-LKWAJLqEe61TNd5fsODAQ" y="5"/>
-              </children>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-LJu85LqEe61TNd5fsODAQ" x="350" y="76" width="30" height="30"/>
             </children>
             <children xmi:type="notation:Shape" xmi:id="_OOA4IJL3Ee61TNd5fsODAQ" type="3005" element="_OOAREJL3Ee61TNd5fsODAQ" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_OOA4IZL3Ee61TNd5fsODAQ" type="5005" element="_OOAREJL3Ee61TNd5fsODAQ"/>
@@ -2502,6 +2529,16 @@
               <children xmi:type="notation:DecorationNode" xmi:id="_I55ToJ3uEe6rf9Dq1HpN-A" type="5018"/>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_I54FgZ3uEe6rf9Dq1HpN-A" x="53" y="160" width="116" height="57"/>
             </children>
+            <children xmi:type="notation:Shape" xmi:id="_YNZZsKmxEe6Y2JhJQ9iNuw" type="3014" element="_YNSsAKmxEe6Y2JhJQ9iNuw" fontName="Segoe UI">
+              <children xmi:type="notation:DecorationNode" xmi:id="_YNZZsqmxEe6Y2JhJQ9iNuw" type="5030">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_YNZZs6mxEe6Y2JhJQ9iNuw" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YNZZsamxEe6Y2JhJQ9iNuw" x="350" y="76" width="30" height="30"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_LHyzYKnHEe6Y2JhJQ9iNuw" type="3028" element="_LFj-wKnHEe6Y2JhJQ9iNuw" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_LH46AKnHEe6Y2JhJQ9iNuw" type="5018"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LHyzYanHEe6Y2JhJQ9iNuw" x="61" y="410"/>
+            </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_5JL0c5EZEe60StH_HzAl8Q"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_5JL0dJEZEe60StH_HzAl8Q" fontName="Segoe UI"/>
@@ -2572,7 +2609,7 @@
             </children>
             <children xmi:type="notation:Shape" xmi:id="_Lfi5-ZOrEe6BhpaNsaVSQA" type="3028" element="_Lfi58JOrEe6BhpaNsaVSQA" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_Lfi5-5OrEe6BhpaNsaVSQA" type="5018"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lfi5-pOrEe6BhpaNsaVSQA" x="42" y="10" width="140" height="69"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lfi5-pOrEe6BhpaNsaVSQA" x="41" y="10" width="140" height="69"/>
             </children>
             <children xmi:type="notation:Shape" xmi:id="_MIskqZOrEe6BhpaNsaVSQA" type="3028" element="_MIskoJOrEe6BhpaNsaVSQA" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_MIskq5OrEe6BhpaNsaVSQA" type="5018"/>
@@ -2992,14 +3029,14 @@
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_PgpUxJLjEe61TNd5fsODAQ" points="[-42, 25, 0, -97]$[-42, 101, 0, -21]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PgrJ8JLjEe61TNd5fsODAQ" id="(1.0,0.5)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="__kfD8pLrEe61TNd5fsODAQ" type="4001" element="__kec4JLrEe61TNd5fsODAQ" source="_I54FgJ3uEe6rf9Dq1HpN-A" target="_Lfi5-ZOrEe6BhpaNsaVSQA" roundedBendpointsRadius="10" routing="Rectilinear">
+    <edges xmi:type="notation:Connector" xmi:id="__kfD8pLrEe61TNd5fsODAQ" type="4001" element="__kec4JLrEe61TNd5fsODAQ" source="_I54FgJ3uEe6rf9Dq1HpN-A" target="_LHyzYKnHEe6Y2JhJQ9iNuw" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="__kfrAJLrEe61TNd5fsODAQ" type="6001">
         <layoutConstraint xmi:type="notation:Location" xmi:id="__kfrAZLrEe61TNd5fsODAQ" y="-10"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="__kfD85LrEe61TNd5fsODAQ" fontName="Segoe UI"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__kfD9JLrEe61TNd5fsODAQ" points="[-59, 29, -10, -591]$[-59, 606, -10, -14]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__kfD9JLrEe61TNd5fsODAQ" points="[-59, 29, -4, -194]$[-59, 222, -4, -1]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__kgSEJLrEe61TNd5fsODAQ" id="(1.0,0.5)"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dPaAoJ9hEe6frM1CbCaWYg" id="(0.5571428571428572,0.2028985507246377)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dPaAoJ9hEe6frM1CbCaWYg" id="(0.53,0.02)"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_CkeqMZLsEe61TNd5fsODAQ" type="4001" element="_CkdcEJLsEe61TNd5fsODAQ" source="_Lfi5-ZOrEe6BhpaNsaVSQA" target="_rs16MJLiEe61TNd5fsODAQ" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_CkfRQJLsEe61TNd5fsODAQ" type="6001">
@@ -3177,7 +3214,7 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ure4uJOqEe6BhpaNsaVSQA" id="(1.0,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ure4uZOqEe6BhpaNsaVSQA" id="(0.14,0.4)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_vf9CkZOqEe6BhpaNsaVSQA" type="4002" element="_vf9CkJOqEe6BhpaNsaVSQA" source="_-LJu8pLqEe61TNd5fsODAQ" target="_r8qiBJOqEe6BhpaNsaVSQA" roundedBendpointsRadius="10" routing="Rectilinear">
+    <edges xmi:type="notation:Connector" xmi:id="_vf9CkZOqEe6BhpaNsaVSQA" type="4002" element="_vf9CkJOqEe6BhpaNsaVSQA" source="_YNZZsKmxEe6Y2JhJQ9iNuw" target="_r8qiBJOqEe6BhpaNsaVSQA" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_vf9ClJOqEe6BhpaNsaVSQA" type="6003">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_vf9ClZOqEe6BhpaNsaVSQA" x="19" y="-59"/>
       </children>
@@ -3318,7 +3355,7 @@
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lirgYpzaEe6v066PTcLYHQ" points="[0, 0, -65, 9]$[61, -21, -4, -12]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_litVkJzaEe6v066PTcLYHQ" id="(1.0,1.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_mYl0s5zaEe6v066PTcLYHQ" type="4001" element="_mYl0sJzaEe6v066PTcLYHQ" source="_l5uHY5zaEe6v066PTcLYHQ" target="_-LJu8pLqEe61TNd5fsODAQ" roundedBendpointsRadius="10" routing="Rectilinear">
+    <edges xmi:type="notation:Connector" xmi:id="_mYl0s5zaEe6v066PTcLYHQ" type="4001" element="_mYl0sJzaEe6v066PTcLYHQ" source="_l5uHY5zaEe6v066PTcLYHQ" target="_YNZZsKmxEe6Y2JhJQ9iNuw" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_mYl0tpzaEe6v066PTcLYHQ" type="6001">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_mYl0t5zaEe6v066PTcLYHQ" y="-10"/>
       </children>
@@ -3618,6 +3655,14 @@
       <styles xmi:type="notation:FontStyle" xmi:id="_lvt7YqlSEe6t1s4qUd1LeA" fontName="Segoe UI"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lvt7Y6lSEe6t1s4qUd1LeA" points="[-15, -2, 54, -76]$[-15, 29, 54, -45]$[-61, 29, 8, -45]$[-61, 61, 8, -13]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lvuicKlSEe6t1s4qUd1LeA" id="(1.0,1.0)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_PvaewKnHEe6Y2JhJQ9iNuw" type="4001" element="_PvYpkKnHEe6Y2JhJQ9iNuw" source="_LHyzYKnHEe6Y2JhJQ9iNuw" target="_Lfi5-ZOrEe6BhpaNsaVSQA" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_Pvaew6nHEe6Y2JhJQ9iNuw" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_PvaexKnHEe6Y2JhJQ9iNuw" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_PvaewanHEe6Y2JhJQ9iNuw" fontName="Segoe UI"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_PvaewqnHEe6Y2JhJQ9iNuw" points="[-51, 21, -1, -368]$[-51, 355, -1, -34]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PvhMcKnHEe6Y2JhJQ9iNuw" id="(1.0,0.58)"/>
     </edges>
   </notation:Diagram>
 </xmi:XMI>

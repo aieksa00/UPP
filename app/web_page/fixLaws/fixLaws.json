@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "2e078953-aaa4-473c-a106-8619fb3d5662",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704227924821,
+  "lastUpdate" : 1704249281614,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -212,9 +212,53 @@
                         "lg" : 12
                       },
                       "propertyValues" : {
-                        "labelHidden" : {
+                        "showPreview" : {
                           "type" : "constant",
                           "value" : false
+                        },
+                        "hidden" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "cssClasses" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "document" : {
+                          "type" : "variable",
+                          "value" : "context.codifiedLaws_ref[$index]"
+                        },
+                        "type" : {
+                          "type" : "constant",
+                          "value" : "Process document"
+                        },
+                        "dimension" : {
+                          "type" : "constant",
+                          "value" : 12
+                        },
+                        "url" : {
+                          "type" : "constant"
+                        }
+                      },
+                      "reference" : "41314288-be24-415a-bb52-0f65038a100f",
+                      "hasValidationError" : false,
+                      "id" : "pbFileViewer",
+                      "description" : ""
+                    }
+                  ],
+                  [
+                    {
+                      "type" : "component",
+                      "dimension" : {
+                        "md" : 12,
+                        "sm" : 11,
+                        "xs" : 11,
+                        "lg" : 12
+                      },
+                      "propertyValues" : {
+                        "labelHidden" : {
+                          "type" : "constant",
+                          "value" : true
                         },
                         "hidden" : {
                           "type" : "constant",
@@ -230,65 +274,43 @@
                         },
                         "labelWidth" : {
                           "type" : "constant",
-                          "value" : 1
-                        },
-                        "readOnly" : {
-                          "type" : "constant",
-                          "value" : false
+                          "value" : 4
                         },
                         "label" : {
                           "type" : "interpolation",
-                          "value" : "Word File"
+                          "value" : "Codified Laws"
                         },
                         "placeholder" : {
-                          "type" : "constant"
-                        },
-                        "type" : {
                           "type" : "constant",
-                          "value" : "text"
+                          "value" : "Browse to update the file..."
                         },
                         "dimension" : {
                           "type" : "constant",
-                          "value" : 12
+                          "value" : 11
                         },
                         "value" : {
                           "type" : "variable",
-                          "value" : "$item.wordFile"
+                          "value" : "context.codifiedLaws_ref[$index].newValue"
                         },
                         "required" : {
+                          "type" : "expression",
+                          "value" : "!$item.id"
+                        },
+                        "url" : {
                           "type" : "constant",
-                          "value" : true
+                          "value" : "../API/formFileUpload"
                         },
                         "allowHTML" : {
                           "type" : "constant",
                           "value" : false
                         },
-                        "minLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "maxLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "debounce" : {
-                          "type" : "constant",
-                          "value" : 0
-                        },
-                        "min" : {
-                          "type" : "constant"
-                        },
-                        "max" : {
-                          "type" : "constant"
-                        },
-                        "step" : {
-                          "type" : "constant",
-                          "value" : 1
+                        "errorContent" : {
+                          "type" : "variable"
                         }
                       },
-                      "reference" : "e212a3d9-ae1f-44dd-8c16-03dd99a00988",
+                      "reference" : "5b3168cb-5ccb-4c6c-9b9f-76d250282791",
                       "hasValidationError" : false,
-                      "id" : "pbInput",
+                      "id" : "pbUpload",
                       "description" : ""
                     }
                   ],
@@ -410,219 +432,6 @@
                             "reference" : "2c3f1e1f-977a-4ac0-9b09-38c3624d073f",
                             "hasValidationError" : false,
                             "id" : "pbText",
-                            "description" : ""
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                ]
-              }
-            ],
-            [
-              {
-                "type" : "container",
-                "dimension" : {
-                  "md" : 12,
-                  "sm" : 12,
-                  "xs" : 12,
-                  "lg" : 12
-                },
-                "propertyValues" : {
-                  "repeatedCollection" : {
-                    "type" : "variable"
-                  },
-                  "hidden" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "cssClasses" : {
-                    "type" : "constant",
-                    "value" : ""
-                  },
-                  "dimension" : {
-                    "type" : "constant",
-                    "value" : 12
-                  }
-                },
-                "reference" : "55490860-7fcc-4d52-a7ae-a5b553d72660",
-                "hasValidationError" : false,
-                "id" : "pbContainer",
-                "rows" : [
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "level" : {
-                          "type" : "constant",
-                          "value" : "Level 4"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "text" : {
-                          "type" : "interpolation",
-                          "value" : "Codified Laws"
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "bfa21824-58d5-4a7b-b0d8-d8b7440f9ef3",
-                      "hasValidationError" : false,
-                      "id" : "pbTitle",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "container",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "repeatedCollection" : {
-                          "type" : "variable",
-                          "value" : "context.codifiedLaws_ref"
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        }
-                      },
-                      "reference" : "26110932-847a-4150-9d83-0fcf6b6ae8ce",
-                      "hasValidationError" : false,
-                      "id" : "pbContainer",
-                      "rows" : [
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 12,
-                              "sm" : 12,
-                              "xs" : 12,
-                              "lg" : 12
-                            },
-                            "propertyValues" : {
-                              "showPreview" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "document" : {
-                                "type" : "variable",
-                                "value" : "$item"
-                              },
-                              "type" : {
-                                "type" : "constant",
-                                "value" : "Process document"
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 12
-                              },
-                              "url" : {
-                                "type" : "constant"
-                              }
-                            },
-                            "reference" : "41314288-be24-415a-bb52-0f65038a100f",
-                            "hasValidationError" : false,
-                            "id" : "pbFileViewer",
-                            "description" : ""
-                          }
-                        ],
-                        [
-                          {
-                            "type" : "component",
-                            "dimension" : {
-                              "md" : 11,
-                              "sm" : 11,
-                              "xs" : 11,
-                              "lg" : 11
-                            },
-                            "propertyValues" : {
-                              "labelHidden" : {
-                                "type" : "constant",
-                                "value" : true
-                              },
-                              "hidden" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "labelPosition" : {
-                                "type" : "constant",
-                                "value" : "top"
-                              },
-                              "cssClasses" : {
-                                "type" : "constant",
-                                "value" : ""
-                              },
-                              "labelWidth" : {
-                                "type" : "constant",
-                                "value" : 4
-                              },
-                              "label" : {
-                                "type" : "interpolation",
-                                "value" : "Codified Laws"
-                              },
-                              "placeholder" : {
-                                "type" : "constant",
-                                "value" : "Browse to update the file..."
-                              },
-                              "dimension" : {
-                                "type" : "constant",
-                                "value" : 11
-                              },
-                              "value" : {
-                                "type" : "variable",
-                                "value" : "$item.newValue"
-                              },
-                              "required" : {
-                                "type" : "expression",
-                                "value" : "!$item.id"
-                              },
-                              "url" : {
-                                "type" : "constant",
-                                "value" : "../API/formFileUpload"
-                              }
-                            },
-                            "reference" : "5b3168cb-5ccb-4c6c-9b9f-76d250282791",
-                            "hasValidationError" : false,
-                            "id" : "pbUpload",
                             "description" : ""
                           }
                         ]
@@ -757,6 +566,14 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "labelPosition" : {
+                    "type" : "constant",
+                    "value" : "top"
+                  },
+                  "labelWidth" : {
+                    "type" : "constant",
+                    "value" : 4
                   }
                 },
                 "reference" : "b26bd857-b1b6-484e-be2c-8eaa79edebc8",
