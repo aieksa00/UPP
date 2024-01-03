@@ -322,36 +322,6 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_uR0MwJOwEe6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_uR0MwpOwEe6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:ScriptTask" xmi:id="_KY7PIJO2Ee6BhpaNsaVSQA" name="Change agency employee from message">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_KY7PIpO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_KY7PIZO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <stepSummary xmi:type="expression:Expression" xmi:id="_KY7PI5O2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <loopCondition xmi:type="expression:Expression" xmi:id="_KY7PJJO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-          <loopMaximum xmi:type="expression:Expression" xmi:id="_KY7PJZO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_KY7PJpO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <iteratorExpression xmi:type="expression:Expression" xmi:id="_KY7PKJO2Ee6BhpaNsaVSQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
-          <completionCondition xmi:type="expression:Expression" xmi:id="_KY7PJ5O2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-        </elements>
-        <elements xmi:type="process:ScriptTask" xmi:id="_OCfW0JO2Ee6BhpaNsaVSQA" name="Change employee from message">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_OCfW0ZO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_OCfW0pO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <stepSummary xmi:type="expression:Expression" xmi:id="_OCfW05O2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <loopCondition xmi:type="expression:Expression" xmi:id="_OCfW1JO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-          <loopMaximum xmi:type="expression:Expression" xmi:id="_OCfW1ZO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_OCfW1pO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <iteratorExpression xmi:type="expression:Expression" xmi:id="_OCfW15O2Ee6BhpaNsaVSQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
-          <completionCondition xmi:type="expression:Expression" xmi:id="_OCfW2JO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-        </elements>
-        <elements xmi:type="process:ScriptTask" xmi:id="_OpVUYJO2Ee6BhpaNsaVSQA" name=" Change government employee from message">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_OpVUYZO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_OpVUYpO2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <stepSummary xmi:type="expression:Expression" xmi:id="_OpVUY5O2Ee6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
-          <loopCondition xmi:type="expression:Expression" xmi:id="_OpVUZJO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-          <loopMaximum xmi:type="expression:Expression" xmi:id="_OpVUZZO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_OpVUZpO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
-          <iteratorExpression xmi:type="expression:Expression" xmi:id="_OpVUZ5O2Ee6BhpaNsaVSQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
-          <completionCondition xmi:type="expression:Expression" xmi:id="_OpVUaJO2Ee6BhpaNsaVSQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-        </elements>
         <elements xmi:type="process:XORGateway" xmi:id="_ozPKAJ0NEe6bo94_mk3qBw" name="Gateway1" outgoing="_tfVkapOsEe6BhpaNsaVSQA _tfVkdJOsEe6BhpaNsaVSQA" incoming="_tfVkfpOsEe6BhpaNsaVSQA">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_tfVkH5OsEe6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_tfVkIJOsEe6BhpaNsaVSQA" name="" content="" returnTypeFixed="true"/>
@@ -957,7 +927,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_dOMmF59pEe6frM1CbCaWYg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_dOMmFp9pEe6frM1CbCaWYg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_dONNIJ9pEe6frM1CbCaWYg">
-            <targetForm xmi:type="expression:Expression" xmi:id="_mHOToKnaEe6Y2JhJQ9iNuw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_QeHTYKptEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_dOMmGJ9pEe6frM1CbCaWYg">
             <inputs xmi:type="process:ContractInput" xmi:id="_zGS5gKnXEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
@@ -1105,21 +1075,49 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_My_24KpJEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_MzAd8KpJEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <correlation xmi:type="expression:TableExpression" xmi:id="_9w6r4KpVEe6JkdMnwtTf9A"/>
+          <messageContent xmi:type="expression:Operation" xmi:id="_8yTGgKpgEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_8yTGgapgEe6IfZI-sCbFwQ" name="durationOfCodification" content="durationOfCodification" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_CxMG0KphEe6IfZI-sCbFwQ" name="durationOfCodification" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_8yTGgqpgEe6IfZI-sCbFwQ" name="newDeadline" content="newDeadline" type="MESSAGE_ID_TYPE" returnType="java.util.Date"/>
+            <operator xmi:type="expression:Operator" xmi:id="_8yTGg6pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateCatchMessageEvent" xmi:id="_ne1mYKpUEe6JkdMnwtTf9A" name="Change Government Employee and Continue" event="Change Government Employee and Continue Message" incomingMessag="_wd2v0KpUEe6JkdMnwtTf9A">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_kPNBoapUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_kPNBoKpUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_kPNBoqpUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
+          <messageContent xmi:type="expression:Operation" xmi:id="_6mIw8KpgEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_6mIw8apgEe6IfZI-sCbFwQ" name="idOfGovernmentEmployee" content="idOfGovernmentEmployee" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_basMIKphEe6IfZI-sCbFwQ" name="idOfGovernmentEmployee" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_6mIw8qpgEe6IfZI-sCbFwQ" name="govEmployeeId" content="govEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_6mIw86pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateCatchMessageEvent" xmi:id="_9MaGEKpUEe6JkdMnwtTf9A" name="Change Agency Employee and Continue" event="Change Agency Employee and Continue Message" incomingMessag="_TY2TEKpVEe6JkdMnwtTf9A">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_9MatIapUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_9MatIKpUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_9MatIqpUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
+          <messageContent xmi:type="expression:Operation" xmi:id="_8FnmsKpgEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_8FnmsapgEe6IfZI-sCbFwQ" name="idOfPrimaryAttorney" content="idOfPrimaryAttorney" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_anra0KphEe6IfZI-sCbFwQ" name="idOfPrimaryAttorney" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_8FnmsqpgEe6IfZI-sCbFwQ" name="newAgencyEmployeeId" content="newAgencyEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_8Fnms6pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateCatchMessageEvent" xmi:id="_Xi6fwKpVEe6JkdMnwtTf9A" name="Continue with New Deadline" event="Continue with New Deadline Message" incomingMessag="_ct1FcKpVEe6JkdMnwtTf9A">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_Xi7G0apVEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_Xi7G0KpVEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_Xi7G0qpVEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
+          <messageContent xmi:type="expression:Operation" xmi:id="_7fW38KpgEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_7fW38apgEe6IfZI-sCbFwQ" name="durationOfCodification" content="durationOfCodification" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_cdOnMKphEe6IfZI-sCbFwQ" name="durationOfCodification" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_7fW38qpgEe6IfZI-sCbFwQ" name="newDeadline" content="newDeadline" type="MESSAGE_ID_TYPE" returnType="java.util.Date"/>
+            <operator xmi:type="expression:Operator" xmi:id="_7fW386pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateThrowMessageEvent" xmi:id="_YNSsAKmxEe6Y2JhJQ9iNuw" name="Start contract termination" incoming="_mYl0sJzaEe6v066PTcLYHQ" outgoingMessages="_bLMGoKpYEe6IfZI-sCbFwQ">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_V022MZFhEe6uNcOCVSbY0w" name="" content="" returnTypeFixed="true"/>
@@ -1132,9 +1130,17 @@
             <targetProcessExpression xmi:type="expression:Expression" xmi:id="_bLH1MKpYEe6IfZI-sCbFwQ" name="Contract Termination" content="Contract Termination"/>
             <targetElementExpression xmi:type="expression:Expression" xmi:id="_bLKRcKpYEe6IfZI-sCbFwQ" name="Codification Timer Expired" content="Codification Timer Expired"/>
             <messageContent xmi:type="expression:TableExpression" xmi:id="_1EWihZLqEe61TNd5fsODAQ">
-              <expressions xmi:type="expression:ListExpression" xmi:id="_1EWihpLqEe61TNd5fsODAQ">
-                <expressions xmi:type="expression:Expression" xmi:id="_1EWih5LqEe61TNd5fsODAQ" name="processID" content="processID" returnTypeFixed="true"/>
-                <expressions xmi:type="expression:Expression" xmi:id="_1EWiiJLqEe61TNd5fsODAQ" name="Test" content="Test"/>
+              <expressions xmi:type="expression:ListExpression" xmi:id="_eUIl0KpeEe6IfZI-sCbFwQ">
+                <expressions xmi:type="expression:Expression" xmi:id="_eUIl0apeEe6IfZI-sCbFwQ" name="govEmployeeId" content="govEmployeeId" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_eUIl0qpeEe6IfZI-sCbFwQ" name="idOfGovernmentEmployee" content="idOfGovernmentEmployee" type="TYPE_VARIABLE" returnType="java.lang.Long">
+                  <referencedElements xmi:type="process:Data" xmi:id="_eUIl06peEe6IfZI-sCbFwQ" name="idOfGovernmentEmployee" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+                </expressions>
+              </expressions>
+              <expressions xmi:type="expression:ListExpression" xmi:id="_eUJM4KpeEe6IfZI-sCbFwQ">
+                <expressions xmi:type="expression:Expression" xmi:id="_eUJM4apeEe6IfZI-sCbFwQ" name="agencyEmployeeId" content="agencyEmployeeId" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_eUJM4qpeEe6IfZI-sCbFwQ" name="idOfPrimaryAttorney" content="idOfPrimaryAttorney" type="TYPE_VARIABLE" returnType="java.lang.Long">
+                  <referencedElements xmi:type="process:Data" xmi:id="_eUJM46peEe6IfZI-sCbFwQ" name="idOfPrimaryAttorney" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+                </expressions>
               </expressions>
             </messageContent>
           </events>
@@ -1144,6 +1150,7 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_l5uHYJzaEe6v066PTcLYHQ" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_l5uHYpzaEe6v066PTcLYHQ" name="" content="" returnTypeFixed="true"/>
         </elements>
+        <elements xmi:type="process:TextAnnotation" xmi:id="_dS4c0KphEe6IfZI-sCbFwQ" text="Promeni skripte kasnije"/>
       </elements>
       <data xmi:type="process:BusinessObjectData" xmi:id="_xiD1UJEaEe60StH_HzAl8Q" name="allLawsToCodify" multiple="true" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.Law">
         <defaultValue xmi:type="expression:Expression" xmi:id="_5ZxPQqnCEe6Y2JhJQ9iNuw" name="initAllLawsToCodify()" content="def lawList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;allLawsToCodifyInput.each{&#xD;&#xA;&#x9;//Add a new composed Law instance&#xD;&#xA;&#x9;lawList.add({ currentLawInput ->&#xD;&#xA;&#x9;&#x9;def lawVar = new rs.wepublishlaws.model.Law()&#xD;&#xA;&#x9;&#x9;lawVar.codificationInstructions = currentLawInput.codificationInstructions&#xD;&#xA;&#x9;&#x9;return lawVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return lawList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
@@ -1500,17 +1507,17 @@
           <stepSummary xmi:type="expression:Expression" xmi:id="_FqGUsqlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
         </elements>
         <elements xmi:type="process:Task" xmi:id="_PjNu4KlQEe6t1s4qUd1LeA" name="Fill out report form government" outgoing="_axXCUKlQEe6t1s4qUd1LeA" incoming="_Vcuf8KlQEe6t1s4qUd1LeA" actor="_ozD38KlPEe6t1s4qUd1LeA" overrideActorsOfTheLane="false">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_PjNu4alQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_PjNu4qlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_PjNu4alQEe6t1s4qUd1LeA" name="Contract Termination" content="Contract Termination" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_PjNu4qlQEe6t1s4qUd1LeA" name="Explain why did this happen" content="Explain why did this happen" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_PjNu46lQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_PjNu5KlQEe6t1s4qUd1LeA">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_PjNu5alQEe6t1s4qUd1LeA" name="govReportForm" content="govReportForm" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ContractTerminationForm">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_PjNu5qlQEe6t1s4qUd1LeA" name="govReportForm" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.ContractTerminationForm"/>
+          <operations xmi:type="expression:Operation" xmi:id="_77dHoqpsEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_77dHo6psEe6IfZI-sCbFwQ" name="governmentReportForm" content="governmentReportForm" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ContractTerminationForm">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_77dHpKpsEe6IfZI-sCbFwQ" name="governmentReportForm" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.ContractTerminationForm"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_PjNu56lQEe6t1s4qUd1LeA" name="govReportFormInput.terminationReason" content="govReportFormInput?.terminationReason" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_PjNu6KlQEe6t1s4qUd1LeA" name="govReportFormInput" type="COMPLEX"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_77dHpapsEe6IfZI-sCbFwQ" name="governmentReportFormInput.terminationReason" content="governmentReportFormInput?.terminationReason" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_77dHpqpsEe6IfZI-sCbFwQ" name="governmentReportFormInput" type="COMPLEX"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_PjNu6alQEe6t1s4qUd1LeA" type="JAVA_METHOD" expression="setTerminationReason">
+            <operator xmi:type="expression:Operator" xmi:id="_77dHp6psEe6IfZI-sCbFwQ" type="JAVA_METHOD" expression="setTerminationReason">
               <inputTypes>java.lang.String</inputTypes>
             </operator>
           </operations>
@@ -1520,11 +1527,20 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_PjNu7alQEe6t1s4qUd1LeA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_PjNu7qlQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_PjNu76lQEe6t1s4qUd1LeA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_-Cj3YKlWEe6t1s4qUd1LeA" name="contractTerminationGovForm" content="d5a6c097-f0e6-4aa5-8d1a-508dd2ea0741" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_9siqwKpsEe6IfZI-sCbFwQ" name="contractTerminationGovernmentForm" content="9b007095-0479-41e9-8264-3457b5b05a17" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
+          <filters xmi:type="process:ActorFilter" xmi:id="_-DbCEKpeEe6IfZI-sCbFwQ" name="GovernmentEmployee" definitionId="bonita-actorfilter-single-user" definitionVersion="1.0.0">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_-DbCEapeEe6IfZI-sCbFwQ" definitionId="bonita-actorfilter-single-user" version="1.0.0">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_-DbCEqpeEe6IfZI-sCbFwQ" key="userId">
+                <expression xmi:type="expression:Expression" xmi:id="_-DbCE6peEe6IfZI-sCbFwQ" name="oldGovernmentEmployeeId" content="oldGovernmentEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Data" xmi:id="_-DbCFKpeEe6IfZI-sCbFwQ" name="oldGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+                </expression>
+              </parameters>
+            </configuration>
+          </filters>
           <contract xmi:type="process:Contract" xmi:id="_PjNu8alQEe6t1s4qUd1LeA">
-            <inputs xmi:type="process:ContractInput" xmi:id="_PjNu8qlQEe6t1s4qUd1LeA" name="govReportFormInput" type="COMPLEX" dataReference="govReportForm">
-              <inputs xmi:type="process:ContractInput" xmi:id="_PjNu86lQEe6t1s4qUd1LeA" name="terminationReason"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_77dHoKpsEe6IfZI-sCbFwQ" name="governmentReportFormInput" type="COMPLEX" dataReference="governmentReportForm">
+              <inputs xmi:type="process:ContractInput" xmi:id="_77dHoapsEe6IfZI-sCbFwQ" name="terminationReason"/>
             </inputs>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_PjNu9KlQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -1533,6 +1549,20 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_As3lsalQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_As3lsKlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_As3lsqlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
+          <messageContent xmi:type="expression:Operation" xmi:id="_f-EYEKpeEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_f-EYEapeEe6IfZI-sCbFwQ" name="oldGovernmentEmployeeId" content="oldGovernmentEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_1YFpoKpeEe6IfZI-sCbFwQ" name="oldGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_f-EYEqpeEe6IfZI-sCbFwQ" name="govEmployeeId" content="govEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_f-EYE6peEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
+          <messageContent xmi:type="expression:Operation" xmi:id="_f-E_IKpeEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_f-E_IapeEe6IfZI-sCbFwQ" name="oldAgencyEmployeeId" content="oldAgencyEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_2rubwKpeEe6IfZI-sCbFwQ" name="oldAgencyEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_f-E_IqpeEe6IfZI-sCbFwQ" name="agencyEmployeeId" content="agencyEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_f-E_I6peEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_avugEKlPEe6t1s4qUd1LeA" name="Government Prime Minister Lane" actor="_va8K4KlPEe6t1s4qUd1LeA">
@@ -1542,19 +1572,19 @@
           <stepSummary xmi:type="expression:Expression" xmi:id="_ZxVIsqlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
         </elements>
         <elements xmi:type="process:Task" xmi:id="_ohxeMKlQEe6t1s4qUd1LeA" name="Review report government" outgoing="_wqxloKlQEe6t1s4qUd1LeA" incoming="_rjb4YKlQEe6t1s4qUd1LeA" actor="_va8K4KlPEe6t1s4qUd1LeA" overrideActorsOfTheLane="false">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_ohxeMalQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_ohxeMalQEe6t1s4qUd1LeA" name="Review of Employee's Report" content="Review of Employee's Report" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_ohxeMqlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_ohxeM6lQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_ohxeNKlQEe6t1s4qUd1LeA">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_ohxeNalQEe6t1s4qUd1LeA" name="governmentReportApprovalStatus" content="governmentReportApprovalStatus" type="TYPE_VARIABLE" returnType="java.lang.Boolean">
-              <referencedElements xmi:type="process:Data" xmi:id="_ohxeNqlQEe6t1s4qUd1LeA" name="governmentReportApprovalStatus" dataType="_5JL0XJEZEe60StH_HzAl8Q"/>
+          <operations xmi:type="expression:Operation" xmi:id="_5Zj6AKppEe6IfZI-sCbFwQ">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5Zj6AappEe6IfZI-sCbFwQ" name="governmentReportApprovalStatus" content="governmentReportApprovalStatus" type="TYPE_VARIABLE" returnType="java.lang.Boolean">
+              <referencedElements xmi:type="process:Data" xmi:id="_6yZ8QKppEe6IfZI-sCbFwQ" name="governmentReportApprovalStatus" dataType="_5JL0XJEZEe60StH_HzAl8Q"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_ohxeN6lQEe6t1s4qUd1LeA" name="isApproved" content="isApproved" type="TYPE_CONTRACT_INPUT" returnType="java.lang.Boolean">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_ohxeOKlQEe6t1s4qUd1LeA" name="isApproved" type="BOOLEAN">
-                <mapping xmi:type="process:ContractInputMapping" xmi:id="_ohxeOalQEe6t1s4qUd1LeA"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_5Zj6AqppEe6IfZI-sCbFwQ" name="isApproved" content="isApproved" type="TYPE_CONTRACT_INPUT" returnType="java.lang.Boolean">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_7hsEIKppEe6IfZI-sCbFwQ" name="isApproved" type="BOOLEAN">
+                <mapping xmi:type="process:ContractInputMapping" xmi:id="_7hsEIappEe6IfZI-sCbFwQ"/>
               </referencedElements>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_ohxeOqlQEe6t1s4qUd1LeA" type="ASSIGNMENT"/>
+            <operator xmi:type="expression:Operator" xmi:id="_5Zj6A6ppEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
           </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_ohxeO6lQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_ohxePKlQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -1562,14 +1592,14 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_ohxePqlQEe6t1s4qUd1LeA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_ohxeP6lQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_ohxeQKlQEe6t1s4qUd1LeA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_hdPAQKlXEe6t1s4qUd1LeA" name="contractTerminationGovReviewForm" content="53cad1ad-1c5a-44d6-82b6-49dc82dfab40" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_dx1fIKpgEe6IfZI-sCbFwQ" name="contractTerminationGovReviewForm" content="7cba51d3-9655-4b69-9771-abc7765dca45" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_ohxeQqlQEe6t1s4qUd1LeA">
             <inputs xmi:type="process:ContractInput" xmi:id="_ohxeQ6lQEe6t1s4qUd1LeA" name="isApproved" type="BOOLEAN">
               <mapping xmi:type="process:ContractInputMapping" xmi:id="_ohxeRKlQEe6t1s4qUd1LeA"/>
             </inputs>
-            <inputs xmi:type="process:ContractInput" xmi:id="_ohxeRalQEe6t1s4qUd1LeA" name="govReportFormInput" type="COMPLEX" dataReference="govReportForm">
-              <inputs xmi:type="process:ContractInput" xmi:id="_ohxeRqlQEe6t1s4qUd1LeA" name="terminationReason"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_VRBUoKpgEe6IfZI-sCbFwQ" name="governmentReportFormInput" type="COMPLEX" dataReference="governmentReportForm" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_VRBUoapgEe6IfZI-sCbFwQ" name="terminationReason" createMode="false"/>
             </inputs>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_ohxeR6lQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -1633,7 +1663,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_7QACfqlREe6t1s4qUd1LeA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_7QACf6lREe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_7QACgKlREe6t1s4qUd1LeA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_jbznEKpaEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_P-5n0KptEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_7QACgqlREe6t1s4qUd1LeA">
             <inputs xmi:type="process:ContractInput" xmi:id="_7QACg6lREe6t1s4qUd1LeA" name="newGovEmployeeIdInput" type="INTEGER">
@@ -1660,8 +1690,8 @@
             <messageContent xmi:type="expression:TableExpression" xmi:id="_wd1htapUEe6JkdMnwtTf9A">
               <expressions xmi:type="expression:ListExpression" xmi:id="_wd1htqpUEe6JkdMnwtTf9A">
                 <expressions xmi:type="expression:Expression" xmi:id="_wd1ht6pUEe6JkdMnwtTf9A" name="govEmployeeId" content="govEmployeeId" returnTypeFixed="true"/>
-                <expressions xmi:type="expression:Expression" xmi:id="_wd1huKpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" content="newGovernmentEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Integer">
-                  <referencedElements xmi:type="process:Data" xmi:id="_7jtC4KpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" dataType="_5JL0XpEZEe60StH_HzAl8Q"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_wd1huKpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" content="newGovernmentEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long">
+                  <referencedElements xmi:type="process:Data" xmi:id="_7jtC4KpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
                 </expressions>
               </expressions>
             </messageContent>
@@ -1670,7 +1700,7 @@
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_a-Co4KlPEe6t1s4qUd1LeA" name="Agency Manager Lane" actor="_xFZhkKlPEe6t1s4qUd1LeA">
         <elements xmi:type="process:Task" xmi:id="_p_up8KlQEe6t1s4qUd1LeA" name="Review report agency" outgoing="_xUcNsKlQEe6t1s4qUd1LeA" incoming="_r91VYKlQEe6t1s4qUd1LeA" actor="_xFZhkKlPEe6t1s4qUd1LeA" overrideActorsOfTheLane="false">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_p_up8alQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_p_up8alQEe6t1s4qUd1LeA" name="Review of Attorney's Report" content="Review of Attorney's Report" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_p_up8qlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_p_up86lQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <operations xmi:type="expression:Operation" xmi:id="_p_up9KlQEe6t1s4qUd1LeA">
@@ -1783,11 +1813,6 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_p4nf4alREe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_p4nf4qlREe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_p4nf46lREe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
-          <data xmi:type="process:JavaObjectData" xmi:id="_w0edwKlcEe6t1s4qUd1LeA" name="allAgencyEmployees" multiple="true" dataType="_5JL0YpEZEe60StH_HzAl8Q" className="java.util.List">
-            <defaultValue xmi:type="expression:Expression" xmi:id="_w0edwalcEe6t1s4qUd1LeA" name="init_allEmplyeesIDs()" content="import org.bonitasoft.engine.api.IdentityAPI&#xD;&#xA;import org.bonitasoft.engine.identity.Group&#xD;&#xA;import org.bonitasoft.engine.identity.User&#xD;&#xA;import org.bonitasoft.engine.session.APISession&#xD;&#xA;&#xD;&#xA;// Get the Bonita API session&#xD;&#xA;APISession apiSession = apiAccessor.getProcessAPI().getSession()&#xD;&#xA;&#xD;&#xA;// Get the Identity API&#xD;&#xA;IdentityAPI identityAPI = apiAccessor.getIdentityAPI()&#xD;&#xA;&#xD;&#xA;// Specify the name of the group for which you want to retrieve users&#xD;&#xA;String groupName = &quot;/Agency/Employee&quot;&#xD;&#xA;&#xD;&#xA;// Get the group using its name&#xD;&#xA;Group group = identityAPI.getGroupByPath(groupName)&#xD;&#xA;&#xD;&#xA;if (group != null) {&#xD;&#xA;&#x9;// Get the list of user ids in the group&#xD;&#xA;&#x9;List&lt;Long> userIds = identityAPI.getGroupMembers(group.getId(), 0, 1000)&#xD;&#xA;&#x9;List&lt;User> users&#xD;&#xA;&#x9;// Display the users&#xD;&#xA;&#x9;userIds.each { userId ->&#xD;&#xA;&#x9;&#x9;def user = identityAPI.getUser(userId)&#xD;&#xA;&#x9;&#x9;users.add(user)&#xD;&#xA;&#x9;&#x9;//println &quot;User ID: ${user.getId()}, Username: ${user.getUserName()}, First Name: ${user.getFirstName()}, Last Name: ${user.getLastName()}&quot;&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;return users&#xD;&#xA;} else {&#xD;&#xA;&#x9;return null&#xD;&#xA;&#x9;//println &quot;Group not found: $groupName&quot;&#xD;&#xA;}" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-              <referencedElements xmi:type="expression:Expression" xmi:id="_VqgCEKpUEe6JkdMnwtTf9A" name="apiAccessor" content="apiAccessor" type="TYPE_ENGINE_CONSTANT" returnType="org.bonitasoft.engine.api.APIAccessor"/>
-            </defaultValue>
-          </data>
           <loopCondition xmi:type="expression:Expression" xmi:id="_p4nf66lREe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_p4nf7KlREe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
           <cardinalityExpression xmi:type="expression:Expression" xmi:id="_p4nf7alREe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -1816,8 +1841,8 @@
             <messageContent xmi:type="expression:TableExpression" xmi:id="_TY1sA6pVEe6JkdMnwtTf9A">
               <expressions xmi:type="expression:ListExpression" xmi:id="_TY1sBKpVEe6JkdMnwtTf9A">
                 <expressions xmi:type="expression:Expression" xmi:id="_TY1sBapVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" content="newAgencyEmployeeId" returnTypeFixed="true"/>
-                <expressions xmi:type="expression:Expression" xmi:id="_TY1sBqpVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" content="newAgencyEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Integer">
-                  <referencedElements xmi:type="process:Data" xmi:id="_TY1sB6pVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" dataType="_5JL0XpEZEe60StH_HzAl8Q"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_TY1sBqpVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" content="newAgencyEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long">
+                  <referencedElements xmi:type="process:Data" xmi:id="_TY1sB6pVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
                 </expressions>
               </expressions>
             </messageContent>
@@ -1958,7 +1983,7 @@
           </BoundaryIntermediateEvents>
           <BoundaryIntermediateEvents xmi:type="process:IntermediateErrorCatchEvent" xmi:id="_YTBF46lSEe6t1s4qUd1LeA" name="Failed to send email" outgoing="_lvtUUKlSEe6t1s4qUd1LeA"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_YTBF5KlSEe6t1s4qUd1LeA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_jbznEapaEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_P-5n0aptEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_YTBF5qlSEe6t1s4qUd1LeA">
             <inputs xmi:type="process:ContractInput" xmi:id="_YTBF56lSEe6t1s4qUd1LeA" name="documentInput" type="FILE" multiple="true">
@@ -2187,15 +2212,15 @@
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_bO69gKlPEe6t1s4qUd1LeA" name="Agency Employee Lane" actor="_ylOVkKlPEe6t1s4qUd1LeA">
         <elements xmi:type="process:Task" xmi:id="_Q4Ny8KlQEe6t1s4qUd1LeA" name="Fill out report form agency" outgoing="_cEhTUKlQEe6t1s4qUd1LeA" incoming="_WnK50KlQEe6t1s4qUd1LeA" actor="_ylOVkKlPEe6t1s4qUd1LeA" overrideActorsOfTheLane="false">
-          <dynamicLabel xmi:type="expression:Expression" xmi:id="_Q4Ny8alQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
-          <dynamicDescription xmi:type="expression:Expression" xmi:id="_Q4Ny8qlQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_Q4Ny8alQEe6t1s4qUd1LeA" name="Contract Termination" content="Contract Termination" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_Q4Ny8qlQEe6t1s4qUd1LeA" name="Explain why did this happen" content="Explain why did this happen" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_Q4Ny86lQEe6t1s4qUd1LeA" name="" content="" returnTypeFixed="true"/>
           <operations xmi:type="expression:Operation" xmi:id="_Q4Ny9KlQEe6t1s4qUd1LeA">
             <leftOperand xmi:type="expression:Expression" xmi:id="_Q4Ny9alQEe6t1s4qUd1LeA" name="agencyReportForm" content="agencyReportForm" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ContractTerminationForm">
               <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Q4Ny9qlQEe6t1s4qUd1LeA" name="agencyReportForm" dataType="_5JL0ZJEZEe60StH_HzAl8Q" className="rs.wepublishlaws.model.ContractTerminationForm"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_Q4Ny96lQEe6t1s4qUd1LeA" name="agencyReportFormInput.terminationReason" content="agencyReportFormInput?.terminationReason" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_Q4Ny-KlQEe6t1s4qUd1LeA" name="agencyReportFormInput" type="COMPLEX"/>
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_nLzBsKpsEe6IfZI-sCbFwQ" name="agencyReportFormInput" type="COMPLEX"/>
             </rightOperand>
             <operator xmi:type="expression:Operator" xmi:id="_Q4Ny-alQEe6t1s4qUd1LeA" type="JAVA_METHOD" expression="setTerminationReason">
               <inputTypes>java.lang.String</inputTypes>
@@ -2213,6 +2238,9 @@
             <inputs xmi:type="process:ContractInput" xmi:id="_Q4NzAqlQEe6t1s4qUd1LeA" name="agencyReportFormInput" type="COMPLEX" dataReference="agencyReportForm">
               <inputs xmi:type="process:ContractInput" xmi:id="_Q4NzA6lQEe6t1s4qUd1LeA" name="terminationReason"/>
             </inputs>
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_1myBYKpoEe6IfZI-sCbFwQ" expression="return agencyReportFormInput.terminationReason.length() > 0" name="mustHaveText">
+              <inputNames>agencyReportFormInput</inputNames>
+            </constraints>
           </contract>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_Q4NzBKlQEe6t1s4qUd1LeA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
         </elements>
@@ -2241,8 +2269,8 @@
       <data xmi:type="process:Data" xmi:id="_-D04IKlVEe6t1s4qUd1LeA" name="governmentReportApprovalStatus" dataType="_5JL0XJEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_-D04IalVEe6t1s4qUd1LeA" name="false" content="false" returnType="java.lang.Boolean"/>
       </data>
-      <data xmi:type="process:Data" xmi:id="_AR218KlWEe6t1s4qUd1LeA" name="newAgencyEmployeeId" dataType="_5JL0XpEZEe60StH_HzAl8Q">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_AR218alWEe6t1s4qUd1LeA" content="" returnType="java.lang.Integer"/>
+      <data xmi:type="process:Data" xmi:id="_AR218KlWEe6t1s4qUd1LeA" name="newAgencyEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q">
+        <defaultValue xmi:type="expression:Expression" xmi:id="_AR218alWEe6t1s4qUd1LeA" content="" returnType="java.lang.Long"/>
       </data>
       <data xmi:type="process:Data" xmi:id="_l58RkKlWEe6t1s4qUd1LeA" name="newDeadline" dataType="_5JL0XZEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_l58RkalWEe6t1s4qUd1LeA" name="init_newDeadline()" content="// Get the current date&#xD;&#xA;def currentDate = new Date()&#xD;&#xA;&#xD;&#xA;// Create a Calendar instance and set it to the current date&#xD;&#xA;def calendar = Calendar.getInstance()&#xD;&#xA;calendar.time = currentDate&#xD;&#xA;&#xD;&#xA;// Add 3 days to the current date&#xD;&#xA;calendar.add(Calendar.DAY_OF_MONTH, 3)&#xD;&#xA;&#xD;&#xA;// Get the updated date&#xD;&#xA;def dateAfter3Days = calendar.time&#xD;&#xA;&#xD;&#xA;return dateAfter3Days" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.Date"/>
@@ -2250,11 +2278,17 @@
       <data xmi:type="process:Data" xmi:id="_uxO7AKlZEe6t1s4qUd1LeA" name="shouldEnterNewDeadline" dataType="_5JL0XJEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_uxO7AalZEe6t1s4qUd1LeA" content="" returnType="java.lang.Boolean"/>
       </data>
-      <data xmi:type="process:Data" xmi:id="_2cWHgKpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" dataType="_5JL0XpEZEe60StH_HzAl8Q">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_2cWHgapUEe6JkdMnwtTf9A" name="" content="" returnType="java.lang.Integer"/>
+      <data xmi:type="process:Data" xmi:id="_2cWHgKpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q">
+        <defaultValue xmi:type="expression:Expression" xmi:id="_2cWHgapUEe6JkdMnwtTf9A" name="" content="" returnType="java.lang.Long"/>
+      </data>
+      <data xmi:type="process:Data" xmi:id="_niBRsKpeEe6IfZI-sCbFwQ" name="oldAgencyEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q">
+        <defaultValue xmi:type="expression:Expression" xmi:id="_niBRsapeEe6IfZI-sCbFwQ" content="" returnType="java.lang.Long"/>
+      </data>
+      <data xmi:type="process:Data" xmi:id="_tW2-IKpeEe6IfZI-sCbFwQ" name="oldGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q">
+        <defaultValue xmi:type="expression:Expression" xmi:id="_tW2-IapeEe6IfZI-sCbFwQ" content="" returnType="java.lang.Long"/>
       </data>
       <formMapping xmi:type="process:FormMapping" xmi:id="_UwKxYKlPEe6t1s4qUd1LeA">
-        <targetForm xmi:type="expression:Expression" xmi:id="_jbznEqpaEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_P-5n0qptEe6IfZI-sCbFwQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_UwLYcKlPEe6t1s4qUd1LeA">
         <targetForm xmi:type="expression:Expression" xmi:id="_UwLYcalPEe6t1s4qUd1LeA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -2511,18 +2545,6 @@
               </children>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uR0MxJOwEe6BhpaNsaVSQA" x="2625" y="97"/>
             </children>
-            <children xmi:type="notation:Shape" xmi:id="_KY7PKZO2Ee6BhpaNsaVSQA" type="3028" element="_KY7PIJO2Ee6BhpaNsaVSQA" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
-              <children xmi:type="notation:DecorationNode" xmi:id="_KY7PK5O2Ee6BhpaNsaVSQA" type="5018"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KY7PKpO2Ee6BhpaNsaVSQA" x="584" y="190" width="164" height="82"/>
-            </children>
-            <children xmi:type="notation:Shape" xmi:id="_OCfW2ZO2Ee6BhpaNsaVSQA" type="3028" element="_OCfW0JO2Ee6BhpaNsaVSQA" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
-              <children xmi:type="notation:DecorationNode" xmi:id="_OCfW2pO2Ee6BhpaNsaVSQA" type="5018" element="_OCfW0JO2Ee6BhpaNsaVSQA"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OCfW25O2Ee6BhpaNsaVSQA" x="788" y="190" width="164" height="82"/>
-            </children>
-            <children xmi:type="notation:Shape" xmi:id="_OpVUaZO2Ee6BhpaNsaVSQA" type="3028" element="_OpVUYJO2Ee6BhpaNsaVSQA" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
-              <children xmi:type="notation:DecorationNode" xmi:id="_OpVUapO2Ee6BhpaNsaVSQA" type="5018" element="_OpVUYJO2Ee6BhpaNsaVSQA"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OpVUa5O2Ee6BhpaNsaVSQA" x="996" y="184" width="189" height="94"/>
-            </children>
             <children xmi:type="notation:Shape" xmi:id="_ozV3sJ0NEe6bo94_mk3qBw" type="3008" element="_ozPKAJ0NEe6bo94_mk3qBw" fontName="Segoe UI">
               <children xmi:type="notation:DecorationNode" xmi:id="_ozY7AJ0NEe6bo94_mk3qBw" type="5026">
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_ozY7AZ0NEe6bo94_mk3qBw" y="5"/>
@@ -2764,6 +2786,13 @@
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_l5uHZpzaEe6v066PTcLYHQ" y="5"/>
               </children>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l5uHZJzaEe6v066PTcLYHQ" x="94" y="123"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_dS5D4KphEe6IfZI-sCbFwQ" type="3015" element="_dS4c0KphEe6IfZI-sCbFwQ">
+              <children xmi:type="notation:DecorationNode" xmi:id="_dS5D5aphEe6IfZI-sCbFwQ" type="5010"/>
+              <styles xmi:type="notation:DescriptionStyle" xmi:id="_dS5D4aphEe6IfZI-sCbFwQ"/>
+              <styles xmi:type="notation:FontStyle" xmi:id="_dS5D4qphEe6IfZI-sCbFwQ" fontName="Segoe UI"/>
+              <styles xmi:type="notation:LineStyle" xmi:id="_dS5D46phEe6IfZI-sCbFwQ"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dS5D5KphEe6IfZI-sCbFwQ" x="1467" y="231"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_86vMspOqEe6BhpaNsaVSQA"/>

@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "b666ca98-f15a-401f-9104-64bb0134836a",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704298902001,
+  "lastUpdate" : 1704306144531,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -116,7 +116,16 @@
         "dimension" : {
           "xs" : 12
         },
-        "propertyValues" : { },
+        "propertyValues" : {
+          "cssClasses" : {
+            "type" : "constant",
+            "value" : ""
+          },
+          "hidden" : {
+            "type" : "constant",
+            "value" : false
+          }
+        },
         "reference" : "2c7f42d3-3dca-43a7-9de2-581bd67b6d63",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
@@ -148,46 +157,108 @@
                     "type" : "constant",
                     "value" : false
                   },
-                  "caption" : {
-                    "type" : "interpolation"
+                  "disabled" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "required" : {
+                    "type" : "constant",
+                    "value" : false
                   },
                   "allowHTML" : {
                     "type" : "constant",
                     "value" : false
                   },
-                  "headers" : {
+                  "labelHidden" : {
                     "type" : "constant",
-                    "value" : [
-                      "Id",
-                      "Name"
-                    ]
+                    "value" : false
                   },
-                  "content" : {
+                  "label" : {
+                    "type" : "interpolation",
+                    "value" : "Select New Employee"
+                  },
+                  "labelPosition" : {
+                    "type" : "constant",
+                    "value" : "top"
+                  },
+                  "labelWidth" : {
+                    "type" : "constant",
+                    "value" : 4
+                  },
+                  "placeholder" : {
+                    "type" : "interpolation",
+                    "value" : "Select one employee"
+                  },
+                  "availableValues" : {
                     "type" : "expression",
-                    "value" : "task"
+                    "value" : "agencyEmployees"
                   },
-                  "columnsKey" : {
+                  "displayedKey" : {
                     "type" : "constant"
                   },
-                  "selectedRow" : {
-                    "type" : "variable"
+                  "returnedKey" : {
+                    "type" : "constant"
                   },
-                  "striped" : {
+                  "value" : {
+                    "type" : "variable",
+                    "value" : "selectedUser"
+                  }
+                },
+                "reference" : "347f0a74-fb8d-4276-b45b-3ff19f8663e2",
+                "hasValidationError" : false,
+                "id" : "pbSelect"
+              }
+            ],
+            [
+              {
+                "type" : "component",
+                "dimension" : {
+                  "xs" : 12,
+                  "sm" : 12,
+                  "md" : 12,
+                  "lg" : 12
+                },
+                "propertyValues" : {
+                  "cssClasses" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "hidden" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "labelHidden" : {
                     "type" : "constant",
                     "value" : true
                   },
-                  "condensed" : {
-                    "type" : "constant",
-                    "value" : false
+                  "label" : {
+                    "type" : "interpolation",
+                    "value" : "Default label"
                   },
-                  "bordered" : {
+                  "labelPosition" : {
                     "type" : "constant",
-                    "value" : false
+                    "value" : "top"
+                  },
+                  "labelWidth" : {
+                    "type" : "constant",
+                    "value" : 4
+                  },
+                  "text" : {
+                    "type" : "interpolation",
+                    "value" : "{{selectedUser}}"
+                  },
+                  "alignment" : {
+                    "type" : "constant",
+                    "value" : "left"
                   }
                 },
-                "reference" : "8cb8afbb-eefd-4a72-b781-1940f24314c7",
+                "reference" : "aef6267b-6db5-4216-9a24-67f878faebcf",
                 "hasValidationError" : false,
-                "id" : "pbTable"
+                "id" : "pbText"
               }
             ],
             [
@@ -470,6 +541,20 @@
       "type" : "urlparameter",
       "value" : [
         "id"
+      ],
+      "exposed" : false
+    },
+    "agencyEmployees" : {
+      "type" : "url",
+      "value" : [
+        "../API/identity/group?p=0&c=100"
+      ],
+      "exposed" : false
+    },
+    "selectedUser" : {
+      "type" : "constant",
+      "value" : [
+        ""
       ],
       "exposed" : false
     }

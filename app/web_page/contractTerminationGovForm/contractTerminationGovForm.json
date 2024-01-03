@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "d5a6c097-f0e6-4aa5-8d1a-508dd2ea0741",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704190303531,
+  "lastUpdate" : 1704309081866,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -248,7 +248,8 @@
                           "value" : "Termination Reason"
                         },
                         "placeholder" : {
-                          "type" : "constant"
+                          "type" : "constant",
+                          "value" : "Enter your explaination here"
                         },
                         "type" : {
                           "type" : "constant",
@@ -265,6 +266,32 @@
                         "required" : {
                           "type" : "constant",
                           "value" : true
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "minLength" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "maxLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "debounce" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "min" : {
+                          "type" : "constant"
+                        },
+                        "max" : {
+                          "type" : "constant"
+                        },
+                        "step" : {
+                          "type" : "constant",
+                          "value" : 1
                         }
                       },
                       "reference" : "0d43435c-1d1d-433a-9408-66c8954b3f65",
@@ -344,11 +371,32 @@
                   },
                   "alignment" : {
                     "type" : "constant",
-                    "value" : "center"
+                    "value" : "right"
                   },
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "assign" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "url" : {
+                    "type" : "interpolation"
+                  },
+                  "responseStatusCode" : {
+                    "type" : "variable"
+                  },
+                  "dataFromSuccess" : {
+                    "type" : "variable"
+                  },
+                  "closeOnSuccess" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "modalId" : {
+                    "type" : "constant",
+                    "value" : ""
                   }
                 },
                 "reference" : "953eee92-fc14-4aec-a2a0-d5cc70240c62",
@@ -426,7 +474,7 @@
       "type" : "json",
       "value" : [
         "{\r",
-        "  \"govReportFormInput\" : {\r",
+        "  \"governmentReportFormInput\" : {\r",
         "    \"terminationReason\" : \"\"\r",
         "  }\r",
         "}"
@@ -452,7 +500,7 @@
       "type" : "expression",
       "value" : [
         "return {",
-        "\tgovReportFormInput: $data.formInput.govReportFormInput",
+        "\tgovernmentReportFormInput: $data.formInput.governmentReportFormInput",
         "}"
       ],
       "exposed" : false
