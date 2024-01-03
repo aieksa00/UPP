@@ -1,10 +1,10 @@
 {
-  "id" : "newForm",
-  "name" : "newForm",
+  "id" : "newAgencyEmployeeIdForm",
+  "name" : "newAgencyEmployeeIdForm",
   "type" : "form",
-  "uuid" : "56cb5589-1568-4152-b69a-7dc2e1659ceb",
+  "uuid" : "b666ca98-f15a-401f-9104-64bb0134836a",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704192679981,
+  "lastUpdate" : 1704298902001,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -14,7 +14,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "5b2f3044-f822-41f8-8b68-a5570c3a74cb",
+        "reference" : "c743e007-0202-442b-b847-f3fa4ccffc74",
         "hasValidationError" : false,
         "id" : "pbContainer",
         "rows" : [
@@ -53,7 +53,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "4033562a-dfc1-4606-a65e-f40c0f649797",
+              "reference" : "797124bf-371e-4398-8e02-d02a7cc9df7a",
               "hasValidationError" : false,
               "id" : "pbTitle",
               "description" : ""
@@ -101,7 +101,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "95db0803-6c39-4336-bba0-451725a82b2b",
+              "reference" : "b1b5902d-6331-4381-8b26-c974832af6c2",
               "hasValidationError" : false,
               "id" : "pbText",
               "description" : ""
@@ -117,7 +117,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "4d1a58c7-7841-46d2-86da-5e6d11201add",
+        "reference" : "2c7f42d3-3dca-43a7-9de2-581bd67b6d63",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -126,10 +126,70 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "2dcae80a-592f-4363-81a1-a3f7c4d11ecc",
+          "reference" : "e0ed5af1-14e8-4258-9bbd-f188c472c23d",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
+            [
+              {
+                "type" : "component",
+                "dimension" : {
+                  "xs" : 12,
+                  "sm" : 12,
+                  "md" : 12,
+                  "lg" : 12
+                },
+                "propertyValues" : {
+                  "cssClasses" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "hidden" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "caption" : {
+                    "type" : "interpolation"
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "headers" : {
+                    "type" : "constant",
+                    "value" : [
+                      "Id",
+                      "Name"
+                    ]
+                  },
+                  "content" : {
+                    "type" : "expression",
+                    "value" : "task"
+                  },
+                  "columnsKey" : {
+                    "type" : "constant"
+                  },
+                  "selectedRow" : {
+                    "type" : "variable"
+                  },
+                  "striped" : {
+                    "type" : "constant",
+                    "value" : true
+                  },
+                  "condensed" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "bordered" : {
+                    "type" : "constant",
+                    "value" : false
+                  }
+                },
+                "reference" : "8cb8afbb-eefd-4a72-b781-1940f24314c7",
+                "hasValidationError" : false,
+                "id" : "pbTable"
+              }
+            ],
             [
               {
                 "type" : "component",
@@ -166,7 +226,7 @@
                   },
                   "label" : {
                     "type" : "interpolation",
-                    "value" : "New Agency Employee Input"
+                    "value" : "New Agency Employee Id"
                   },
                   "placeholder" : {
                     "type" : "constant"
@@ -181,14 +241,40 @@
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "formInput.newAgencyEmployeeInput"
+                    "value" : "formInput.newAgencyEmployeeIdInput"
                   },
                   "required" : {
                     "type" : "constant",
                     "value" : true
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "minLength" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "maxLength" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "debounce" : {
+                    "type" : "constant",
+                    "value" : 0
+                  },
+                  "min" : {
+                    "type" : "constant"
+                  },
+                  "max" : {
+                    "type" : "constant"
+                  },
+                  "step" : {
+                    "type" : "constant",
+                    "value" : 1
                   }
                 },
-                "reference" : "24824579-334f-48b7-a829-4b881ac55757",
+                "reference" : "f828f62a-7248-41f2-a64e-c97d438c9ca6",
                 "hasValidationError" : false,
                 "id" : "pbInput",
                 "description" : ""
@@ -269,7 +355,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "721de905-0cd7-4650-bbe6-322480eec6a5",
+                "reference" : "55dad2ba-ee99-4ef5-8964-3c217e74cdec",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -321,7 +407,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "023e7529-6c9e-49c2-a516-84f9b41ce89f",
+                "reference" : "1e615a9a-1d4b-4840-8847-b62d3df38e93",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -344,7 +430,7 @@
       "type" : "json",
       "value" : [
         "{\r",
-        "  \"newAgencyEmployeeInput\" : 0\r",
+        "  \"newAgencyEmployeeIdInput\" : 0\r",
         "}"
       ],
       "exposed" : false
@@ -368,7 +454,7 @@
       "type" : "expression",
       "value" : [
         "return {",
-        "\tnewAgencyEmployeeInput: $data.formInput.newAgencyEmployeeInput",
+        "\tnewAgencyEmployeeIdInput: $data.formInput.newAgencyEmployeeIdInput",
         "}"
       ],
       "exposed" : false
@@ -390,14 +476,14 @@
   },
   "assets" : [
     {
-      "id" : "0b2f0d85-4a42-49d6-a457-ddf3fcf3ae11",
+      "id" : "affd0cd4-bd74-4767-8193-84e60919613e",
       "name" : "style.css",
       "type" : "css",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "7db701f0-0adb-4cb5-b8e7-44f821440962",
+      "id" : "82672150-adf3-40ae-94b6-b80a33ef26e5",
       "name" : "localization.json",
       "type" : "json",
       "order" : 0,
