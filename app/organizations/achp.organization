@@ -26,8 +26,12 @@
       <lastName>P Attorney</lastName>
       <jobTitle>Codification Attorney</jobTitle>
       <manager>agency.manager</manager>
-      <personalData/>
-      <professionalData/>
+      <personalData>
+        <email>test@yopmail.com</email>
+      </personalData>
+      <professionalData>
+        <email>test@yopmail.com</email>
+      </professionalData>
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
@@ -41,8 +45,12 @@
       <lastName>S Attorney</lastName>
       <jobTitle>Secondary Attorney</jobTitle>
       <manager>agency.manager</manager>
-      <personalData/>
-      <professionalData/>
+      <personalData>
+        <email>test@yopmail.com</email>
+      </personalData>
+      <professionalData>
+        <email>test@yopmail.com</email>
+      </professionalData>
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
@@ -70,8 +78,12 @@
       <lastName>Employee</lastName>
       <jobTitle>Government Employee</jobTitle>
       <manager>22</manager>
-      <personalData/>
-      <professionalData/>
+      <personalData>
+        <email>test@yopmail.com</email>
+      </personalData>
+      <professionalData>
+        <email>test@yopmail.com</email>
+      </professionalData>
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
