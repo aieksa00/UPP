@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "aff6e839-5c74-4f12-b79a-b69f46fa35f1",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704310150269,
+  "lastUpdate" : 1704379994818,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -318,8 +318,7 @@
                 },
                 "propertyValues" : {
                   "cssClasses" : {
-                    "type" : "constant",
-                    "value" : ""
+                    "type" : "expression"
                   },
                   "hidden" : {
                     "type" : "constant",
@@ -335,12 +334,12 @@
                 "rows" : [
                   [
                     {
-                      "type" : "component",
+                      "type" : "container",
                       "dimension" : {
                         "xs" : 12,
                         "sm" : 12,
                         "md" : 6,
-                        "lg" : 6
+                        "lg" : 4
                       },
                       "propertyValues" : {
                         "cssClasses" : {
@@ -351,180 +350,238 @@
                           "type" : "constant",
                           "value" : false
                         },
-                        "disabled" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Make a Change"
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "right"
-                        },
-                        "buttonStyle" : {
-                          "type" : "constant",
-                          "value" : "primary"
-                        },
-                        "action" : {
-                          "type" : "constant",
-                          "value" : "Submit task"
-                        },
-                        "assign" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "url" : {
-                          "type" : "interpolation"
-                        },
-                        "responseStatusCode" : {
-                          "type" : "variable"
-                        },
-                        "dataToSend" : {
-                          "type" : "constant",
-                          "value" : "formOutputReject"
-                        },
-                        "dataFromSuccess" : {
-                          "type" : "variable"
-                        },
-                        "closeOnSuccess" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "dataFromError" : {
-                          "type" : "variable",
-                          "value" : "formOutputReject._submitError"
-                        },
-                        "targetUrlOnSuccess" : {
-                          "type" : "interpolation",
-                          "value" : "/bonita"
-                        },
-                        "collectionToModify" : {
-                          "type" : "variable"
-                        },
-                        "modalId" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "collectionPosition" : {
-                          "type" : "constant",
-                          "value" : "Last"
-                        },
-                        "valueToAdd" : {
-                          "type" : "constant"
-                        },
-                        "removeItem" : {
+                        "repeatedCollection" : {
                           "type" : "variable"
                         }
                       },
-                      "reference" : "409913a7-2cae-43fa-a1d2-95f1151eca14",
+                      "reference" : "8d4c99f6-4a91-41e7-96f7-576695f830a0",
                       "hasValidationError" : false,
-                      "id" : "pbButton"
+                      "id" : "pbContainer",
+                      "rows" : [
+                        [
+                          {
+                            "type" : "component",
+                            "dimension" : {
+                              "xs" : 12,
+                              "sm" : 12,
+                              "md" : 12,
+                              "lg" : 12
+                            },
+                            "propertyValues" : {
+                              "cssClasses" : {
+                                "type" : "constant",
+                                "value" : ""
+                              },
+                              "hidden" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "disabled" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "allowHTML" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "label" : {
+                                "type" : "interpolation",
+                                "value" : "Make a Change"
+                              },
+                              "alignment" : {
+                                "type" : "constant",
+                                "value" : "right"
+                              },
+                              "buttonStyle" : {
+                                "type" : "constant",
+                                "value" : "primary"
+                              },
+                              "action" : {
+                                "type" : "constant",
+                                "value" : "Submit task"
+                              },
+                              "assign" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "url" : {
+                                "type" : "interpolation"
+                              },
+                              "responseStatusCode" : {
+                                "type" : "variable"
+                              },
+                              "dataToSend" : {
+                                "type" : "expression",
+                                "value" : "formOutputReject"
+                              },
+                              "dataFromSuccess" : {
+                                "type" : "variable"
+                              },
+                              "closeOnSuccess" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "dataFromError" : {
+                                "type" : "variable",
+                                "value" : "formOutputReject._submitError"
+                              },
+                              "targetUrlOnSuccess" : {
+                                "type" : "interpolation",
+                                "value" : "/bonita"
+                              },
+                              "collectionToModify" : {
+                                "type" : "variable"
+                              },
+                              "modalId" : {
+                                "type" : "constant",
+                                "value" : ""
+                              },
+                              "collectionPosition" : {
+                                "type" : "constant",
+                                "value" : "Last"
+                              },
+                              "valueToAdd" : {
+                                "type" : "constant"
+                              },
+                              "removeItem" : {
+                                "type" : "variable"
+                              }
+                            },
+                            "reference" : "409913a7-2cae-43fa-a1d2-95f1151eca14",
+                            "hasValidationError" : false,
+                            "id" : "pbButton"
+                          }
+                        ]
+                      ]
                     },
                     {
-                      "type" : "component",
+                      "type" : "container",
                       "dimension" : {
-                        "md" : 6,
-                        "sm" : 12,
                         "xs" : 12,
-                        "lg" : 6
+                        "sm" : 12,
+                        "md" : 6,
+                        "lg" : 4
                       },
                       "propertyValues" : {
-                        "removeItem" : {
-                          "type" : "variable"
+                        "cssClasses" : {
+                          "type" : "constant",
+                          "value" : ""
                         },
                         "hidden" : {
                           "type" : "constant",
                           "value" : false
                         },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "buttonStyle" : {
-                          "type" : "constant",
-                          "value" : "success"
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Continue Law Codification"
-                        },
-                        "dataToSend" : {
-                          "type" : "expression",
-                          "value" : "formOutputApprove"
-                        },
-                        "dataFromError" : {
-                          "type" : "variable",
-                          "value" : "formOutputApprove._submitError"
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "collectionPosition" : {
-                          "type" : "constant"
-                        },
-                        "targetUrlOnSuccess" : {
-                          "type" : "interpolation",
-                          "value" : "/bonita"
-                        },
-                        "action" : {
-                          "type" : "constant",
-                          "value" : "Submit task"
-                        },
-                        "collectionToModify" : {
+                        "repeatedCollection" : {
                           "type" : "variable"
-                        },
-                        "valueToAdd" : {
-                          "type" : "expression"
-                        },
-                        "disabled" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "alignment" : {
-                          "type" : "constant",
-                          "value" : "left"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        },
-                        "assign" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "url" : {
-                          "type" : "interpolation"
-                        },
-                        "responseStatusCode" : {
-                          "type" : "variable"
-                        },
-                        "dataFromSuccess" : {
-                          "type" : "variable"
-                        },
-                        "closeOnSuccess" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "modalId" : {
-                          "type" : "constant",
-                          "value" : ""
                         }
                       },
-                      "reference" : "ddfc6604-1f62-4a8a-a6fc-e02f5ff94ffc",
+                      "reference" : "9f75530b-ddc7-4dcf-a66b-b764ea7c119a",
                       "hasValidationError" : false,
-                      "id" : "pbButton",
-                      "description" : ""
+                      "id" : "pbContainer",
+                      "rows" : [
+                        [
+                          {
+                            "type" : "component",
+                            "dimension" : {
+                              "md" : 12,
+                              "sm" : 12,
+                              "xs" : 12,
+                              "lg" : 12
+                            },
+                            "propertyValues" : {
+                              "removeItem" : {
+                                "type" : "variable"
+                              },
+                              "hidden" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "cssClasses" : {
+                                "type" : "constant",
+                                "value" : ""
+                              },
+                              "buttonStyle" : {
+                                "type" : "constant",
+                                "value" : "success"
+                              },
+                              "label" : {
+                                "type" : "interpolation",
+                                "value" : "Continue Law Codification"
+                              },
+                              "dataToSend" : {
+                                "type" : "expression",
+                                "value" : "formOutputApprove"
+                              },
+                              "dataFromError" : {
+                                "type" : "variable",
+                                "value" : "formOutputApprove._submitError"
+                              },
+                              "allowHTML" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "labelHidden" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "collectionPosition" : {
+                                "type" : "constant"
+                              },
+                              "targetUrlOnSuccess" : {
+                                "type" : "interpolation",
+                                "value" : "/bonita"
+                              },
+                              "action" : {
+                                "type" : "constant",
+                                "value" : "Submit task"
+                              },
+                              "collectionToModify" : {
+                                "type" : "variable"
+                              },
+                              "valueToAdd" : {
+                                "type" : "expression"
+                              },
+                              "disabled" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "alignment" : {
+                                "type" : "constant",
+                                "value" : "left"
+                              },
+                              "dimension" : {
+                                "type" : "constant",
+                                "value" : 12
+                              },
+                              "assign" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "url" : {
+                                "type" : "interpolation"
+                              },
+                              "responseStatusCode" : {
+                                "type" : "variable"
+                              },
+                              "dataFromSuccess" : {
+                                "type" : "variable"
+                              },
+                              "closeOnSuccess" : {
+                                "type" : "constant",
+                                "value" : false
+                              },
+                              "modalId" : {
+                                "type" : "constant",
+                                "value" : ""
+                              }
+                            },
+                            "reference" : "ddfc6604-1f62-4a8a-a6fc-e02f5ff94ffc",
+                            "hasValidationError" : false,
+                            "id" : "pbButton",
+                            "description" : ""
+                          }
+                        ]
+                      ]
                     }
                   ]
                 ]
@@ -574,6 +631,14 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "labelPosition" : {
+                    "type" : "constant",
+                    "value" : "top"
+                  },
+                  "labelWidth" : {
+                    "type" : "constant",
+                    "value" : 4
                   }
                 },
                 "reference" : "6b616a57-698d-4e2c-a018-dd35ceaee457",
@@ -606,7 +671,7 @@
       "type" : "json",
       "value" : [
         "{\r",
-        "  \"approve\" : false\r",
+        "  \"isApproved\" : false\r",
         "}"
       ],
       "exposed" : false
@@ -645,9 +710,9 @@
       "value" : [
         "return {",
         "\tisApproved: false,",
-        "\t//map governmentReportForm variable to expected task contract input",
-        "\tgovernmentReportFormInput: {",
-        "\t\tterminationReason: $data.governmentReportForm.terminationReason !== undefined ? $data.governmentReportForm.terminationReason : null",
+        "\t//map agencyReportForm variable to expected task contract input",
+        "\tagencyReportFormInput: {",
+        "\t\tterminationReason: $data.agencyReportForm.terminationReason !== undefined ? $data.agencyReportForm.terminationReason : null",
         "\t}",
         "}"
       ],
@@ -658,9 +723,9 @@
       "value" : [
         "return {",
         "\tisApproved: true,",
-        "\t//map governmentReportForm variable to expected task contract input",
-        "\tgovernmentReportFormInput: {",
-        "\t\tterminationReason: $data.governmentReportForm.terminationReason !== undefined ? $data.governmentReportForm.terminationReason : null",
+        "\t//map agencyReportForm variable to expected task contract input",
+        "\tagencyReportFormInput: {",
+        "\t\tterminationReason: $data.agencyReportForm.terminationReason !== undefined ? $data.agencyReportForm.terminationReason : null",
         "\t}",
         "}"
       ],

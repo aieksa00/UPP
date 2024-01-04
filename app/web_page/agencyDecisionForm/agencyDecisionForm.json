@@ -2,9 +2,9 @@
   "id" : "agencyDecisionForm",
   "name" : "agencyDecisionForm",
   "type" : "form",
-  "uuid" : "b5bef659-776e-438d-84ac-608e49eb083e",
+  "uuid" : "a62e9dd9-7f37-4b78-96fd-98adf32a20cf",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704191216002,
+  "lastUpdate" : 1704380762248,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -14,7 +14,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "a1487d28-3e2d-4663-8adb-bf09c84d78b9",
+        "reference" : "886c5bfb-6962-416b-a42d-1ce336a05432",
         "hasValidationError" : false,
         "id" : "pbContainer",
         "rows" : [
@@ -53,7 +53,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "3eddc8fb-fc3e-4f1e-8810-a6c992463f70",
+              "reference" : "d7845d5e-0050-4e2b-9ce2-100e9cdd2c5b",
               "hasValidationError" : false,
               "id" : "pbTitle",
               "description" : ""
@@ -101,7 +101,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "983e7d2b-673a-4494-80eb-e0bb60dcde56",
+              "reference" : "7fce063a-070f-4072-af24-1f7320a5e08a",
               "hasValidationError" : false,
               "id" : "pbText",
               "description" : ""
@@ -117,7 +117,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "861af2a1-c8f2-461c-a6ad-6aab000e4863",
+        "reference" : "32b028cf-32c6-40b1-9d5e-720e86bf4546",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -126,7 +126,7 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "984dc0f5-e234-4819-8d9b-905bf5a1ca62",
+          "reference" : "f95dadbf-3028-44e3-afdf-d4a2ef9977b8",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
@@ -158,7 +158,7 @@
                   },
                   "label" : {
                     "type" : "interpolation",
-                    "value" : "Should Change Agency Employee"
+                    "value" : "Should Change Agency Employee Input"
                   },
                   "dimension" : {
                     "type" : "constant",
@@ -166,10 +166,10 @@
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "formInput.shouldChangeAgencyEmployee"
+                    "value" : "formInput.shouldChangeAgencyEmployeeInput"
                   }
                 },
-                "reference" : "e6cf2a49-ad5e-4143-bc93-7c2bc782464b",
+                "reference" : "91286922-2bd9-4770-aef4-895bf0fd0baa",
                 "hasValidationError" : false,
                 "id" : "pbCheckbox",
                 "description" : ""
@@ -203,7 +203,7 @@
                   },
                   "label" : {
                     "type" : "interpolation",
-                    "value" : "Should Change Gov Employee"
+                    "value" : "Should Change Gov Employee Input"
                   },
                   "dimension" : {
                     "type" : "constant",
@@ -211,10 +211,18 @@
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "formInput.shouldChangeGovEmployee"
+                    "value" : "formInput.shouldChangeGovEmployeeInput"
+                  },
+                  "required" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
                   }
                 },
-                "reference" : "c3fa41ef-7f46-4dc9-ae4d-bece8a204fa2",
+                "reference" : "29b51a52-48e6-4f62-82b0-41cfeaeeca7d",
                 "hasValidationError" : false,
                 "id" : "pbCheckbox",
                 "description" : ""
@@ -248,7 +256,7 @@
                   },
                   "label" : {
                     "type" : "interpolation",
-                    "value" : "Should Enter New Deadline"
+                    "value" : "Should Enter New Deadline Input"
                   },
                   "dimension" : {
                     "type" : "constant",
@@ -256,10 +264,10 @@
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "formInput.shouldEnterNewDeadline"
+                    "value" : "formInput.shouldEnterNewDeadlineInput"
                   }
                 },
-                "reference" : "33e753ac-9cf8-4f2d-8940-f644d92abef6",
+                "reference" : "fc5ab812-e42b-4a8c-a266-7c092837e691",
                 "hasValidationError" : false,
                 "id" : "pbCheckbox",
                 "description" : ""
@@ -293,7 +301,7 @@
                   },
                   "label" : {
                     "type" : "interpolation",
-                    "value" : "Should Terminate Contract"
+                    "value" : "Should Terminate Contract Input"
                   },
                   "dimension" : {
                     "type" : "constant",
@@ -301,10 +309,10 @@
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "formInput.shouldTerminateContract"
+                    "value" : "formInput.shouldTerminateContractInput"
                   }
                 },
-                "reference" : "9f0f8d78-2aa2-4c58-8ae1-57de5551263c",
+                "reference" : "4e884ddf-c258-4353-a75d-451c0d8135ed",
                 "hasValidationError" : false,
                 "id" : "pbCheckbox",
                 "description" : ""
@@ -383,9 +391,30 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "assign" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "url" : {
+                    "type" : "interpolation"
+                  },
+                  "responseStatusCode" : {
+                    "type" : "variable"
+                  },
+                  "dataFromSuccess" : {
+                    "type" : "variable"
+                  },
+                  "closeOnSuccess" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "modalId" : {
+                    "type" : "constant",
+                    "value" : ""
                   }
                 },
-                "reference" : "4d47b3ef-d528-4773-82aa-6a09b7e0be9f",
+                "reference" : "e4bc9baf-7702-43d1-ba63-fb74f3dd021d",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -437,7 +466,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "1b175aee-bcec-408a-8f95-4ab944c9a6b7",
+                "reference" : "b0810492-dd69-4484-9142-9eaf5eed0061",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -460,10 +489,10 @@
       "type" : "json",
       "value" : [
         "{\r",
-        "  \"shouldChangeAgencyEmployee\" : false,\r",
-        "  \"shouldChangeGovEmployee\" : false,\r",
-        "  \"shouldEnterNewDeadline\" : false,\r",
-        "  \"shouldTerminateContract\" : false\r",
+        "  \"shouldChangeAgencyEmployeeInput\" : false,\r",
+        "  \"shouldChangeGovEmployeeInput\" : false,\r",
+        "  \"shouldEnterNewDeadlineInput\" : false,\r",
+        "  \"shouldTerminateContractInput\" : false\r",
         "}"
       ],
       "exposed" : false
@@ -487,10 +516,10 @@
       "type" : "expression",
       "value" : [
         "return {",
-        "\tshouldChangeAgencyEmployee: $data.formInput.shouldChangeAgencyEmployee,",
-        "\tshouldChangeGovEmployee: $data.formInput.shouldChangeGovEmployee,",
-        "\tshouldEnterNewDeadline: $data.formInput.shouldEnterNewDeadline,",
-        "\tshouldTerminateContract: $data.formInput.shouldTerminateContract",
+        "\tshouldChangeAgencyEmployeeInput: $data.formInput.shouldChangeAgencyEmployeeInput,",
+        "\tshouldChangeGovEmployeeInput: $data.formInput.shouldChangeGovEmployeeInput,",
+        "\tshouldEnterNewDeadlineInput: $data.formInput.shouldEnterNewDeadlineInput,",
+        "\tshouldTerminateContractInput: $data.formInput.shouldTerminateContractInput",
         "}"
       ],
       "exposed" : false
@@ -512,14 +541,14 @@
   },
   "assets" : [
     {
-      "id" : "be04a8f5-f88e-45e4-ad10-52382d345141",
+      "id" : "57b89a65-054c-46bb-8733-f4d56f805a4a",
       "name" : "style.css",
       "type" : "css",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "cced50a9-052c-4b8a-896c-7e323ae1be84",
+      "id" : "f0d8e5f2-4c0e-415a-a8cd-75c2e21fdd00",
       "name" : "localization.json",
       "type" : "json",
       "order" : 0,

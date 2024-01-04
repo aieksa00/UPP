@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "b666ca98-f15a-401f-9104-64bb0134836a",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704306144531,
+  "lastUpdate" : 1704385985392,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -194,14 +194,16 @@
                     "value" : "agencyEmployees"
                   },
                   "displayedKey" : {
-                    "type" : "constant"
+                    "type" : "constant",
+                    "value" : "firstname"
                   },
                   "returnedKey" : {
-                    "type" : "constant"
+                    "type" : "constant",
+                    "value" : "id"
                   },
                   "value" : {
                     "type" : "variable",
-                    "value" : "selectedUser"
+                    "value" : "selectedUser.id"
                   }
                 },
                 "reference" : "347f0a74-fb8d-4276-b45b-3ff19f8663e2",
@@ -249,106 +251,16 @@
                   },
                   "text" : {
                     "type" : "interpolation",
-                    "value" : "{{selectedUser}}"
+                    "value" : "Selected employee's id : {{selectedUser.id}}"
                   },
                   "alignment" : {
                     "type" : "constant",
                     "value" : "left"
                   }
                 },
-                "reference" : "aef6267b-6db5-4216-9a24-67f878faebcf",
+                "reference" : "0dc56e03-f466-4ce1-899a-4c523688fcf2",
                 "hasValidationError" : false,
                 "id" : "pbText"
-              }
-            ],
-            [
-              {
-                "type" : "component",
-                "dimension" : {
-                  "md" : 12,
-                  "sm" : 12,
-                  "xs" : 12,
-                  "lg" : 12
-                },
-                "propertyValues" : {
-                  "labelHidden" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "hidden" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "labelPosition" : {
-                    "type" : "constant",
-                    "value" : "top"
-                  },
-                  "cssClasses" : {
-                    "type" : "constant",
-                    "value" : ""
-                  },
-                  "labelWidth" : {
-                    "type" : "constant",
-                    "value" : 1
-                  },
-                  "readOnly" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "label" : {
-                    "type" : "interpolation",
-                    "value" : "New Agency Employee Id"
-                  },
-                  "placeholder" : {
-                    "type" : "constant"
-                  },
-                  "type" : {
-                    "type" : "constant",
-                    "value" : "number"
-                  },
-                  "dimension" : {
-                    "type" : "constant",
-                    "value" : 12
-                  },
-                  "value" : {
-                    "type" : "variable",
-                    "value" : "formInput.newAgencyEmployeeIdInput"
-                  },
-                  "required" : {
-                    "type" : "constant",
-                    "value" : true
-                  },
-                  "allowHTML" : {
-                    "type" : "constant",
-                    "value" : false
-                  },
-                  "minLength" : {
-                    "type" : "constant",
-                    "value" : ""
-                  },
-                  "maxLength" : {
-                    "type" : "constant",
-                    "value" : ""
-                  },
-                  "debounce" : {
-                    "type" : "constant",
-                    "value" : 0
-                  },
-                  "min" : {
-                    "type" : "constant"
-                  },
-                  "max" : {
-                    "type" : "constant"
-                  },
-                  "step" : {
-                    "type" : "constant",
-                    "value" : 1
-                  }
-                },
-                "reference" : "f828f62a-7248-41f2-a64e-c97d438c9ca6",
-                "hasValidationError" : false,
-                "id" : "pbInput",
-                "description" : ""
               }
             ],
             [
@@ -424,6 +336,27 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "assign" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "url" : {
+                    "type" : "interpolation"
+                  },
+                  "responseStatusCode" : {
+                    "type" : "variable"
+                  },
+                  "dataFromSuccess" : {
+                    "type" : "variable"
+                  },
+                  "closeOnSuccess" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "modalId" : {
+                    "type" : "constant",
+                    "value" : ""
                   }
                 },
                 "reference" : "55dad2ba-ee99-4ef5-8964-3c217e74cdec",
@@ -497,15 +430,6 @@
       ],
       "exposed" : false
     },
-    "formInput" : {
-      "type" : "json",
-      "value" : [
-        "{\r",
-        "  \"newAgencyEmployeeIdInput\" : 0\r",
-        "}"
-      ],
-      "exposed" : false
-    },
     "submit_errors_list" : {
       "type" : "expression",
       "value" : [
@@ -525,7 +449,7 @@
       "type" : "expression",
       "value" : [
         "return {",
-        "\tnewAgencyEmployeeIdInput: $data.formInput.newAgencyEmployeeIdInput",
+        "\tnewAgencyEmployeeIdInput: $data.selectedUser.id",
         "}"
       ],
       "exposed" : false
@@ -547,14 +471,16 @@
     "agencyEmployees" : {
       "type" : "url",
       "value" : [
-        "../API/identity/group?p=0&c=100"
+        "../API/identity/user?p=0&c=100&f=group_id=18"
       ],
       "exposed" : false
     },
     "selectedUser" : {
-      "type" : "constant",
+      "type" : "json",
       "value" : [
-        ""
+        "{",
+        "    \"id\":0",
+        "}"
       ],
       "exposed" : false
     }
