@@ -1706,6 +1706,15 @@
           <formMapping xmi:type="process:FormMapping" xmi:id="_dONNIJ9pEe6frM1CbCaWYg">
             <targetForm xmi:type="expression:Expression" xmi:id="_rxllMKspEe6b3axiK-xDRg" name="codifyLaws" content="776fcf5a-9fc9-4c62-a8a1-1eddb149e4f0" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
+          <filters xmi:type="process:ActorFilter" xmi:id="_hHC5kKvjEe6B1ejdqzqyEA" name="Agency Primary Attorney" definitionId="bonita-actorfilter-single-user" definitionVersion="1.0.0">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_hHC5kavjEe6B1ejdqzqyEA" definitionId="bonita-actorfilter-single-user" version="1.0.0">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_hHC5kqvjEe6B1ejdqzqyEA" key="userId">
+                <expression xmi:type="expression:Expression" xmi:id="_hHC5k6vjEe6B1ejdqzqyEA" name="idOfPrimaryAttorney" content="idOfPrimaryAttorney" type="TYPE_VARIABLE" returnType="java.lang.Long" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Data" xmi:id="_hHC5lKvjEe6B1ejdqzqyEA" name="idOfPrimaryAttorney" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+                </expression>
+              </parameters>
+            </configuration>
+          </filters>
           <contract xmi:type="process:Contract" xmi:id="_dOMmGJ9pEe6frM1CbCaWYg">
             <inputs xmi:type="process:ContractInput" xmi:id="_zGS5gKnXEe6Y2JhJQ9iNuw" name="codifiedLawsDocumentInput" type="FILE" multiple="true" dataReference="codifiedLaws" createMode="false"/>
           </contract>
@@ -3246,7 +3255,7 @@
         <defaultValue xmi:type="expression:Expression" xmi:id="_dPhfkatNEe6Wareob1w2og" name="-1" content="-1" returnType="java.lang.Long"/>
       </data>
       <formMapping xmi:type="process:FormMapping" xmi:id="_UwKxYKlPEe6t1s4qUd1LeA">
-        <targetForm xmi:type="expression:Expression" xmi:id="_WFeqkKvYEe6B1ejdqzqyEA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_nwQesKviEe6B1ejdqzqyEA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_UwLYcKlPEe6t1s4qUd1LeA">
         <targetForm xmi:type="expression:Expression" xmi:id="_UwLYcalPEe6t1s4qUd1LeA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
