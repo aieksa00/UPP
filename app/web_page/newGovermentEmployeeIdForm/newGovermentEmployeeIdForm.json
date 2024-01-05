@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "c43340ac-d601-413c-b934-186df57335fc",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704386055948,
+  "lastUpdate" : 1704416022071,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -195,7 +195,7 @@
                   },
                   "displayedKey" : {
                     "type" : "constant",
-                    "value" : "firstname"
+                    "value" : "userName"
                   },
                   "returnedKey" : {
                     "type" : "constant",
@@ -459,7 +459,21 @@
     "governmentEmployees" : {
       "type" : "url",
       "value" : [
-        "../API/identity/user?p=0&c=100&f=group_id=22"
+        "../API/identity/user?p=0&c=100&f=group_id={{groupId}}"
+      ],
+      "exposed" : false
+    },
+    "group" : {
+      "type" : "url",
+      "value" : [
+        "../API/identity/group?p=0&c=100&f=name=GEmployee"
+      ],
+      "exposed" : false
+    },
+    "groupId" : {
+      "type" : "expression",
+      "value" : [
+        "return $data.group[0].id;"
       ],
       "exposed" : false
     }

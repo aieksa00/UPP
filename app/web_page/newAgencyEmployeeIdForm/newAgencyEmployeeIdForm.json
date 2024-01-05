@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "b666ca98-f15a-401f-9104-64bb0134836a",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704385985392,
+  "lastUpdate" : 1704412761982,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -195,7 +195,7 @@
                   },
                   "displayedKey" : {
                     "type" : "constant",
-                    "value" : "firstname"
+                    "value" : "userName"
                   },
                   "returnedKey" : {
                     "type" : "constant",
@@ -471,7 +471,7 @@
     "agencyEmployees" : {
       "type" : "url",
       "value" : [
-        "../API/identity/user?p=0&c=100&f=group_id=18"
+        "../API/identity/user?p=0&c=100&f=group_id={{groupId}}"
       ],
       "exposed" : false
     },
@@ -481,6 +481,20 @@
         "{",
         "    \"id\":0",
         "}"
+      ],
+      "exposed" : false
+    },
+    "group" : {
+      "type" : "url",
+      "value" : [
+        "../API/identity/group?p=0&c=100&f=name=CodificationAttorney"
+      ],
+      "exposed" : false
+    },
+    "groupId" : {
+      "type" : "expression",
+      "value" : [
+        "return $data.group[0].id;"
       ],
       "exposed" : false
     }

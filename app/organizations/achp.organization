@@ -134,12 +134,12 @@ Signs the Contract with the Government</description>
       <displayName>Codification Attorney</displayName>
       <description>Codifies a Law</description>
     </group>
-    <group name="Employee" parentPath="/Government">
+    <group name="GEmployee" parentPath="/Government">
       <displayName>Employee</displayName>
       <description>Initiate a process for Government registration&#xD;
 Initiate a process for Law Codification</description>
     </group>
-    <group name="Employee" parentPath="/Agency">
+    <group name="AEmployee" parentPath="/Agency">
       <displayName>Employee</displayName>
       <description>Registers new Governments</description>
     </group>
@@ -172,13 +172,13 @@ Initiate a process for Law Codification</description>
     <membership>
       <userName>21</userName>
       <roleName>Member</roleName>
-      <groupName>Employee</groupName>
+      <groupName>GEmployee</groupName>
       <groupParentPath>/Government</groupParentPath>
     </membership>
     <membership>
       <userName>13</userName>
       <roleName>Member</roleName>
-      <groupName>Employee</groupName>
+      <groupName>AEmployee</groupName>
       <groupParentPath>/Agency</groupParentPath>
     </membership>
   </memberships>
