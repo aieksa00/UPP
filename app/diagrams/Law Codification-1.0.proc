@@ -584,6 +584,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_LHJTIKnHEe6Y2JhJQ9iNuw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_LHIFAKnHEe6Y2JhJQ9iNuw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
         </elements>
+        <elements xmi:type="process:TextAnnotation" xmi:id="__0TI4KwWEe6z_vmezRKvWw" text="VAZNO&#xD;&#xA;Potrebno je refreshovati stranicu nakon sto se uzme task za answer law questions kao glavni zaposleni u vladi da bi checkbox prestao da bude read only jer bonita &lt;33"/>
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_XYymYJEaEe60StH_HzAl8Q" name="Agency Attorney lane" actor="_PoVh0JEaEe60StH_HzAl8Q">
         <elements xmi:type="process:XORGateway" xmi:id="_mjgxMJEnEe60StH_HzAl8Q" name="isRequiredForReview" outgoing="_-h6rE5EnEe60StH_HzAl8Q _q2w5o5EoEe60StH_HzAl8Q" incoming="_NOoUMJL2Ee61TNd5fsODAQ">
@@ -3573,6 +3574,13 @@
             <children xmi:type="notation:Shape" xmi:id="_LHyzYKnHEe6Y2JhJQ9iNuw" type="3028" element="_LFj-wKnHEe6Y2JhJQ9iNuw" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_LH46AKnHEe6Y2JhJQ9iNuw" type="5018"/>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LHyzYanHEe6Y2JhJQ9iNuw" x="61" y="410"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__2s8oKwWEe6z_vmezRKvWw" type="3015" element="__0TI4KwWEe6z_vmezRKvWw">
+              <children xmi:type="notation:DecorationNode" xmi:id="__2ux0KwWEe6z_vmezRKvWw" type="5010"/>
+              <styles xmi:type="notation:DescriptionStyle" xmi:id="__2s8oawWEe6z_vmezRKvWw"/>
+              <styles xmi:type="notation:FontStyle" xmi:id="__2s8oqwWEe6z_vmezRKvWw" fontName="Segoe UI"/>
+              <styles xmi:type="notation:LineStyle" xmi:id="__2s8o6wWEe6z_vmezRKvWw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__2s8pKwWEe6z_vmezRKvWw" x="4606" y="138" width="292" height="128"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_5JL0c5EZEe60StH_HzAl8Q"/>
