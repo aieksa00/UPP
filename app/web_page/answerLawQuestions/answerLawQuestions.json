@@ -4,7 +4,7 @@
   "type" : "form",
   "uuid" : "e0695d9f-6dfa-4d06-863c-1bd3f204a648",
   "modelVersion" : "2.4",
-  "lastUpdate" : 1704248207214,
+  "lastUpdate" : 1704469996977,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -661,8 +661,8 @@
                     "value" : ""
                   },
                   "disabled" : {
-                    "type" : "constant",
-                    "value" : false
+                    "type" : "expression",
+                    "value" : "task.assigned_id != governmentEmployee.value"
                   },
                   "label" : {
                     "type" : "interpolation",
@@ -764,6 +764,27 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "assign" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "url" : {
+                    "type" : "interpolation"
+                  },
+                  "responseStatusCode" : {
+                    "type" : "variable"
+                  },
+                  "dataFromSuccess" : {
+                    "type" : "variable"
+                  },
+                  "closeOnSuccess" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "modalId" : {
+                    "type" : "constant",
+                    "value" : ""
                   }
                 },
                 "reference" : "cbe92bb6-0dad-47fa-96d4-abd36c90eabd",
@@ -910,6 +931,13 @@
       "type" : "urlparameter",
       "value" : [
         "id"
+      ],
+      "exposed" : false
+    },
+    "governmentEmployee" : {
+      "type" : "url",
+      "value" : [
+        "../API/bpm/caseVariable/{{task.caseId}}/idOfGovernmentEmployee"
       ],
       "exposed" : false
     }

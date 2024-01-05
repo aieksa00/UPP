@@ -106,6 +106,23 @@
         </customUserInfoValue>
       </customUserInfoValues>
     </user>
+    <user userName="23">
+      <firstName>Government</firstName>
+      <lastName>Employee 2</lastName>
+      <personalData>
+        <email>test@yopmail.com</email>
+      </personalData>
+      <professionalData>
+        <email>test@yopmail.com</email>
+      </professionalData>
+      <password encrypted="false">1</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Information1</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
   </users>
   <roles>
     <role name="Member">
@@ -180,6 +197,12 @@ Initiate a process for Law Codification</description>
       <roleName>Member</roleName>
       <groupName>AEmployee</groupName>
       <groupParentPath>/Agency</groupParentPath>
+    </membership>
+    <membership>
+      <userName>23</userName>
+      <roleName>Member</roleName>
+      <groupName>GEmployee</groupName>
+      <groupParentPath>/Government</groupParentPath>
     </membership>
   </memberships>
 </organization:Organization>
