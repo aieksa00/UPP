@@ -2004,6 +2004,13 @@
             <rightOperand xmi:type="expression:Expression" xmi:id="_6mIw8qpgEe6IfZI-sCbFwQ" name="govEmployeeId" content="govEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
             <operator xmi:type="expression:Operator" xmi:id="_6mIw86pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
           </messageContent>
+          <messageContent xmi:type="expression:Operation" xmi:id="_pZj90KvtEe6R9NHxPljAHA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_pZmaEavtEe6R9NHxPljAHA" name="durationOfCodification" content="durationOfCodification" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_qGdgEKvtEe6R9NHxPljAHA" name="durationOfCodification" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_pZmaEKvtEe6R9NHxPljAHA" name="newDeadline" content="newDeadline" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_pZkk4KvtEe6R9NHxPljAHA" type="ASSIGNMENT"/>
+          </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateCatchMessageEvent" xmi:id="_9MaGEKpUEe6JkdMnwtTf9A" name="Change Agency Employee and Continue" event="Change Agency Employee and Continue Message" incomingMessag="_HKVr8KtfEe6Wareob1w2og">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_9MatIapUEe6JkdMnwtTf9A" name="" content="" returnTypeFixed="true"/>
@@ -2016,6 +2023,13 @@
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_8FnmsqpgEe6IfZI-sCbFwQ" name="newAgencyEmployeeId" content="newAgencyEmployeeId" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
             <operator xmi:type="expression:Operator" xmi:id="_8Fnms6pgEe6IfZI-sCbFwQ" type="ASSIGNMENT"/>
+          </messageContent>
+          <messageContent xmi:type="expression:Operation" xmi:id="_ntqcsKvtEe6R9NHxPljAHA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_ntyYgavtEe6R9NHxPljAHA" name="durationOfCodification" content="durationOfCodification" type="TYPE_VARIABLE" returnType="java.lang.Long">
+              <referencedElements xmi:type="process:Data" xmi:id="_oFTgoKvtEe6R9NHxPljAHA" name="durationOfCodification" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_ntyYgKvtEe6R9NHxPljAHA" name="newDeadline" content="newDeadline" type="MESSAGE_ID_TYPE" returnType="java.lang.Long"/>
+            <operator xmi:type="expression:Operator" xmi:id="_ntqcsavtEe6R9NHxPljAHA" type="ASSIGNMENT"/>
           </messageContent>
         </elements>
         <elements xmi:type="process:IntermediateCatchMessageEvent" xmi:id="_Xi6fwKpVEe6JkdMnwtTf9A" name="Continue with New Deadline" event="Continue with New Deadline Message" incomingMessag="_ct1FcKpVEe6JkdMnwtTf9A">
@@ -2641,6 +2655,10 @@
                   <referencedElements xmi:type="process:Data" xmi:id="_7jtC4KpUEe6JkdMnwtTf9A" name="newGovernmentEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
                 </expressions>
               </expressions>
+              <expressions xmi:type="expression:ListExpression" xmi:id="_h5zAoKvtEe6R9NHxPljAHA">
+                <expressions xmi:type="expression:Expression" xmi:id="_h5zAoavtEe6R9NHxPljAHA" name="newDeadline" content="newDeadline" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_h5zAoqvtEe6R9NHxPljAHA" name="newDeadline" content="return 259200000;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
+              </expressions>
             </messageContent>
           </events>
         </elements>
@@ -2805,6 +2823,10 @@
                 <expressions xmi:type="expression:Expression" xmi:id="_TY1sBqpVEe6JkdMnwtTf9A" name="newAgencyEmployeeId" content="newAgencyEmployeeId" type="TYPE_VARIABLE" returnType="java.lang.Long">
                   <referencedElements xmi:type="process:Data" xmi:id="_fBuX0KtfEe6Wareob1w2og" name="newAgencyEmployeeId" dataType="_5JL0X5EZEe60StH_HzAl8Q"/>
                 </expressions>
+              </expressions>
+              <expressions xmi:type="expression:ListExpression" xmi:id="_mjDDsKvtEe6R9NHxPljAHA">
+                <expressions xmi:type="expression:Expression" xmi:id="_mjDDsavtEe6R9NHxPljAHA" name="newDeadline" content="newDeadline" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_mjDDsqvtEe6R9NHxPljAHA" name="newDeadline" content="return 259200000;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
               </expressions>
             </messageContent>
           </events>
@@ -3255,7 +3277,7 @@
         <defaultValue xmi:type="expression:Expression" xmi:id="_dPhfkatNEe6Wareob1w2og" name="-1" content="-1" returnType="java.lang.Long"/>
       </data>
       <formMapping xmi:type="process:FormMapping" xmi:id="_UwKxYKlPEe6t1s4qUd1LeA">
-        <targetForm xmi:type="expression:Expression" xmi:id="_nwQesKviEe6B1ejdqzqyEA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_xIKoQKvtEe6R9NHxPljAHA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_UwLYcKlPEe6t1s4qUd1LeA">
         <targetForm xmi:type="expression:Expression" xmi:id="_UwLYcalPEe6t1s4qUd1LeA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
