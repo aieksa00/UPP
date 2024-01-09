@@ -73,6 +73,14 @@ def switch_to_task_window(driver):
     viewer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CLASS_NAME, 'Viewer-frame')))
     driver.switch_to.frame(viewer_iframe)
 
+def path_to_standard_file():
+    return path_to_file('GBT.pdf')
+
+def path_to_file(filename):
+    dir_path = os.path.dirname(os.path.realpath(__file__))
+    combined_path = os.path.join(dir_path, filename)
+    return combined_path
+
 def standard_begining(driver):
     driver.get("http://localhost:8080/bonita/login.jsp?_l=en&redirectUrl=apps%2FappDirectoryBonita")
 
