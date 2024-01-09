@@ -4,13 +4,13 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import time
-from utils import standard_begining
+import utils as u
 import os
 
 # Open the browser and go to the login page
 driver = webdriver.Firefox()
 
-standard_begining(driver)
+u.standard_begining(driver)
 
 # Pause the execution for 5 seconds
 time.sleep(5)

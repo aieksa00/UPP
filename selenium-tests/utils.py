@@ -1,7 +1,22 @@
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+import time
+import utils as u
 import os
+import os
+
+def logout(driver):
+    # Switch back to the main content
+    driver.switch_to.default_content()
+
+    # Open sign out dialog
+    button = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'button.btn.btn-link i.fa.fa-user-circle')))
+    button.click()
+
+    # Click the "Sign out" link
+    link = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, '//a[contains(@href, "logoutservice?locale=en&redirect=true")]')))
+    link.click()
 
 def login(driver, username, password):
     # Find the login form by its ID
@@ -19,7 +34,12 @@ def login(driver, username, password):
     submit_button = login_form.find_element(By.CSS_SELECTOR, 'input[type="submit"]')
     submit_button.click()
 
+    switch_to_change_application_frame_and_choose_application(driver, 'bonitaframe', 'a[href="http://localhost:8080/bonita/apps/userAppBonita/"]')
+
 def switch_to_change_application_frame_and_choose_application(driver, iframe_id, element_css_selector):
+    # Switch back to the main content
+    driver.switch_to.default_content()
+
     # Switch to the iframe
     iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, iframe_id)))
     driver.switch_to.frame(iframe)
@@ -28,8 +48,30 @@ def switch_to_change_application_frame_and_choose_application(driver, iframe_id,
     element = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, element_css_selector)))
     element.click()
 
-    # Switch back to the main content
+def assing_all_tasks_to_user(driver):
     driver.switch_to.default_content()
+
+    time.sleep(1)
+
+    outer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'bonitaframe')))
+    driver.switch_to.frame(outer_iframe)
+
+    # Find the checkbox using the CSS selector and click it
+    checkbox = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.CSS_SELECTOR, 'input[type="checkbox"][ng-checked="$allSelected"][ng-click="$toggleAll()"][bo-selectall]')))
+    checkbox.click()
+
+    # Find the button using its ID and click it
+    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'btn-group-assigntome')))
+    button.click()
+
+def switch_to_task_window(driver):
+    driver.switch_to.default_content()
+
+    outer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'bonitaframe')))
+    driver.switch_to.frame(outer_iframe)
+
+    viewer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CLASS_NAME, 'Viewer-frame')))
+    driver.switch_to.frame(viewer_iframe)
 
 def standard_begining(driver):
     driver.get("http://localhost:8080/bonita/login.jsp?_l=en&redirectUrl=apps%2FappDirectoryBonita")
@@ -37,8 +79,8 @@ def standard_begining(driver):
     # Login
     login(driver, '21', '1')
 
-    # Choose the application to work with
-    switch_to_change_application_frame_and_choose_application(driver, 'bonitaframe', 'a[href="http://localhost:8080/bonita/apps/userAppBonita/"]')
+    # Switch back to the main content
+    driver.switch_to.default_content()
 
     # Start the law codification process
     element = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'a[href="../process-list/"]')))
@@ -58,16 +100,13 @@ def standard_begining(driver):
 
     # Fill the form and submit it
     addLawsForm = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'form[name="$form"]')))
-    # Add logic for filling the form here
-    # ...
+
     button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Add Law")]')))
     button.click()
 
     # Find the input field using its ID and type into it
     input_field = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbInput0-input')))
     input_field.send_keys('Your text here')
-
-    # Get file path to directory of program
 
     dir_path = os.path.dirname(os.path.realpath(__file__))
     combined_path = os.path.join(dir_path, 'GBT.pdf')
@@ -83,46 +122,14 @@ def standard_begining(driver):
     submitButton = WebDriverWait(addLawsForm, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[text()="Submit"]')))
     submitButton.click()
 
-    # Switch back to the main content
-    driver.switch_to.default_content()
-
-    # Open sign out dialog
-    button = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'button.btn.btn-link i.fa.fa-user-circle')))
-    button.click()
-
-    # Click the "Sign out" link
-    link = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, '//a[contains(@href, "logoutservice?locale=en&redirect=true")]')))
-    link.click()
+    logout(driver)
 
     # Login
     login(driver, '11', '1')
 
-    # Choose the application to work with
-    switch_to_change_application_frame_and_choose_application(driver, 'bonitaframe', 'a[href="http://localhost:8080/bonita/apps/userAppBonita/"]')
+    assing_all_tasks_to_user(driver)
 
-
-    driver.switch_to.default_content()
-
-    outer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'bonitaframe')))
-    driver.switch_to.frame(outer_iframe)
-
-
-    # Find the checkbox using the CSS selector and click it
-    checkbox = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.CSS_SELECTOR, 'input[type="checkbox"][ng-checked="$allSelected"][ng-click="$toggleAll()"][bo-selectall]')))
-    checkbox.click()
-
-    # Find the button using its ID and click it
-    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'btn-group-assigntome')))
-
-    button.click()
-
-    driver.switch_to.default_content()
-
-    outer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'bonitaframe')))
-    driver.switch_to.frame(outer_iframe)
-
-    viewer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CLASS_NAME, 'Viewer-frame')))
-    driver.switch_to.frame(viewer_iframe)
+    switch_to_task_window(driver)
 
     # Check the checkbox
     checkbox = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'pbCheckbox0-input')))
