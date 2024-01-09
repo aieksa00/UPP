@@ -94,6 +94,38 @@ def send_to_government_to_review_codified_law(driver):
     button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
     button.click()
 
+def initial_review_of_laws_and_leave_a_comment(driver):
+    u.assing_all_tasks_to_user(driver)
+
+    u.switch_to_task_window(driver)
+
+# Find the button using its text and click it
+    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Add LawComment")]')))
+    button.click()
+
+# Find the text input field and send the text
+    text_input = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbInput0-input')))
+    text_input.send_keys('Your text here')
+
+# Find the button using its text and click it
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def first_review_of_comments_and_change_of_laws(driver):
+    u.switch_to_task_window(driver)
+
+    file_upload = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbUpload0-input-label')))
+    file_upload.send_keys(u.path_to_standard_file())
+
+    checkbox = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbCheckbox0-input')))
+    checkbox.click()
+
+    checkbox = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbCheckbox1-input')))
+    checkbox.click()
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
 # Open the browser and go to the login page
 driver = webdriver.Firefox()
 
@@ -136,6 +168,18 @@ approve_codified_law(driver)
 driver.refresh()
 
 send_to_government_to_review_codified_law(driver)
+
+u.logout(driver)
+
+u.login(driver, '21', '1')
+
+initial_review_of_laws_and_leave_a_comment(driver)
+
+u.logout(driver)
+
+u.login(driver, '11', '1')
+
+first_review_of_comments_and_change_of_laws(driver)
 
 # Pause the execution for 5 seconds
 time.sleep(5)

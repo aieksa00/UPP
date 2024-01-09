@@ -67,6 +67,8 @@ def assing_all_tasks_to_user(driver):
 def switch_to_task_window(driver):
     driver.switch_to.default_content()
 
+    time.sleep(1)
+
     outer_iframe = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'bonitaframe')))
     driver.switch_to.frame(outer_iframe)
 
