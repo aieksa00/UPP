@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<businessObjectModel xmlns="http://documentation.bonitasoft.com/bdm-xml-schema/1.0" modelVersion="1.0" productVersion="8.0.0">
+    <businessObjects>
+        <businessObject qualifiedName="rs.wepublishlaws.model.Contract">
+            <description></description>
+            <fields>
+                <field type="STRING" length="255" name="totalPrice" nullable="false" collection="false"/>
+                <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.ContractItem" fetchType="EAGER" name="contractItems" nullable="true" collection="true"/>
+                <field type="BOOLEAN" length="255" name="signedByGovernment" nullable="true" collection="false"/>
+                <field type="BOOLEAN" length="255" name="signedByAgency" nullable="true" collection="false"/>
+                <field type="BOOLEAN" length="255" name="isPayed" nullable="true" collection="false"/>
+                <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Government" fetchType="LAZY" name="government" nullable="true" collection="false"/>
+                <field type="BOOLEAN" length="255" name="isApprovedByGovernment" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ContractComment">
+            <description></description>
+            <fields>
+                <field type="STRING" length="255" name="text" nullable="false" collection="false"/>
+                <relationField type="AGGREGATION" reference="rs.wepublishlaws.model.Contract" fetchType="LAZY" name="contract" nullable="false" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ContractItem">
+            <fields>
+                <field type="STRING" length="255" name="name" nullable="false" collection="false"/>
+                <field type="DOUBLE" length="255" name="price" nullable="false" collection="false"/>
+                <field type="DOUBLE" length="255" name="yearlyPrice" nullable="false" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ContractTerminationForm">
+            <fields>
+                <field type="TEXT" length="255" name="terminationReason" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.Government">
+            <fields>
+                <field type="STRING" length="255" name="administrationName" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="administrationLevel" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="location" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="postalCode" nullable="false" collection="false"/>
+                <field type="INTEGER" length="255" name="numberOfUsers" nullable="false" collection="false"/>
+                <field type="BOOLEAN" length="255" name="mustReviewLaws" nullable="false" collection="false">
+                    <description></description>
+                </field>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.Law">
+            <description>Ovde nisam siguran kako se prave dokumenti,&#13;
+wordFile -&gt; bi trebalo da bude dokument .docx&#13;
+scannedLaw -&gt; bi trebalo da bude slika .jpg/.png...</description>
+            <fields>
+                <field type="STRING" length="255" name="wordFile" nullable="true" collection="false"/>
+                <field type="STRING" length="255" name="scannedLaw" nullable="true" collection="false">
+                    <description></description>
+                </field>
+                <field type="STRING" length="255" name="codificationInstructions" nullable="true" collection="false"/>
+                <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.LawQuestion" fetchType="EAGER" name="questions" nullable="true" collection="true"/>
+                <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.LawComment" fetchType="EAGER" name="comments" nullable="true" collection="true"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.LawComment">
+            <fields>
+                <field type="STRING" length="255" name="commentText" nullable="false" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.LawQuestion">
+            <fields>
+                <field type="STRING" length="255" name="questionText" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="answerText" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ServiceOffer">
+            <description></description>
+            <fields>
+                <field type="DOUBLE" length="255" name="totalPrice" nullable="true" collection="false"/>
+                <relationField type="COMPOSITION" reference="rs.wepublishlaws.model.ServiceOfferItem" fetchType="EAGER" name="serviceOfferItems" nullable="true" collection="true"/>
+                <field type="BOOLEAN" length="255" name="isApproved" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+        <businessObject qualifiedName="rs.wepublishlaws.model.ServiceOfferItem">
+            <fields>
+                <field type="STRING" length="255" name="name" nullable="false" collection="false"/>
+                <field type="DOUBLE" length="255" name="price" nullable="false" collection="false"/>
+                <field type="STRING" length="255" name="yearlyPrice" nullable="false" collection="false"/>
+                <field type="BOOLEAN" length="255" name="isBoughtByGovernment" nullable="true" collection="false"/>
+            </fields>
+            <uniqueConstraints/>
+            <queries/>
+            <indexes/>
+        </businessObject>
+    </businessObjects>
+</businessObjectModel>
