@@ -126,6 +126,90 @@ def first_review_of_comments_and_change_of_laws(driver):
     submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
     submit_button.click()
 
+def review_changed_laws(driver):
+    u.assing_all_tasks_to_user(driver)
+
+    u.switch_to_task_window(driver)
+
+    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Add LawComment")]')))
+    button.click()
+
+    text_input = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbInput1-input')))
+    text_input.send_keys('Your text here')
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+
+def fix_laws(driver):
+    u.switch_to_task_window(driver)
+
+    file_upload = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbUpload0-input-label')))
+    file_upload.send_keys(u.path_to_standard_file())
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def approve_fixed_law(driver):
+    u.assing_all_tasks_to_user(driver)
+
+    u.switch_to_task_window(driver)
+
+    checkbox = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbCheckbox0-input')))
+    checkbox.click()
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def dismiss_law_reviewed_by_second_attorney(driver):
+    u.assing_all_tasks_to_user(driver)
+
+    u.switch_to_task_window(driver)
+
+    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Add LawComment")]')))
+    button.click()
+
+    text_input = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbInput2-input')))
+    text_input.send_keys('Your text here')
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def dismiss_law_send_to_gov_for_review(driver):
+    u.switch_to_task_window(driver)
+
+    button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Add LawComment")]')))
+    button.click()
+
+    text_input = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbInput3-input')))
+    text_input.send_keys('Your text here')
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def next_round_of_review(driver):
+    u.switch_to_task_window(driver)
+
+    file_upload = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbUpload0-input-label')))
+    file_upload.send_keys(u.path_to_standard_file())
+
+    checkbox = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbCheckbox1-input')))
+    checkbox.click()
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
+def approve_codifed_law_after_review(driver):
+    u.assing_all_tasks_to_user(driver)
+
+    u.switch_to_task_window(driver)
+
+    checkbox = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'pbCheckbox0-input')))
+    checkbox.click()
+
+    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//button[contains(text(), "Submit")]')))
+    submit_button.click()
+
 # Open the browser and go to the login page
 driver = webdriver.Firefox()
 
@@ -180,6 +264,43 @@ u.logout(driver)
 u.login(driver, '11', '1')
 
 first_review_of_comments_and_change_of_laws(driver)
+
+driver.refresh()
+
+review_changed_laws(driver)
+
+driver.refresh()
+
+fix_laws(driver)
+
+driver.refresh()
+
+approve_fixed_law(driver)
+
+u.logout(driver)
+
+u.login(driver, '21', '1')
+
+time.sleep(5)
+
+dismiss_law_reviewed_by_second_attorney(driver)
+
+driver.refresh()
+
+dismiss_law_send_to_gov_for_review(driver)
+
+u.logout(driver)
+
+u.login(driver, '11', '1')
+
+next_round_of_review(driver)
+
+u.logout(driver)
+
+u.login(driver, '21', '1')
+
+approve_codifed_law_after_review(driver)
+
 
 # Pause the execution for 5 seconds
 time.sleep(5)

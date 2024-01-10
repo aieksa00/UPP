@@ -818,6 +818,37 @@
               <operator xmi:type="expression:Operator" xmi:id="_KHmhL6vJEe6B1ejdqzqyEA" type="ASSIGNMENT"/>
             </outputs>
           </connectors>
+          <connectors xmi:type="process:Connector" xmi:id="_Yo4XUK_9Ee6rpKfKDWn1qg" name="Modifying bools" definitionId="scripting-groovy-script" event="ON_FINISH" definitionVersion="1.0.1">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_Yo4XUa_9Ee6rpKfKDWn1qg" definitionId="scripting-groovy-script" version="1.0.1" modelVersion="7.12.0-004">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_Yo4XUq_9Ee6rpKfKDWn1qg" key="script">
+                <expression xmi:type="expression:Expression" xmi:id="_Yo4XU6_9Ee6rpKfKDWn1qg" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true"/>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_Yo4XVK_9Ee6rpKfKDWn1qg" key="variables">
+                <expression xmi:type="expression:Expression" xmi:id="_Yo4XVa_9Ee6rpKfKDWn1qg" returnType="java.util.List" returnTypeFixed="true"/>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_Yo4XVq_9Ee6rpKfKDWn1qg" key="fakeScriptExpression">
+                <expression xmi:type="expression:Expression" xmi:id="_Yo4XV6_9Ee6rpKfKDWn1qg" name="newScript()" content="true" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Object" returnTypeFixed="true"/>
+              </parameters>
+            </configuration>
+            <outputs xmi:type="expression:Operation" xmi:id="_Yo4XWK_9Ee6rpKfKDWn1qg">
+              <leftOperand xmi:type="expression:Expression" xmi:id="_Yo4XWa_9Ee6rpKfKDWn1qg" name="acceptedByAttorney" content="acceptedByAttorney" type="TYPE_VARIABLE" returnType="java.lang.Boolean">
+                <referencedElements xmi:type="process:Data" xmi:id="_Yo4XWq_9Ee6rpKfKDWn1qg" name="acceptedByAttorney" dataType="_5JL0XJEZEe60StH_HzAl8Q"/>
+              </leftOperand>
+              <rightOperand xmi:type="expression:Expression" xmi:id="_Yo4XW6_9Ee6rpKfKDWn1qg" name="result" content="result" type="CONNECTOR_OUTPUT_TYPE" returnType="java.lang.Object">
+                <referencedElements xmi:type="definition:Output" xmi:id="_Yo4XXK_9Ee6rpKfKDWn1qg" name="result" type="java.lang.Object"/>
+              </rightOperand>
+              <operator xmi:type="expression:Operator" xmi:id="_Yo4XXa_9Ee6rpKfKDWn1qg" type="ASSIGNMENT"/>
+            </outputs>
+            <outputs xmi:type="expression:Operation" xmi:id="_Yo4XXq_9Ee6rpKfKDWn1qg">
+              <leftOperand xmi:type="expression:Expression" xmi:id="_Yo4XX6_9Ee6rpKfKDWn1qg" name="acceptedByGovernment" content="acceptedByGovernment" type="TYPE_VARIABLE" returnType="java.lang.Boolean">
+                <referencedElements xmi:type="process:Data" xmi:id="_Yo4XYK_9Ee6rpKfKDWn1qg" name="acceptedByGovernment" dataType="_5JL0XJEZEe60StH_HzAl8Q"/>
+              </leftOperand>
+              <rightOperand xmi:type="expression:Expression" xmi:id="_Yo4XYa_9Ee6rpKfKDWn1qg" name="result" content="result" type="CONNECTOR_OUTPUT_TYPE" returnType="java.lang.Object">
+                <referencedElements xmi:type="definition:Output" xmi:id="_Yo4XYq_9Ee6rpKfKDWn1qg" name="result" type="java.lang.Object"/>
+              </rightOperand>
+              <operator xmi:type="expression:Operator" xmi:id="_Yo4XY6_9Ee6rpKfKDWn1qg" type="ASSIGNMENT"/>
+            </outputs>
+          </connectors>
           <operations xmi:type="expression:Operation" xmi:id="_wrUu9JL5Ee61TNd5fsODAQ">
             <leftOperand xmi:type="expression:Expression" xmi:id="_wrUu9ZL5Ee61TNd5fsODAQ" name="reviewByGovernment" content="reviewByGovernment" type="TYPE_VARIABLE" returnType="java.lang.Boolean">
               <referencedElements xmi:type="process:Data" xmi:id="_am4-EJ0jEe6bo94_mk3qBw" name="reviewByGovernment" dataType="_5JL0XJEZEe60StH_HzAl8Q"/>
@@ -3300,7 +3331,7 @@
         <defaultValue xmi:type="expression:Expression" xmi:id="_dPhfkatNEe6Wareob1w2og" name="-1" content="-1" returnType="java.lang.Long"/>
       </data>
       <formMapping xmi:type="process:FormMapping" xmi:id="_UwKxYKlPEe6t1s4qUd1LeA">
-        <targetForm xmi:type="expression:Expression" xmi:id="_ZDQ8cKv7Ee6R9NHxPljAHA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_MYNacK_-Ee6rpKfKDWn1qg" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_UwLYcKlPEe6t1s4qUd1LeA">
         <targetForm xmi:type="expression:Expression" xmi:id="_UwLYcalPEe6t1s4qUd1LeA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -3511,7 +3542,7 @@
             </children>
             <children xmi:type="notation:Shape" xmi:id="_bJOC8JL6Ee61TNd5fsODAQ" type="3005" element="_bJMNwJL6Ee61TNd5fsODAQ" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_bJOC8pL6Ee61TNd5fsODAQ" type="5005"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJOC8ZL6Ee61TNd5fsODAQ" x="2708" y="623" width="140" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJOC8ZL6Ee61TNd5fsODAQ" x="2708" y="618" width="140" height="70"/>
             </children>
             <children xmi:type="notation:Shape" xmi:id="_MbUZRpL8Ee61TNd5fsODAQ" type="3005" element="_MbUZMJL8Ee61TNd5fsODAQ" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="_MbUZR5L8Ee61TNd5fsODAQ" type="5005" element="_MbUZMJL8Ee61TNd5fsODAQ"/>
