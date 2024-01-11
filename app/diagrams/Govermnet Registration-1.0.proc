@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:connectorconfiguration="http://wwww.bonitasoft.org/model/connector/configuration" xmlns:decision="http://www.bonitasoft.org/ns/studio/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/studio/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/studio/process" xsi:schemaLocation="http://www.bonitasoft.org/ns/studio/process/decision http://www.bonitasoft.org/ns/studio/process#//decision">
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:connectorconfiguration="http://wwww.bonitasoft.org/model/connector/configuration" xmlns:decision="http://www.bonitasoft.org/ns/studio/process/decision" xmlns:definition="http://www.bonitasoft.org/ns/connector/definition/6.1" xmlns:expression="http://www.bonitasoft.org/ns/studio/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/studio/process" xsi:schemaLocation="http://www.bonitasoft.org/ns/studio/process/decision http://www.bonitasoft.org/ns/studio/process#//decision">
   <process:MainProcess xmi:id="_pI1lAI4DEe6oJNYCkEJN7w" name="Govermnet Registration" bonitaModelVersion="7.12.0-004">
     <elements xmi:type="process:Pool" xmi:id="_pI1lAY4DEe6oJNYCkEJN7w" name="GovernmentRegistration" displayName="Government Registration">
       <elements xmi:type="process:Lane" xmi:id="_pI1lAo4DEe6oJNYCkEJN7w" name="Government Employee lane" actor="_tmsY8I4aEe6oJNYCkEJN7w">
@@ -347,7 +347,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_N4EluJB4Ee6idrAe4Z9Fcw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_N4Elt5B4Ee6idrAe4Z9Fcw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_jbH3epB4Ee6idrAe4Z9Fcw">
-            <targetForm xmi:type="expression:Expression" xmi:id="_dMbGcJziEe6v066PTcLYHQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_kluvgLDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_jbH3eZB4Ee6idrAe4Z9Fcw">
             <inputs xmi:type="process:ContractInput" xmi:id="_i02PsJB6Ee6idrAe4Z9Fcw" name="lawsInput" type="FILE" multiple="true">
@@ -894,7 +894,7 @@
             <condition xmi:type="expression:Expression" xmi:id="_ek_DUI7VEe6Zct0Q5EMB3g" name="15 Days 00:00:00" content="1296000000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
           </BoundaryIntermediateEvents>
           <formMapping xmi:type="process:FormMapping" xmi:id="_YZWAeo7VEe6Zct0Q5EMB3g">
-            <targetForm xmi:type="expression:Expression" xmi:id="_dMbGcZziEe6v066PTcLYHQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_kluvgbDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_YZWAeY7VEe6Zct0Q5EMB3g"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_YZWAfI7VEe6Zct0Q5EMB3g" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -940,10 +940,39 @@
       <data xmi:type="process:Data" xmi:id="_I1EJYJB5Ee6idrAe4Z9Fcw" name="governmentEmail" dataType="_pI2MJ44DEe6oJNYCkEJN7w">
         <defaultValue xmi:type="expression:Expression" xmi:id="_I1EJYZB5Ee6idrAe4Z9Fcw" content=""/>
       </data>
+      <connectors xmi:type="process:Connector" xmi:id="_lSeaYLDUEe6mWJ9kDPOC8A" name="Create service offer" definitionId="document-templating" event="ON_ENTER" definitionVersion="1.0.1">
+        <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_lSeaYbDUEe6mWJ9kDPOC8A" definitionId="document-templating" version="1.0.1" modelVersion="7.12.0-004">
+          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaYrDUEe6mWJ9kDPOC8A" key="documentInput">
+            <expression xmi:type="expression:Expression" xmi:id="_lSeaY7DUEe6mWJ9kDPOC8A" name="serviceOfferTemplate" content="serviceOfferTemplate" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
+              <referencedElements xmi:type="process:Document" xmi:id="_lSeaZLDUEe6mWJ9kDPOC8A" name="serviceOfferTemplate"/>
+            </expression>
+          </parameters>
+          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaZbDUEe6mWJ9kDPOC8A" key="replacements">
+            <expression xmi:type="expression:TableExpression" xmi:id="_lSeaZrDUEe6mWJ9kDPOC8A">
+              <expressions xmi:type="expression:ListExpression" xmi:id="_oj2c0LDaEe6mWJ9kDPOC8A">
+                <expressions xmi:type="expression:Expression" xmi:id="_oj2c0bDaEe6mWJ9kDPOC8A" name="agencyAddress" content="agencyAddress" returnTypeFixed="true"/>
+                <expressions xmi:type="expression:Expression" xmi:id="_oj2c0rDaEe6mWJ9kDPOC8A" name="Test Address" content="Test Address"/>
+              </expressions>
+            </expression>
+          </parameters>
+          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaarDUEe6mWJ9kDPOC8A" key="outputFileName">
+            <expression xmi:type="expression:Expression" xmi:id="_lSeaa7DUEe6mWJ9kDPOC8A" name="ServiceOfferDocument.docx" content="ServiceOfferDocument.docx" returnTypeFixed="true"/>
+          </parameters>
+        </configuration>
+        <outputs xmi:type="expression:Operation" xmi:id="_lSeabLDUEe6mWJ9kDPOC8A">
+          <leftOperand xmi:type="expression:Expression" xmi:id="_lSeabbDUEe6mWJ9kDPOC8A" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE">
+            <referencedElements xmi:type="process:Document" xmi:id="_rcFc8LDUEe6mWJ9kDPOC8A" name="serviceOfferOutput"/>
+          </leftOperand>
+          <rightOperand xmi:type="expression:Expression" xmi:id="_lSeabrDUEe6mWJ9kDPOC8A" name="document" content="document" type="CONNECTOR_OUTPUT_TYPE" returnType="org.bonitasoft.engine.bpm.document.DocumentValue">
+            <referencedElements xmi:type="definition:Output" xmi:id="_lSeab7DUEe6mWJ9kDPOC8A" name="document" type="org.bonitasoft.engine.bpm.document.DocumentValue"/>
+          </rightOperand>
+          <operator xmi:type="expression:Operator" xmi:id="_lSeacLDUEe6mWJ9kDPOC8A" type="DOCUMENT_CREATE_UPDATE"/>
+        </outputs>
+      </connectors>
       <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w">
         <targetForm xmi:type="expression:Expression" xmi:id="_6e_UQJOwEe6M7_Eqh-p1Tw" name="startGovernmentRegistrationForm" content="ec002072-c690-4099-853f-035fc12742c1" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
-      <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_pI1lFo4DEe6oJNYCkEJN7w" type="NONE">
+      <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_pI1lFo4DEe6oJNYCkEJN7w">
         <targetForm xmi:type="expression:Expression" xmi:id="_V6xT8JOxEe6M7_Eqh-p1Tw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </overviewFormMapping>
       <connections xmi:type="process:SequenceFlow" xmi:id="_pI1lGI4DEe6oJNYCkEJN7w" target="_pI1lB44DEe6oJNYCkEJN7w" source="_pI1lA44DEe6oJNYCkEJN7w">
@@ -1047,6 +1076,16 @@
       <actors xmi:type="process:Actor" xmi:id="_41BD0I4gEe6oJNYCkEJN7w" name="Agency Manager"/>
       <actors xmi:type="process:Actor" xmi:id="_jbIvYI7UEe6Zct0Q5EMB3g" name="Prime Minister"/>
       <contract xmi:type="process:Contract" xmi:id="_pI2MEo4DEe6oJNYCkEJN7w"/>
+      <documents xmi:type="process:Document" xmi:id="_U6T5ILDUEe6mWJ9kDPOC8A" name="serviceOfferOutput">
+        <mimeType xmi:type="expression:Expression" xmi:id="_U6T5IbDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
+        <url xmi:type="expression:Expression" xmi:id="_U6T5IrDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
+        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_U6T5I7DUEe6mWJ9kDPOC8A" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
+      </documents>
+      <documents xmi:type="process:Document" xmi:id="_XZ-ZgLDUEe6mWJ9kDPOC8A" name="serviceOfferTemplate" defaultValueIdOfDocumentStore="ServiceOfferTemplate.docx" documentType="INTERNAL">
+        <mimeType xmi:type="expression:Expression" xmi:id="_XZ-ZgbDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
+        <url xmi:type="expression:Expression" xmi:id="_XZ-ZgrDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
+        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_XZ-Zg7DUEe6mWJ9kDPOC8A" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
+      </documents>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_pI2ME44DEe6oJNYCkEJN7w">
         <name xmi:type="expression:Expression" xmi:id="_pI2MFI4DEe6oJNYCkEJN7w" content="" returnTypeFixed="true"/>
         <value xmi:type="expression:Expression" xmi:id="_pI2MFY4DEe6oJNYCkEJN7w" content="" returnTypeFixed="true"/>
@@ -1164,7 +1203,7 @@
         <condition xmi:type="expression:Expression" xmi:id="_FLoOIJRWEe6BePktufZAHw" name="12:00:00" content="43200000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="_iwz_wJRVEe6BePktufZAHw">
-        <targetForm xmi:type="expression:Expression" xmi:id="_iwz_wZRVEe6BePktufZAHw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_jeQKELDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_iwz_wpRVEe6BePktufZAHw">
         <targetForm xmi:type="expression:Expression" xmi:id="_iwz_w5RVEe6BePktufZAHw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -1324,7 +1363,7 @@
             </children>
             <children xmi:type="notation:Shape" xmi:id="__C2v3JB1Ee6idrAe4Z9Fcw" type="3005" element="__C2IwJB1Ee6idrAe4Z9Fcw" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="__C3W4ZB1Ee6idrAe4Z9Fcw" type="5005"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__C3W4JB1Ee6idrAe4Z9Fcw" x="515" y="94" width="124" height="62"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__C3W4JB1Ee6idrAe4Z9Fcw" x="515" y="94" width="197" height="99"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_zc6WsY4gEe6oJNYCkEJN7w"/>
