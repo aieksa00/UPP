@@ -2135,7 +2135,7 @@
         <defaultValue xmi:type="expression:Expression" xmi:id="_rBl0IZEpEe60StH_HzAl8Q" name="false" content="false" returnType="java.lang.Boolean"/>
       </data>
       <data xmi:type="process:Data" xmi:id="_FZYs0JFiEe6uNcOCVSbY0w" name="durationOfCodification" dataType="_5JL0X5EZEe60StH_HzAl8Q">
-        <defaultValue xmi:type="expression:Expression" xmi:id="_FZYs0ZFiEe6uNcOCVSbY0w" name="1" content="1" returnType="java.lang.Long"/>
+        <defaultValue xmi:type="expression:Expression" xmi:id="_FZYs0ZFiEe6uNcOCVSbY0w" name="432000000" content="432000000" returnType="java.lang.Long"/>
       </data>
       <data xmi:type="process:Data" xmi:id="_bXmsIJzdEe6v066PTcLYHQ" name="acceptedToCodifyLaws" dataType="_5JL0XJEZEe60StH_HzAl8Q">
         <defaultValue xmi:type="expression:Expression" xmi:id="_bXmsIZzdEe6v066PTcLYHQ" name="false" content="false" returnType="java.lang.Boolean"/>
