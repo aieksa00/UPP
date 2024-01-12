@@ -3,8 +3,9 @@
   "name" : "answerLawQuestions",
   "type" : "form",
   "uuid" : "e0695d9f-6dfa-4d06-863c-1bd3f204a648",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704469996977,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057369192,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

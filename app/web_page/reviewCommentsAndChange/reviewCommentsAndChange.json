@@ -3,8 +3,9 @@
   "name" : "reviewCommentsAndChange",
   "type" : "form",
   "uuid" : "ccddcd67-cfeb-47eb-928a-2e5eee663fe3",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704249199069,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371268,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

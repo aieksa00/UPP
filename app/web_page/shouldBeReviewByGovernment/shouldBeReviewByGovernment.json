@@ -3,8 +3,9 @@
   "name" : "shouldBeReviewByGovernment",
   "type" : "form",
   "uuid" : "2dec7ae1-fb9f-4031-b5db-327da9384633",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1703022078656,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057372032,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

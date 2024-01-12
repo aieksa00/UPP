@@ -3,8 +3,9 @@
   "name" : "reviewLawsAfterCodification",
   "type" : "form",
   "uuid" : "310767fb-b10a-498b-bf6a-b99ab0cc60a8",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704248276112,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371512,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

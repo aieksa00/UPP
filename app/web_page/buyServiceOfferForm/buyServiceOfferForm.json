@@ -3,8 +3,9 @@
   "name" : "buyServiceOfferForm",
   "type" : "form",
   "uuid" : "0ebdf605-985c-475a-b458-d26d10c025df",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701629066736,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057369441,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

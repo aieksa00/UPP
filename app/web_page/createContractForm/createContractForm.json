@@ -3,8 +3,9 @@
   "name" : "createContractForm",
   "type" : "form",
   "uuid" : "8320c6ee-b5ec-42b8-8c8f-2571a75cba59",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701630578042,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370390,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

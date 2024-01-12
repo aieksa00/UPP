@@ -3,8 +3,9 @@
   "name" : "newForm1",
   "type" : "form",
   "uuid" : "ced70262-c6e4-4d82-b6b7-792966dddb71",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704318818169,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370890,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

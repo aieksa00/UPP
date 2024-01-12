@@ -3,8 +3,9 @@
   "name" : "selectNewDeadlineForm",
   "type" : "form",
   "uuid" : "71962c04-ad21-4cf6-8c76-675d69ddf3d8",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704192129395,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371765,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

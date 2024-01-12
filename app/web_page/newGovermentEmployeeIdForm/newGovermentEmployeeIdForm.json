@@ -3,8 +3,9 @@
   "name" : "newGovermentEmployeeIdForm",
   "type" : "form",
   "uuid" : "c43340ac-d601-413c-b934-186df57335fc",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704416022071,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370974,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

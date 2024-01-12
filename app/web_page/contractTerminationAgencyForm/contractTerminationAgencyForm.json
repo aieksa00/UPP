@@ -3,8 +3,9 @@
   "name" : "contractTerminationAgencyForm",
   "type" : "form",
   "uuid" : "8d944472-2eec-4ee5-8315-7a5205348995",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704310290265,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057369827,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

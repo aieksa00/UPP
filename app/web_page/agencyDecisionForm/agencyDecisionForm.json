@@ -3,8 +3,9 @@
   "name" : "agencyDecisionForm",
   "type" : "form",
   "uuid" : "a62e9dd9-7f37-4b78-96fd-98adf32a20cf",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704380762248,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057368872,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

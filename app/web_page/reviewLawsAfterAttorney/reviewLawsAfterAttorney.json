@@ -3,8 +3,9 @@
   "name" : "reviewLawsAfterAttorney",
   "type" : "form",
   "uuid" : "2f9d91dc-8dc6-45e8-8332-72bc72a0912a",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704249317393,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371449,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

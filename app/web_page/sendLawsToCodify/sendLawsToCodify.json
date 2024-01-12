@@ -3,8 +3,9 @@
   "name" : "sendLawsToCodify",
   "type" : "form",
   "uuid" : "ce222039-5ebd-4317-856f-46589da524b1",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704247668289,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371894,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

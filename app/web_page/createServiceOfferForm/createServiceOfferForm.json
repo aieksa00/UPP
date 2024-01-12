@@ -3,8 +3,9 @@
   "name" : "createServiceOfferForm",
   "type" : "form",
   "uuid" : "660f72e6-0942-4d15-9ac6-1acea37b9f6d",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701628780710,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370496,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

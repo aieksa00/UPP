@@ -3,8 +3,9 @@
   "name" : "fixLaws",
   "type" : "form",
   "uuid" : "2e078953-aaa4-473c-a106-8619fb3d5662",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704249281614,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370718,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

@@ -3,8 +3,9 @@
   "name" : "editContractByCommentForm",
   "type" : "form",
   "uuid" : "ad0a7afe-3f15-457f-b541-b9bce12198a2",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701631327830,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370607,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

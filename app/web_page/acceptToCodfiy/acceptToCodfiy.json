@@ -3,8 +3,9 @@
   "name" : "acceptToCodfiy",
   "type" : "form",
   "uuid" : "8c786215-77b4-45ee-98de-bd9c4869fb55",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704247939805,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057368559,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

@@ -3,8 +3,9 @@
   "name" : "approveServiceOfferForm",
   "type" : "form",
   "uuid" : "de80a939-34ba-4635-bef0-c53eff1c5028",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701628640098,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057369350,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

@@ -3,8 +3,9 @@
   "name" : "reviewLawsByGov",
   "type" : "form",
   "uuid" : "fad56784-6089-474b-8601-5ca3b1aca86c",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704249347355,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371560,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

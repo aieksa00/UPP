@@ -3,8 +3,9 @@
   "name" : "createContractComment",
   "type" : "form",
   "uuid" : "f15a316b-f8f5-451c-a2e3-fa35998c6732",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701275076237,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370268,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

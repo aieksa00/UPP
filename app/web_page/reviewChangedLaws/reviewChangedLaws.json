@@ -3,8 +3,9 @@
   "name" : "reviewChangedLaws",
   "type" : "form",
   "uuid" : "feca8233-359b-44bf-b809-b05568b293bf",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704249396909,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371210,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

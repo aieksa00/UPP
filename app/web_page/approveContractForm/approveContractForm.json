@@ -3,8 +3,9 @@
   "name" : "approveContractForm",
   "type" : "form",
   "uuid" : "ad397e1b-6d3f-4bb0-abe6-9ef6508dbdd7",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701630941504,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057369258,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

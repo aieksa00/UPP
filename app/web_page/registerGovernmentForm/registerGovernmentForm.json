@@ -3,8 +3,9 @@
   "name" : "registerGovernmentForm",
   "type" : "form",
   "uuid" : "057d84b3-8501-4529-a4ae-424d6a252852",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1701625984391,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057371163,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

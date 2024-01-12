@@ -3,8 +3,9 @@
   "name" : "initialReview",
   "type" : "form",
   "uuid" : "9d17ec93-60ca-4f96-a6df-7e4206eacec8",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704248815524,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370773,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [

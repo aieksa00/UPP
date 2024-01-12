@@ -3,8 +3,9 @@
   "name" : "contractTerminationGovernmentForm",
   "type" : "form",
   "uuid" : "9b007095-0479-41e9-8264-3457b5b05a17",
-  "modelVersion" : "2.4",
-  "lastUpdate" : 1704310298960,
+  "modelVersion" : "2.6",
+  "previousArtifactVersion" : "2.4",
+  "lastUpdate" : 1705057370115,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
