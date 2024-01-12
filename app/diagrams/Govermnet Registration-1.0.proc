@@ -143,12 +143,12 @@
           <connectors xmi:type="process:Connector" xmi:id="_7orzsLFeEe668JIpnBNYLQ" name="Convert to PDF" definitionId="document-converter" event="ON_ENTER" definitionVersion="1.0.2">
             <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_7orzsbFeEe668JIpnBNYLQ" definitionId="document-converter" version="1.0.2" modelVersion="8">
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orzsrFeEe668JIpnBNYLQ" key="sourceDocument">
-                <expression xmi:type="expression:Expression" xmi:id="_7orzs7FeEe668JIpnBNYLQ" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
-                  <referencedElements xmi:type="process:Document" xmi:id="_7orztLFeEe668JIpnBNYLQ" name="serviceOfferOutput"/>
+                <expression xmi:type="expression:Expression" xmi:id="_7orzs7FeEe668JIpnBNYLQ" name="sourceDocument()" content="serviceOfferTemplate4" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Document" xmi:id="_3hea0LFrEe6M0saritB6-Q" name="serviceOfferTemplate4"/>
                 </expression>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orztbFeEe668JIpnBNYLQ" key="encoding">
-                <expression xmi:type="expression:Expression" xmi:id="_7orztrFeEe668JIpnBNYLQ" name="windows-1252" content="windows-1252" returnTypeFixed="true"/>
+                <expression xmi:type="expression:Expression" xmi:id="_7orztrFeEe668JIpnBNYLQ" name="encoding()" content="'UTF-8'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orzt7FeEe668JIpnBNYLQ" key="outputFileName">
                 <expression xmi:type="expression:Expression" xmi:id="_7orzuLFeEe668JIpnBNYLQ" name="ServiceOfferPDF.pdf" content="ServiceOfferPDF.pdf" returnTypeFixed="true"/>
@@ -381,7 +381,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_N4EluJB4Ee6idrAe4Z9Fcw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_N4Elt5B4Ee6idrAe4Z9Fcw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_jbH3epB4Ee6idrAe4Z9Fcw">
-            <targetForm xmi:type="expression:Expression" xmi:id="_LGNHELFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_XcD9kLFrEe6M0saritB6-Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_jbH3eZB4Ee6idrAe4Z9Fcw">
             <inputs xmi:type="process:ContractInput" xmi:id="_i02PsJB6Ee6idrAe4Z9Fcw" name="lawsInput" type="FILE" multiple="true">
@@ -763,8 +763,8 @@
           <connectors xmi:type="process:Connector" xmi:id="_vb9ksLFJEe6UsoUGUy9z-Q" name="Create Service Offer" definitionId="document-templating" event="ON_FINISH" definitionVersion="1.0.1">
             <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_vb9ksbFJEe6UsoUGUy9z-Q" definitionId="document-templating" version="1.0.1" modelVersion="8">
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_vb9ksrFJEe6UsoUGUy9z-Q" key="documentInput">
-                <expression xmi:type="expression:Expression" xmi:id="_vb9ks7FJEe6UsoUGUy9z-Q" name="serviceOfferTemplate3" content="serviceOfferTemplate3" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
-                  <referencedElements xmi:type="process:Document" xmi:id="_XFaSwLFYEe668JIpnBNYLQ" name="serviceOfferTemplate3"/>
+                <expression xmi:type="expression:Expression" xmi:id="_vb9ks7FJEe6UsoUGUy9z-Q" name="serviceOfferTemplate4" content="serviceOfferTemplate4" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Document" xmi:id="_VUWqMLFrEe6M0saritB6-Q" name="serviceOfferTemplate4"/>
                 </expression>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_vb9ktbFJEe6UsoUGUy9z-Q" key="replacements">
@@ -1010,7 +1010,7 @@
             <condition xmi:type="expression:Expression" xmi:id="_ek_DUI7VEe6Zct0Q5EMB3g" name="15 Days 00:00:00" content="1296000000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
           </BoundaryIntermediateEvents>
           <formMapping xmi:type="process:FormMapping" xmi:id="_YZWAeo7VEe6Zct0Q5EMB3g">
-            <targetForm xmi:type="expression:Expression" xmi:id="_LGNHEbFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_XcD9kbFrEe6M0saritB6-Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_YZWAeY7VEe6Zct0Q5EMB3g"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_YZWAfI7VEe6Zct0Q5EMB3g" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -1178,6 +1178,11 @@
         <url xmi:type="expression:Expression" xmi:id="_iJ7hYrFeEe668JIpnBNYLQ" name="" content="" returnTypeFixed="true"/>
         <initialMultipleContent xmi:type="expression:Expression" xmi:id="_iJ7hY7FeEe668JIpnBNYLQ" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
       </documents>
+      <documents xmi:type="process:Document" xmi:id="_rTa_ALFqEe6M0saritB6-Q" name="serviceOfferTemplate4" defaultValueIdOfDocumentStore="ServiceOfferTemplate4.docx" documentType="INTERNAL">
+        <mimeType xmi:type="expression:Expression" xmi:id="_rTa_AbFqEe6M0saritB6-Q" name="" content="" returnTypeFixed="true"/>
+        <url xmi:type="expression:Expression" xmi:id="_rTa_ArFqEe6M0saritB6-Q" name="" content="" returnTypeFixed="true"/>
+        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_rTa_A7FqEe6M0saritB6-Q" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
+      </documents>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_pI2ME44DEe6oJNYCkEJN7w">
         <name xmi:type="expression:Expression" xmi:id="_pI2MFI4DEe6oJNYCkEJN7w" content="" returnTypeFixed="true"/>
         <value xmi:type="expression:Expression" xmi:id="_pI2MFY4DEe6oJNYCkEJN7w" content="" returnTypeFixed="true"/>
@@ -1295,7 +1300,7 @@
         <condition xmi:type="expression:Expression" xmi:id="_FLoOIJRWEe6BePktufZAHw" name="12:00:00" content="43200000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="_iwz_wJRVEe6BePktufZAHw">
-        <targetForm xmi:type="expression:Expression" xmi:id="_LKuasLFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_WjuAULFrEe6M0saritB6-Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_iwz_wpRVEe6BePktufZAHw">
         <targetForm xmi:type="expression:Expression" xmi:id="_iwz_w5RVEe6BePktufZAHw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
