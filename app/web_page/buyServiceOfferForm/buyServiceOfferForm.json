@@ -2,10 +2,9 @@
   "id" : "buyServiceOfferForm",
   "name" : "buyServiceOfferForm",
   "type" : "form",
-  "uuid" : "0ebdf605-985c-475a-b458-d26d10c025df",
+  "uuid" : "5af82cb2-3f18-43ad-a8b1-cac52ec42181",
   "modelVersion" : "2.6",
-  "previousArtifactVersion" : "2.4",
-  "lastUpdate" : 1705057369441,
+  "lastUpdate" : 1705062770200,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -15,7 +14,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "115f4ab5-6cb9-4e95-b28d-180370478f08",
+        "reference" : "60840ddc-70b7-4f39-b069-278d872c0b75",
         "hasValidationError" : false,
         "id" : "pbContainer",
         "rows" : [
@@ -54,7 +53,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "e0446295-146d-4fdc-aab7-617e3894a050",
+              "reference" : "f7f6dc29-1a07-48db-a356-8d00c121d499",
               "hasValidationError" : false,
               "id" : "pbTitle",
               "description" : ""
@@ -102,7 +101,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "f9d1c521-460a-4044-83e2-7e4436975c91",
+              "reference" : "b6b8c958-edc8-4a70-8f90-e6b2986ea828",
               "hasValidationError" : false,
               "id" : "pbText",
               "description" : ""
@@ -118,7 +117,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "c742ebd9-c453-4585-8e8f-6adb1b9bb9de",
+        "reference" : "022cbc5f-d1bb-4575-aa24-d2b0461becbc",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -127,7 +126,7 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "abb6d96d-8c3e-4963-a85b-b8406bc51544",
+          "reference" : "b175fce7-0c69-4486-9f89-ed19c6b08a62",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
@@ -166,7 +165,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "ad3fb86a-ee4c-4303-9959-fe6bfd64fff1",
+                "reference" : "88d4ab3f-029a-4578-a743-68c53ef71312",
                 "hasValidationError" : false,
                 "id" : "pbTitle",
                 "description" : ""
@@ -198,7 +197,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "e8094254-c277-4d21-b4bf-bd059f9b4dac",
+                "reference" : "5dd9ac30-fb52-4c4c-a1c6-64dbec6578ae",
                 "hasValidationError" : false,
                 "id" : "pbContainer",
                 "rows" : [
@@ -286,7 +285,7 @@
                           "value" : 1
                         }
                       },
-                      "reference" : "f50e6c86-556a-45de-b87f-b805c1139f09",
+                      "reference" : "688a263b-43e2-42d9-9a21-77579eadb0a2",
                       "hasValidationError" : false,
                       "id" : "pbInput",
                       "description" : ""
@@ -327,7 +326,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "d4e3e8b4-02c1-4a34-89aa-35197b7b9947",
+                      "reference" : "b18baa3b-f89e-4966-9e34-cc786746d853",
                       "hasValidationError" : false,
                       "id" : "pbTitle",
                       "description" : ""
@@ -360,7 +359,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "ec30974c-6337-4f58-abd0-2b656c6ee4ad",
+                      "reference" : "533ed65b-caf9-47e8-a4a5-ffb85b49b6f6",
                       "hasValidationError" : false,
                       "id" : "pbContainer",
                       "rows" : [
@@ -448,7 +447,7 @@
                                 "value" : 1
                               }
                             },
-                            "reference" : "014f47e6-f8d1-44f6-92d1-27a80b62a3b0",
+                            "reference" : "d84dd909-59dc-4471-9b2d-22636f917cbd",
                             "hasValidationError" : false,
                             "id" : "pbInput",
                             "description" : ""
@@ -538,7 +537,7 @@
                                 "value" : 1
                               }
                             },
-                            "reference" : "30b486ca-83eb-43c0-9877-aa6d5520839e",
+                            "reference" : "aa6b95a7-4609-4aa3-8ad8-b00424d3e4b5",
                             "hasValidationError" : false,
                             "id" : "pbInput",
                             "description" : ""
@@ -628,7 +627,7 @@
                                 "value" : 1
                               }
                             },
-                            "reference" : "31397182-f5f7-41cf-991e-2bb08a513e11",
+                            "reference" : "ff39fd2f-54d9-486e-b706-8def95212175",
                             "hasValidationError" : false,
                             "id" : "pbInput",
                             "description" : ""
@@ -673,13 +672,131 @@
                                 "value" : "$item.isBoughtByGovernment"
                               }
                             },
-                            "reference" : "b3310f51-02cf-419e-bcb7-7725acdb01fc",
+                            "reference" : "68f66916-6980-4f33-964a-e11132a62050",
                             "hasValidationError" : false,
                             "id" : "pbCheckbox",
                             "description" : ""
                           }
                         ]
                       ]
+                    }
+                  ]
+                ]
+              }
+            ],
+            [
+              {
+                "type" : "container",
+                "dimension" : {
+                  "md" : 12,
+                  "sm" : 12,
+                  "xs" : 12,
+                  "lg" : 12
+                },
+                "propertyValues" : {
+                  "repeatedCollection" : {
+                    "type" : "variable"
+                  },
+                  "hidden" : {
+                    "type" : "constant",
+                    "value" : false
+                  },
+                  "cssClasses" : {
+                    "type" : "constant",
+                    "value" : ""
+                  },
+                  "dimension" : {
+                    "type" : "constant",
+                    "value" : 12
+                  }
+                },
+                "reference" : "ff639da0-c495-4ee9-81c1-6696f5cb8b6e",
+                "hasValidationError" : false,
+                "id" : "pbContainer",
+                "rows" : [
+                  [
+                    {
+                      "type" : "component",
+                      "dimension" : {
+                        "md" : 12,
+                        "sm" : 12,
+                        "xs" : 12,
+                        "lg" : 12
+                      },
+                      "propertyValues" : {
+                        "hidden" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "level" : {
+                          "type" : "constant",
+                          "value" : "Level 4"
+                        },
+                        "cssClasses" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "text" : {
+                          "type" : "interpolation",
+                          "value" : "Service Offer Output"
+                        },
+                        "alignment" : {
+                          "type" : "constant",
+                          "value" : "left"
+                        },
+                        "dimension" : {
+                          "type" : "constant",
+                          "value" : 12
+                        }
+                      },
+                      "reference" : "79e7971f-f37a-4def-8c63-62750febb00e",
+                      "hasValidationError" : false,
+                      "id" : "pbTitle",
+                      "description" : ""
+                    }
+                  ],
+                  [
+                    {
+                      "type" : "component",
+                      "dimension" : {
+                        "md" : 12,
+                        "sm" : 12,
+                        "xs" : 12,
+                        "lg" : 12
+                      },
+                      "propertyValues" : {
+                        "showPreview" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "hidden" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "cssClasses" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "document" : {
+                          "type" : "variable",
+                          "value" : "context.serviceOfferOutput_ref"
+                        },
+                        "type" : {
+                          "type" : "constant",
+                          "value" : "Process document"
+                        },
+                        "dimension" : {
+                          "type" : "constant",
+                          "value" : 12
+                        },
+                        "url" : {
+                          "type" : "constant"
+                        }
+                      },
+                      "reference" : "775e7521-373f-4d55-bf9a-d5d9b68c98e0",
+                      "hasValidationError" : false,
+                      "id" : "pbFileViewer",
+                      "description" : ""
                     }
                   ],
                   [
@@ -694,23 +811,31 @@
                       "propertyValues" : {
                         "labelHidden" : {
                           "type" : "constant",
-                          "value" : false
+                          "value" : true
                         },
                         "hidden" : {
-                          "type" : "expression",
-                          "value" : "!serviceOffer.isApproved"
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "labelPosition" : {
+                          "type" : "constant",
+                          "value" : "top"
                         },
                         "cssClasses" : {
                           "type" : "constant",
                           "value" : ""
                         },
-                        "disabled" : {
+                        "labelWidth" : {
                           "type" : "constant",
-                          "value" : true
+                          "value" : 4
                         },
                         "label" : {
                           "type" : "interpolation",
-                          "value" : "Is Approved"
+                          "value" : "Service Offer Output"
+                        },
+                        "placeholder" : {
+                          "type" : "constant",
+                          "value" : "Browse to update the file..."
                         },
                         "dimension" : {
                           "type" : "constant",
@@ -718,20 +843,27 @@
                         },
                         "value" : {
                           "type" : "variable",
-                          "value" : "serviceOffer.isApproved"
+                          "value" : "context.serviceOfferOutput_ref.newValue"
                         },
                         "required" : {
                           "type" : "constant",
                           "value" : false
                         },
+                        "url" : {
+                          "type" : "constant",
+                          "value" : "../API/formFileUpload"
+                        },
                         "allowHTML" : {
                           "type" : "constant",
                           "value" : false
+                        },
+                        "errorContent" : {
+                          "type" : "variable"
                         }
                       },
-                      "reference" : "ffe5b8f7-873f-4c1a-855a-8691697e4cea",
+                      "reference" : "841ff411-1e28-4aa7-ba12-c64768eb4347",
                       "hasValidationError" : false,
-                      "id" : "pbCheckbox",
+                      "id" : "pbUpload",
                       "description" : ""
                     }
                   ]
@@ -813,7 +945,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "2e7cfa22-cd12-4b5b-86a9-65a7ffc8ffaa",
+                "reference" : "450f90ec-f74d-4e8b-831b-4fa268287d70",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -865,7 +997,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "7ca07b6e-c042-44bb-b1b6-c800b8293339",
+                "reference" : "8dab5e86-3a2b-43c7-bfdf-799b86ccfd53",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -902,7 +1034,7 @@
     "formOutput" : {
       "type" : "expression",
       "value" : [
-        "if( $data.serviceOffer ){",
+        "if( $data.serviceOffer && $data.context ){",
         "\treturn {",
         "\t\t//map serviceOffer variable to expected task contract input",
         "\t\tserviceOfferInput: {",
@@ -914,6 +1046,12 @@
         "\t\t\t\tyearlyPrice: it.yearlyPrice !== undefined ? it.yearlyPrice : null,",
         "\t\t\t\tisBoughtByGovernment: it.isBoughtByGovernment !== undefined ? it.isBoughtByGovernment : null",
         "\t\t\t}))",
+        "\t\t},",
+        "\t\tserviceOfferOutputDocumentInput: {",
+        "\t\t\tid: $data.context.serviceOfferOutput_ref && $data.context.serviceOfferOutput_ref.id ? $data.context.serviceOfferOutput_ref.id.toString() : null,",
+        "\t\t\tfilename: $data.context.serviceOfferOutput_ref.newValue && $data.context.serviceOfferOutput_ref.newValue.filename ? $data.context.serviceOfferOutput_ref.newValue.filename : null,",
+        "\t\t\ttempPath: $data.context.serviceOfferOutput_ref.newValue && $data.context.serviceOfferOutput_ref.newValue.tempPath ? $data.context.serviceOfferOutput_ref.newValue.tempPath : null,",
+        "\t\t\tcontentType: $data.context.serviceOfferOutput_ref.newValue && $data.context.serviceOfferOutput_ref.newValue.contentType ? $data.context.serviceOfferOutput_ref.newValue.contentType : null",
         "\t\t}",
         "\t}",
         "}"
@@ -944,14 +1082,14 @@
   },
   "assets" : [
     {
-      "id" : "ffd636ac-5e77-40b7-8f78-463f504899ea",
+      "id" : "d65c90fa-2897-4eff-a881-200ce75a2760",
       "name" : "style.css",
       "type" : "css",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "1e0a996b-0d87-4514-9a7c-63dfd448d5c4",
+      "id" : "9f533c6b-f2e9-4cda-917a-42656974d5ae",
       "name" : "localization.json",
       "type" : "json",
       "order" : 0,

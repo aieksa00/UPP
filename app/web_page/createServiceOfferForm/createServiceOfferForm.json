@@ -2,10 +2,9 @@
   "id" : "createServiceOfferForm",
   "name" : "createServiceOfferForm",
   "type" : "form",
-  "uuid" : "660f72e6-0942-4d15-9ac6-1acea37b9f6d",
+  "uuid" : "249ca9e1-2bd2-49f6-a317-dbe18860f3d1",
   "modelVersion" : "2.6",
-  "previousArtifactVersion" : "2.4",
-  "lastUpdate" : 1705057370496,
+  "lastUpdate" : 1705060977082,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -15,7 +14,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "c2226d91-7bc2-4624-af1e-ae4d7867c7c5",
+        "reference" : "8d4d47f2-004a-455f-9fca-341e5d6062f4",
         "hasValidationError" : false,
         "id" : "pbContainer",
         "rows" : [
@@ -54,7 +53,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "899c80ee-eddc-4ac5-bf42-f66f2b5f2e1f",
+              "reference" : "ca0c3439-7e1a-4a15-98cf-63fa2c4b2daa",
               "hasValidationError" : false,
               "id" : "pbTitle",
               "description" : ""
@@ -102,7 +101,7 @@
                   "value" : 12
                 }
               },
-              "reference" : "2952c80d-1ac6-496e-b21a-8dbc00cb89e5",
+              "reference" : "ffdb8952-5222-4bcd-8c88-77d2606711d1",
               "hasValidationError" : false,
               "id" : "pbText",
               "description" : ""
@@ -118,7 +117,7 @@
           "xs" : 12
         },
         "propertyValues" : { },
-        "reference" : "d3eeb28f-36b4-4c37-b8ef-61efd3958b95",
+        "reference" : "9d6ddb3d-9f7a-477e-bfae-eee0b7bce3d2",
         "hasValidationError" : false,
         "id" : "pbFormContainer",
         "container" : {
@@ -127,7 +126,7 @@
             "xs" : 12
           },
           "propertyValues" : { },
-          "reference" : "6aeab70e-4c29-430b-82fa-c5a5b08fdcbc",
+          "reference" : "01533c23-f2fa-438b-9980-4d8d617dc7ee",
           "hasValidationError" : false,
           "id" : "pbContainer",
           "rows" : [
@@ -147,7 +146,7 @@
                   },
                   "level" : {
                     "type" : "constant",
-                    "value" : "Level 4"
+                    "value" : "Level 3"
                   },
                   "cssClasses" : {
                     "type" : "constant",
@@ -164,9 +163,13 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
                   }
                 },
-                "reference" : "8b6124ac-7e08-4ba2-a3ca-3d9234be269c",
+                "reference" : "562505fa-242b-4d8c-8bb1-b18399d679b9",
                 "hasValidationError" : false,
                 "id" : "pbTitle",
                 "description" : ""
@@ -198,101 +201,10 @@
                     "value" : 12
                   }
                 },
-                "reference" : "294709bb-ab49-4684-af9f-c31fcc819a21",
+                "reference" : "9a5415e3-812b-483a-9dfe-c29545ea7f57",
                 "hasValidationError" : false,
                 "id" : "pbContainer",
                 "rows" : [
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "labelPosition" : {
-                          "type" : "constant",
-                          "value" : "top"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "labelWidth" : {
-                          "type" : "constant",
-                          "value" : 1
-                        },
-                        "readOnly" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Total Price"
-                        },
-                        "placeholder" : {
-                          "type" : "constant"
-                        },
-                        "type" : {
-                          "type" : "constant",
-                          "value" : "number"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        },
-                        "value" : {
-                          "type" : "variable",
-                          "value" : "formInput.serviceOfferInput.serviceOfferItems.foreach.yearlyPrice"
-                        },
-                        "required" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "minLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "maxLength" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "debounce" : {
-                          "type" : "constant",
-                          "value" : 0
-                        },
-                        "min" : {
-                          "type" : "constant",
-                          "value" : 0
-                        },
-                        "max" : {
-                          "type" : "constant"
-                        },
-                        "step" : {
-                          "type" : "constant",
-                          "value" : 1
-                        }
-                      },
-                      "reference" : "fc25a333-60dc-45ab-836c-b93caafd6c4e",
-                      "hasValidationError" : false,
-                      "id" : "pbInput",
-                      "description" : ""
-                    }
-                  ],
                   [
                     {
                       "type" : "component",
@@ -326,13 +238,9 @@
                         "dimension" : {
                           "type" : "constant",
                           "value" : 12
-                        },
-                        "allowHTML" : {
-                          "type" : "constant",
-                          "value" : false
                         }
                       },
-                      "reference" : "1835619d-b6bf-4fee-a9e4-ac634ec2598c",
+                      "reference" : "562bfd76-09d7-4182-a73a-210ef37dd0e3",
                       "hasValidationError" : false,
                       "id" : "pbTitle",
                       "description" : ""
@@ -365,7 +273,7 @@
                           "value" : 12
                         }
                       },
-                      "reference" : "a85d8b84-2e31-4d56-bc2d-13817b876bfc",
+                      "reference" : "94571dc0-9642-46a6-ad02-376aea451559",
                       "hasValidationError" : false,
                       "id" : "pbContainer",
                       "rows" : [
@@ -421,10 +329,10 @@
                               "availableValues" : {
                                 "type" : "constant",
                                 "value" : [
-                                  "Law Codification",
-                                  "Publishing of Laws in Printed form",
-                                  "Publishing of Laws in Electronic form (PDF)",
-                                  "Creating a Website for Government"
+                                  "Kodifikacija Zakona",
+                                  "Izdavanje Zakona u Štampanoj Formi",
+                                  "Izdavanje Zakona u E-Formi",
+                                  "Izdavanje Zakona na Internet"
                                 ]
                               },
                               "displayedKey" : {
@@ -438,7 +346,7 @@
                                 "value" : "$item.name"
                               }
                             },
-                            "reference" : "bd627d04-5b8f-4356-94f7-a1f8151ab74d",
+                            "reference" : "b4434346-9454-4ec9-9539-21bb0a16015d",
                             "hasValidationError" : false,
                             "id" : "pbSelect"
                           }
@@ -528,7 +436,7 @@
                                 "value" : 1
                               }
                             },
-                            "reference" : "ea28f168-f0bc-428a-8348-b0bb0aa6ab23",
+                            "reference" : "733f9ba4-d7a5-4fde-b6fd-1ea69a8705f5",
                             "hasValidationError" : false,
                             "id" : "pbInput",
                             "description" : ""
@@ -608,8 +516,7 @@
                                 "value" : 0
                               },
                               "min" : {
-                                "type" : "constant",
-                                "value" : 0
+                                "type" : "constant"
                               },
                               "max" : {
                                 "type" : "constant"
@@ -619,7 +526,7 @@
                                 "value" : 1
                               }
                             },
-                            "reference" : "cea047dd-2caf-47f3-a783-964fd5cfed39",
+                            "reference" : "c072d3bc-6f52-4eda-b1d5-0be240e27ac9",
                             "hasValidationError" : false,
                             "id" : "pbInput",
                             "description" : ""
@@ -695,33 +602,9 @@
                               "dimension" : {
                                 "type" : "constant",
                                 "value" : 12
-                              },
-                              "assign" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "url" : {
-                                "type" : "interpolation"
-                              },
-                              "responseStatusCode" : {
-                                "type" : "variable"
-                              },
-                              "dataFromSuccess" : {
-                                "type" : "variable"
-                              },
-                              "closeOnSuccess" : {
-                                "type" : "constant",
-                                "value" : false
-                              },
-                              "dataFromError" : {
-                                "type" : "variable"
-                              },
-                              "modalId" : {
-                                "type" : "constant",
-                                "value" : ""
                               }
                             },
-                            "reference" : "79a9784a-1696-433f-a802-176fba09e697",
+                            "reference" : "303b707d-eb16-4ce7-a18d-4b469bce146e",
                             "hasValidationError" : false,
                             "id" : "pbButton",
                             "description" : ""
@@ -786,7 +669,7 @@
                         },
                         "valueToAdd" : {
                           "type" : "expression",
-                          "value" : "{\r\n  \"persistenceId_string\" : \"\",\r\n  \"name\" : \"\",\r\n  \"price\" : 0,\r\n  \"yearlyPrice\" : \"\"\r\n}"
+                          "value" : "{  \"persistenceId_string\" : \"\",  \"name\" : \"\",  \"price\" : 0,  \"yearlyPrice\" : 0}"
                         },
                         "disabled" : {
                           "type" : "constant",
@@ -799,9 +682,33 @@
                         "dimension" : {
                           "type" : "constant",
                           "value" : 12
+                        },
+                        "assign" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "url" : {
+                          "type" : "interpolation"
+                        },
+                        "responseStatusCode" : {
+                          "type" : "variable"
+                        },
+                        "dataFromSuccess" : {
+                          "type" : "variable"
+                        },
+                        "closeOnSuccess" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "dataFromError" : {
+                          "type" : "variable"
+                        },
+                        "modalId" : {
+                          "type" : "constant",
+                          "value" : ""
                         }
                       },
-                      "reference" : "e5a2991e-e247-4f1a-81ab-7a4b4bc0532e",
+                      "reference" : "4eb9c1b0-7df7-4d28-a0b8-ca96cd723954",
                       "hasValidationError" : false,
                       "id" : "pbButton",
                       "description" : ""
@@ -885,7 +792,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "f853a496-92f7-4fc9-97a3-cd1eb15f304e",
+                "reference" : "583f80df-fedc-4e04-9222-cd6b51c6908a",
                 "hasValidationError" : false,
                 "id" : "pbButton",
                 "description" : ""
@@ -937,7 +844,7 @@
                     "value" : 12
                   }
                 },
-                "reference" : "20470f1b-6a42-48c2-aa63-6ea05b62f294",
+                "reference" : "5065f625-2e9e-4f02-9230-b1c294147821",
                 "hasValidationError" : false,
                 "id" : "pbText",
                 "description" : ""
@@ -961,7 +868,6 @@
       "value" : [
         "{\r",
         "  \"serviceOfferInput\" : {\r",
-        "    \"totalPrice\" : 0,\r",
         "    \"serviceOfferItems\" : [ ]\r",
         "  }\r",
         "}"
@@ -1009,16 +915,16 @@
   },
   "assets" : [
     {
-      "id" : "ee75a78c-02fd-40df-962d-6b2a170de024",
-      "name" : "localization.json",
-      "type" : "json",
+      "id" : "61c79f40-392b-49ea-b2e8-edd3934f5821",
+      "name" : "style.css",
+      "type" : "css",
       "order" : 0,
       "external" : false
     },
     {
-      "id" : "012ce202-1a26-48ad-b08d-01c9c40b05fc",
-      "name" : "style.css",
-      "type" : "css",
+      "id" : "a6312d03-5d89-46b9-8b7f-20fb5d27c356",
+      "name" : "localization.json",
+      "type" : "json",
       "order" : 0,
       "external" : false
     }

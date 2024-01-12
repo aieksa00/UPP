@@ -233,7 +233,7 @@
                 <expression xmi:type="expression:Expression" xmi:id="_N-4lvasOEe60SZMM0eGBcQ" name="bezbednost.projekat.2023@gmail.com" content="bezbednost.projekat.2023@gmail.com" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_N-4lvqsOEe60SZMM0eGBcQ" key="password">
-                <expression xmi:type="expression:Expression" xmi:id="_N-4lv6sOEe60SZMM0eGBcQ" name="qjsc ppks kzjq zlqt" content="qjsc ppks kzjq zlqt" returnTypeFixed="true"/>
+                <expression xmi:type="expression:Expression" xmi:id="_N-4lv6sOEe60SZMM0eGBcQ" name="newScript()" content="'qjsc ppks kzjq zlqt'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_N-4lwKsOEe60SZMM0eGBcQ" key="from">
                 <expression xmi:type="expression:Expression" xmi:id="_N-4lwasOEe60SZMM0eGBcQ" name="bezbednost.projekat.2023@gmail.com" content="bezbednost.projekat.2023@gmail.com" returnTypeFixed="true"/>

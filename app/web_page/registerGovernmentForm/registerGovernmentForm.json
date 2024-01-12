@@ -5,7 +5,7 @@
   "uuid" : "057d84b3-8501-4529-a4ae-424d6a252852",
   "modelVersion" : "2.6",
   "previousArtifactVersion" : "2.4",
-  "lastUpdate" : 1705057371163,
+  "lastUpdate" : 1705057584418,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -392,7 +392,8 @@
                           "value" : "Location"
                         },
                         "placeholder" : {
-                          "type" : "constant"
+                          "type" : "constant",
+                          "value" : "Street, Number, City"
                         },
                         "type" : {
                           "type" : "constant",
@@ -409,6 +410,32 @@
                         "required" : {
                           "type" : "constant",
                           "value" : true
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "minLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "maxLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "debounce" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "min" : {
+                          "type" : "constant"
+                        },
+                        "max" : {
+                          "type" : "constant"
+                        },
+                        "step" : {
+                          "type" : "constant",
+                          "value" : 1
                         }
                       },
                       "reference" : "9c52d3dc-2525-4d94-82d2-14ef414e593d",

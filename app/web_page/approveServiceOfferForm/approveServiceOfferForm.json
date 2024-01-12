@@ -5,7 +5,7 @@
   "uuid" : "de80a939-34ba-4635-bef0-c53eff1c5028",
   "modelVersion" : "2.6",
   "previousArtifactVersion" : "2.4",
-  "lastUpdate" : 1705057369350,
+  "lastUpdate" : 1705062322821,
   "description" : "Page generated with Bonita UI designer",
   "rows" : [
     [
@@ -147,7 +147,7 @@
                   },
                   "level" : {
                     "type" : "constant",
-                    "value" : "Level 4"
+                    "value" : "Level 3"
                   },
                   "cssClasses" : {
                     "type" : "constant",
@@ -164,6 +164,10 @@
                   "dimension" : {
                     "type" : "constant",
                     "value" : 12
+                  },
+                  "allowHTML" : {
+                    "type" : "constant",
+                    "value" : false
                   }
                 },
                 "reference" : "39734ba3-eb5e-4eca-bbeb-949d1de2480f",
@@ -212,70 +216,6 @@
                         "lg" : 12
                       },
                       "propertyValues" : {
-                        "labelHidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "hidden" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "labelPosition" : {
-                          "type" : "constant",
-                          "value" : "top"
-                        },
-                        "cssClasses" : {
-                          "type" : "constant",
-                          "value" : ""
-                        },
-                        "labelWidth" : {
-                          "type" : "constant",
-                          "value" : 1
-                        },
-                        "readOnly" : {
-                          "type" : "constant",
-                          "value" : false
-                        },
-                        "label" : {
-                          "type" : "interpolation",
-                          "value" : "Total Price"
-                        },
-                        "placeholder" : {
-                          "type" : "constant"
-                        },
-                        "type" : {
-                          "type" : "constant",
-                          "value" : "number"
-                        },
-                        "dimension" : {
-                          "type" : "constant",
-                          "value" : 12
-                        },
-                        "value" : {
-                          "type" : "variable",
-                          "value" : "serviceOffer.totalPrice"
-                        },
-                        "required" : {
-                          "type" : "constant",
-                          "value" : false
-                        }
-                      },
-                      "reference" : "ac3cad91-f223-44e5-ac80-9f54726d3065",
-                      "hasValidationError" : false,
-                      "id" : "pbInput",
-                      "description" : ""
-                    }
-                  ],
-                  [
-                    {
-                      "type" : "component",
-                      "dimension" : {
-                        "md" : 12,
-                        "sm" : 12,
-                        "xs" : 12,
-                        "lg" : 12
-                      },
-                      "propertyValues" : {
                         "hidden" : {
                           "type" : "constant",
                           "value" : false
@@ -299,6 +239,10 @@
                         "dimension" : {
                           "type" : "constant",
                           "value" : 12
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
                         }
                       },
                       "reference" : "e54c1f45-c9a0-496b-983c-25008eee99bf",
@@ -390,10 +334,10 @@
                               "availableValues" : {
                                 "type" : "constant",
                                 "value" : [
-                                  "Law Codification",
-                                  "Publishing of Laws in Printed form",
-                                  "Publishing of Laws in Electronic form (PDF)",
-                                  "Creating a Website for Government"
+                                  "Kodifikacija Zakona",
+                                  "Izdavanje Zakona u Štampanoj Formi",
+                                  "Izdavanje Zakona u E-Formi",
+                                  "Izdavanje Zakona na Internet"
                                 ]
                               },
                               "displayedKey" : {
@@ -407,7 +351,7 @@
                                 "value" : "$item.name"
                               }
                             },
-                            "reference" : "a7b63927-4d89-4b4c-868c-0714f74b0c01",
+                            "reference" : "39fdf1b0-fc76-4db9-8e03-311010bc0f57",
                             "hasValidationError" : false,
                             "id" : "pbSelect"
                           }
@@ -554,7 +498,7 @@
                               },
                               "value" : {
                                 "type" : "variable",
-                                "value" : "$item.yearlyPrice"
+                                "value" : "$item.price * 12"
                               },
                               "required" : {
                                 "type" : "constant",
@@ -796,6 +740,96 @@
                       "reference" : "a5fb0caf-ed44-48ed-8e08-f61066e15eb3",
                       "hasValidationError" : false,
                       "id" : "pbButton",
+                      "description" : ""
+                    }
+                  ],
+                  [
+                    {
+                      "type" : "component",
+                      "dimension" : {
+                        "md" : 12,
+                        "sm" : 12,
+                        "xs" : 12,
+                        "lg" : 12
+                      },
+                      "propertyValues" : {
+                        "labelHidden" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "hidden" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "labelPosition" : {
+                          "type" : "constant",
+                          "value" : "top"
+                        },
+                        "cssClasses" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "labelWidth" : {
+                          "type" : "constant",
+                          "value" : 1
+                        },
+                        "readOnly" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "label" : {
+                          "type" : "interpolation",
+                          "value" : "Total Price"
+                        },
+                        "placeholder" : {
+                          "type" : "constant"
+                        },
+                        "type" : {
+                          "type" : "constant",
+                          "value" : "number"
+                        },
+                        "dimension" : {
+                          "type" : "constant",
+                          "value" : 12
+                        },
+                        "value" : {
+                          "type" : "variable",
+                          "value" : "serviceOffer.totalPrice"
+                        },
+                        "required" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "allowHTML" : {
+                          "type" : "constant",
+                          "value" : false
+                        },
+                        "minLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "maxLength" : {
+                          "type" : "constant",
+                          "value" : ""
+                        },
+                        "debounce" : {
+                          "type" : "constant",
+                          "value" : 0
+                        },
+                        "min" : {
+                          "type" : "constant"
+                        },
+                        "max" : {
+                          "type" : "constant"
+                        },
+                        "step" : {
+                          "type" : "constant",
+                          "value" : 1
+                        }
+                      },
+                      "reference" : "ac3cad91-f223-44e5-ac80-9f54726d3065",
+                      "hasValidationError" : false,
+                      "id" : "pbInput",
                       "description" : ""
                     }
                   ],

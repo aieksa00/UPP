@@ -140,28 +140,61 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_b-SToY4hEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_b-SToI4hEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_b-SToo4hEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_0PHX8JILEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_0PHX8ZILEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_0PHX8pILEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <connectors xmi:type="process:Connector" xmi:id="_7orzsLFeEe668JIpnBNYLQ" name="Convert to PDF" definitionId="document-converter" event="ON_ENTER" definitionVersion="1.0.2">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_7orzsbFeEe668JIpnBNYLQ" definitionId="document-converter" version="1.0.2" modelVersion="8">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orzsrFeEe668JIpnBNYLQ" key="sourceDocument">
+                <expression xmi:type="expression:Expression" xmi:id="_7orzs7FeEe668JIpnBNYLQ" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Document" xmi:id="_7orztLFeEe668JIpnBNYLQ" name="serviceOfferOutput"/>
+                </expression>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orztbFeEe668JIpnBNYLQ" key="encoding">
+                <expression xmi:type="expression:Expression" xmi:id="_7orztrFeEe668JIpnBNYLQ" name="windows-1252" content="windows-1252" returnTypeFixed="true"/>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_7orzt7FeEe668JIpnBNYLQ" key="outputFileName">
+                <expression xmi:type="expression:Expression" xmi:id="_7orzuLFeEe668JIpnBNYLQ" name="ServiceOfferPDF.pdf" content="ServiceOfferPDF.pdf" returnTypeFixed="true"/>
+              </parameters>
+            </configuration>
+            <outputs xmi:type="expression:Operation" xmi:id="_7orzubFeEe668JIpnBNYLQ">
+              <leftOperand xmi:type="expression:Expression" xmi:id="_7orzurFeEe668JIpnBNYLQ" name="serviceOfferOutputPDF" content="serviceOfferOutputPDF" type="DOCUMENT_REF_TYPE">
+                <referencedElements xmi:type="process:Document" xmi:id="_7orzu7FeEe668JIpnBNYLQ" name="serviceOfferOutputPDF"/>
+              </leftOperand>
+              <rightOperand xmi:type="expression:Expression" xmi:id="_7orzvLFeEe668JIpnBNYLQ" name="outputDocumentValue" content="outputDocumentValue" type="CONNECTOR_OUTPUT_TYPE" returnType="org.bonitasoft.engine.bpm.document.DocumentValue">
+                <referencedElements xmi:type="definition:Output" xmi:id="_7orzvbFeEe668JIpnBNYLQ" name="outputDocumentValue" type="org.bonitasoft.engine.bpm.document.DocumentValue"/>
+              </rightOperand>
+              <operator xmi:type="expression:Operator" xmi:id="_7orzvrFeEe668JIpnBNYLQ" type="DOCUMENT_CREATE_UPDATE"/>
+            </outputs>
+          </connectors>
+          <operations xmi:type="expression:Operation" xmi:id="_c9x5gLFGEe6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_c9x5gbFGEe6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_c9x5grFGEe6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_0PHX85ILEe6Jgs8Mfcywvw" name="serviceOfferInput.totalPrice" content="serviceOfferInput?.totalPrice" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_0PHX9JILEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_c9x5g7FGEe6UsoUGUy9z-Q" name="serviceOfferInput.totalPrice" content="serviceOfferInput?.totalPrice" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_c9x5hLFGEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_0PHX9ZILEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setTotalPrice">
+            <operator xmi:type="expression:Operator" xmi:id="_c9x5hbFGEe6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setTotalPrice">
               <inputTypes>java.lang.Double</inputTypes>
             </operator>
           </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_0PHX9pILEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_0PHX95ILEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_0PHX-JILEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <operations xmi:type="expression:Operation" xmi:id="_c9x5hrFGEe6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_c9x5h7FGEe6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_c9x5iLFGEe6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_0PHX-ZILEe6Jgs8Mfcywvw" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = serviceOffer.serviceOfferItems.find { it.persistenceId.toString() == currentServiceOfferItemInput.persistenceId_string} ?: new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = currentServiceOfferItemInput.yearlyPrice&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.isBoughtByGovernment = currentServiceOfferItemInput.isBoughtByGovernment&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_0PHX-pILEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_0PHX-5ILEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_c9x5ibFGEe6UsoUGUy9z-Q" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = serviceOffer.serviceOfferItems.find { it.persistenceId.toString() == currentServiceOfferItemInput.persistenceId_string} ?: new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = currentServiceOfferItemInput.yearlyPrice&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.isBoughtByGovernment = currentServiceOfferItemInput.isBoughtByGovernment&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_c9x5irFGEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_c9x5i7FGEe6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_0PHX_JILEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setServiceOfferItems">
+            <operator xmi:type="expression:Operator" xmi:id="_c9x5jLFGEe6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setServiceOfferItems">
               <inputTypes>java.util.List</inputTypes>
             </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_et3XEbFGEe6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_et3XErFGEe6UsoUGUy9z-Q" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE">
+              <referencedElements xmi:type="process:Document" xmi:id="_et3XE7FGEe6UsoUGUy9z-Q" name="serviceOfferOutput"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_et3XFLFGEe6UsoUGUy9z-Q" name="serviceOfferOutputDocumentInput" content="serviceOfferOutputDocumentInput" type="TYPE_CONTRACT_INPUT" returnType="org.bonitasoft.engine.bpm.contract.FileInputValue">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_et3XFbFGEe6UsoUGUy9z-Q" name="serviceOfferOutputDocumentInput" type="FILE" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_et3XFrFGEe6UsoUGUy9z-Q" type="DOCUMENT_CREATE_UPDATE"/>
           </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_b-STo44hEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <loopMaximum xmi:type="expression:Expression" xmi:id="_b-STpI4hEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
@@ -169,7 +202,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_b-STp44hEe6oJNYCkEJN7w" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_b-STpo4hEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_obCvSo4hEe6oJNYCkEJN7w">
-            <targetForm xmi:type="expression:Expression" xmi:id="_1zRSUJILEe6Jgs8Mfcywvw" name="buyServiceOfferForm" content="0ebdf605-985c-475a-b458-d26d10c025df" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_gnfyMLFGEe6UsoUGUy9z-Q" name="buyServiceOfferForm" content="5af82cb2-3f18-43ad-a8b1-cac52ec42181" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <filters xmi:type="process:ActorFilter" xmi:id="_DortgJINEe6Jgs8Mfcywvw" name="initiator" definitionId="bonita-actorfilter-initiator" definitionVersion="1.0">
             <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_DortgZINEe6Jgs8Mfcywvw" definitionId="bonita-actorfilter-initiator" version="1.0" modelVersion="8">
@@ -179,23 +212,24 @@
             </configuration>
           </filters>
           <contract xmi:type="process:Contract" xmi:id="_obCvSY4hEe6oJNYCkEJN7w">
-            <inputs xmi:type="process:ContractInput" xmi:id="_0PGw4JILEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer" createMode="false">
-              <inputs xmi:type="process:ContractInput" xmi:id="_0PGw4ZILEe6Jgs8Mfcywvw" name="totalPrice" type="DECIMAL" createMode="false"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_0PGw4pILEe6Jgs8Mfcywvw" name="serviceOfferItems" type="COMPLEX" multiple="true" createMode="false">
-                <inputs xmi:type="process:ContractInput" xmi:id="_0PGw45ILEe6Jgs8Mfcywvw" name="persistenceId_string" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_0PGw5JILEe6Jgs8Mfcywvw" name="name" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_0PGw5ZILEe6Jgs8Mfcywvw" name="price" type="DECIMAL" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_0PGw5pILEe6Jgs8Mfcywvw" name="yearlyPrice" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_0PGw55ILEe6Jgs8Mfcywvw" name="isBoughtByGovernment" type="BOOLEAN" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_c9xScLFGEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_c9xScbFGEe6UsoUGUy9z-Q" name="totalPrice" type="DECIMAL" createMode="false"/>
+              <inputs xmi:type="process:ContractInput" xmi:id="_c9xScrFGEe6UsoUGUy9z-Q" name="serviceOfferItems" type="COMPLEX" multiple="true" createMode="false">
+                <inputs xmi:type="process:ContractInput" xmi:id="_c9xSc7FGEe6UsoUGUy9z-Q" name="persistenceId_string" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_c9xSdLFGEe6UsoUGUy9z-Q" name="name" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_c9xSdbFGEe6UsoUGUy9z-Q" name="price" type="DECIMAL" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_c9xSdrFGEe6UsoUGUy9z-Q" name="yearlyPrice" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_c9xSd7FGEe6UsoUGUy9z-Q" name="isBoughtByGovernment" type="BOOLEAN" createMode="false"/>
               </inputs>
             </inputs>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_0PGw6JILEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
+            <inputs xmi:type="process:ContractInput" xmi:id="_et3XELFGEe6UsoUGUy9z-Q" name="serviceOfferOutputDocumentInput" type="FILE" dataReference="serviceOfferOutput" createMode="false"/>
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_c9xSeLFGEe6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_0PGw6ZILEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_c9xSebFGEe6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_0PGw6pILEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_c9xSerFGEe6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
           </contract>
@@ -347,7 +381,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_N4EluJB4Ee6idrAe4Z9Fcw" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_N4Elt5B4Ee6idrAe4Z9Fcw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_jbH3epB4Ee6idrAe4Z9Fcw">
-            <targetForm xmi:type="expression:Expression" xmi:id="_kluvgLDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_LGNHELFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_jbH3eZB4Ee6idrAe4Z9Fcw">
             <inputs xmi:type="process:ContractInput" xmi:id="_i02PsJB6Ee6idrAe4Z9Fcw" name="lawsInput" type="FILE" multiple="true">
@@ -372,26 +406,26 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_Ir_ZAY4gEe6oJNYCkEJN7w" name="Create Service Offer" content="Create Service Offer" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_Ir_ZAI4gEe6oJNYCkEJN7w" name="Custom service offer for the government" content="Custom service offer for the government" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_Ir_ZAo4gEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_sUNo05IJEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_sUNo1JIJEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_sUNo1ZIJEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <operations xmi:type="expression:Operation" xmi:id="_JmZZqbE8Ee6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_JmZZqrE8Ee6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_JmZZq7E8Ee6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_sUNo1pIJEe6Jgs8Mfcywvw" name="serviceOfferInput.totalPrice" content="serviceOfferInput?.totalPrice" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_sUNo15IJEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_JmZZrLE8Ee6UsoUGUy9z-Q" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add a new composed ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = (currentServiceOfferItemInput.price * 12).toString()&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_H0KvkLFTEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_sUNo2JIJEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setTotalPrice">
-              <inputTypes>java.lang.Double</inputTypes>
+            <operator xmi:type="expression:Operator" xmi:id="_JmZZrrE8Ee6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setServiceOfferItems">
+              <inputTypes>java.util.List</inputTypes>
             </operator>
           </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_sUNo2ZIJEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_sUNo2pIJEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_sUNo25IJEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <operations xmi:type="expression:Operation" xmi:id="_8pKcQLE9Ee6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_8pKcQbE9Ee6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_9TX24LE9Ee6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_sUNo3JIJEe6Jgs8Mfcywvw" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add a new composed ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = currentServiceOfferItemInput.yearlyPrice&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_sUNo3ZIJEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_8pKcQrE9Ee6UsoUGUy9z-Q" name="newScript()" content="def totalPrice = 0&#xD;&#xA;&#xD;&#xA;// For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each { currentServiceOfferItemInput ->&#xD;&#xA;&#x9;totalPrice += (currentServiceOfferItemInput.price ?: 0) * 12&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;return totalPrice&#xD;&#xA;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_OHGZILFGEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_sUNo3pIJEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setServiceOfferItems">
-              <inputTypes>java.util.List</inputTypes>
+            <operator xmi:type="expression:Operator" xmi:id="_8pKcQ7E9Ee6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setTotalPrice">
+              <inputTypes>java.lang.Double</inputTypes>
             </operator>
           </operations>
           <loopCondition xmi:type="expression:Expression" xmi:id="_Ir_ZA44gEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
@@ -400,25 +434,24 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_Ir_ZB44gEe6oJNYCkEJN7w" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_Ir_ZBo4gEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_Jel6qo4gEe6oJNYCkEJN7w">
-            <targetForm xmi:type="expression:Expression" xmi:id="_vUF6UJIJEe6Jgs8Mfcywvw" name="createServiceOfferForm" content="660f72e6-0942-4d15-9ac6-1acea37b9f6d" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_NuWGcLE8Ee6UsoUGUy9z-Q" name="createServiceOfferForm" content="249ca9e1-2bd2-49f6-a317-dbe18860f3d1" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_Jel6qY4gEe6oJNYCkEJN7w">
-            <inputs xmi:type="process:ContractInput" xmi:id="_sUNBwJIJEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer">
-              <inputs xmi:type="process:ContractInput" xmi:id="_sUNBwZIJEe6Jgs8Mfcywvw" name="totalPrice" type="DECIMAL"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_sUNBwpIJEe6Jgs8Mfcywvw" name="serviceOfferItems" type="COMPLEX" multiple="true">
-                <inputs xmi:type="process:ContractInput" xmi:id="_sUNBw5IJEe6Jgs8Mfcywvw" name="persistenceId_string"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_sUNBxJIJEe6Jgs8Mfcywvw" name="name"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_sUNBxZIJEe6Jgs8Mfcywvw" name="price" type="DECIMAL"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_sUNBxpIJEe6Jgs8Mfcywvw" name="yearlyPrice"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_JmZZoLE8Ee6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer">
+              <inputs xmi:type="process:ContractInput" xmi:id="_JmZZobE8Ee6UsoUGUy9z-Q" name="serviceOfferItems" type="COMPLEX" multiple="true">
+                <inputs xmi:type="process:ContractInput" xmi:id="_JmZZorE8Ee6UsoUGUy9z-Q" name="persistenceId_string"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_JmZZo7E8Ee6UsoUGUy9z-Q" name="name"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_JmZZpLE8Ee6UsoUGUy9z-Q" name="price" type="DECIMAL"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_JmZZpbE8Ee6UsoUGUy9z-Q" name="yearlyPrice"/>
               </inputs>
             </inputs>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_sUNo0JIJEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_JmZZprE8Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_sUNo0ZIJEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_JmZZp7E8Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_sUNo0pIJEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_JmZZqLE8Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
           </contract>
@@ -576,7 +609,7 @@
           <calledActivityName xmi:type="expression:Expression" xmi:id="_Zz9kFJRWEe6BePktufZAHw" name="Appoint Agency Employee" content="Appoint Agency Employee" returnTypeFixed="true"/>
           <calledActivityVersion xmi:type="expression:Expression" xmi:id="_Zz9kFZRWEe6BePktufZAHw" name="1.0" content="1.0" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:ScriptTask" xmi:id="_o-WmcJRdEe6DRpmUKklzdQ" name="Appoint employee to process" outgoing="_vyB5sJRdEe6DRpmUKklzdQ" incoming="_c54MIJRWEe6BePktufZAHw">
+        <elements xmi:type="process:ScriptTask" xmi:id="_xRwmgLE6Ee6UsoUGUy9z-Q" name="Appoint employee to process" outgoing="_vyB5sJRdEe6DRpmUKklzdQ" incoming="_c54MIJRWEe6BePktufZAHw">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_o-WmcZRdEe6DRpmUKklzdQ" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_o-WmcpRdEe6DRpmUKklzdQ" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_o-Wmc5RdEe6DRpmUKklzdQ" name="" content="" returnTypeFixed="true"/>
@@ -598,13 +631,13 @@
                 <expression xmi:type="expression:Expression" xmi:id="_o-Wmf5RdEe6DRpmUKklzdQ" name="false" content="false" returnType="java.lang.Boolean" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_o-WmgJRdEe6DRpmUKklzdQ" key="userName">
-                <expression xmi:type="expression:Expression" xmi:id="_o-WmgZRdEe6DRpmUKklzdQ" content="" returnTypeFixed="true"/>
+                <expression xmi:type="expression:Expression" xmi:id="_o-WmgZRdEe6DRpmUKklzdQ" name="bezbednost.projekat.2023@gmail.com" content="bezbednost.projekat.2023@gmail.com" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_o-WmgpRdEe6DRpmUKklzdQ" key="password">
-                <expression xmi:type="expression:Expression" xmi:id="_o-Wmg5RdEe6DRpmUKklzdQ" content="" returnTypeFixed="true"/>
+                <expression xmi:type="expression:Expression" xmi:id="_o-Wmg5RdEe6DRpmUKklzdQ" name="newScript()" content="'qjsc ppks kzjq zlqt'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_o-WmhJRdEe6DRpmUKklzdQ" key="from">
-                <expression xmi:type="expression:Expression" xmi:id="_o-WmhZRdEe6DRpmUKklzdQ" name="agency@gmail.com" content="agency@gmail.com" returnTypeFixed="true"/>
+                <expression xmi:type="expression:Expression" xmi:id="_o-WmhZRdEe6DRpmUKklzdQ" name="bezbednost.projekat.2023@gmail.com" content="bezbednost.projekat.2023@gmail.com" returnTypeFixed="true"/>
               </parameters>
               <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_o-WmhpRdEe6DRpmUKklzdQ" key="returnPath">
                 <expression xmi:type="expression:Expression" xmi:id="_o-Wmh5RdEe6DRpmUKklzdQ" content="" returnTypeFixed="true"/>
@@ -727,37 +760,120 @@
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_9dqC4o4gEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_9dqC4Y4gEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_9dqC444gEe6oJNYCkEJN7w" name="" content="" returnTypeFixed="true"/>
-          <operations xmi:type="expression:Operation" xmi:id="_olcbm5IKEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_olcbnJIKEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_olcbnZIKEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <connectors xmi:type="process:Connector" xmi:id="_vb9ksLFJEe6UsoUGUy9z-Q" name="Create Service Offer" definitionId="document-templating" event="ON_FINISH" definitionVersion="1.0.1">
+            <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_vb9ksbFJEe6UsoUGUy9z-Q" definitionId="document-templating" version="1.0.1" modelVersion="8">
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_vb9ksrFJEe6UsoUGUy9z-Q" key="documentInput">
+                <expression xmi:type="expression:Expression" xmi:id="_vb9ks7FJEe6UsoUGUy9z-Q" name="serviceOfferTemplate3" content="serviceOfferTemplate3" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
+                  <referencedElements xmi:type="process:Document" xmi:id="_XFaSwLFYEe668JIpnBNYLQ" name="serviceOfferTemplate3"/>
+                </expression>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_vb9ktbFJEe6UsoUGUy9z-Q" key="replacements">
+                <expression xmi:type="expression:TableExpression" xmi:id="_vb9ktrFJEe6UsoUGUy9z-Q">
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_vb9kt7FJEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_vb9kuLFJEe6UsoUGUy9z-Q" name="agencyAddress" content="agencyAddress" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_vb9kubFJEe6UsoUGUy9z-Q" name="newScript()" content="'Agencijina Ulica, 15, Novi Sad'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT"/>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_vb9kurFJEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_vb9ku7FJEe6UsoUGUy9z-Q" name="agencyMail" content="agencyMail" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_vb9kvLFJEe6UsoUGUy9z-Q" name="newScript()" content="'bezbednost.projekat.2023@gmail.com'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT"/>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFkLFKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFkbFKEe6UsoUGUy9z-Q" name="agencyPhoneNumber" content="agencyPhoneNumber" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFkrFKEe6UsoUGUy9z-Q" name="newScript()" content="'+3816035659896'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT"/>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFk7FKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFlLFKEe6UsoUGUy9z-Q" name="governmentAdministrationLevel" content="governmentAdministrationLevel" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFlbFKEe6UsoUGUy9z-Q" name="newScript()" content="government.administrationLevel" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8LFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                    </expressions>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFlrFKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFl7FKEe6UsoUGUy9z-Q" name="governmentAddress" content="governmentAddress" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFmLFKEe6UsoUGUy9z-Q" name="newScript()" content="government.location" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8bFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                    </expressions>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFmbFKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFmrFKEe6UsoUGUy9z-Q" name="governmentMail" content="governmentMail" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFm7FKEe6UsoUGUy9z-Q" name="newScript()" content="governmentEmail" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="process:Data" xmi:id="_VFYAkLFLEe6UsoUGUy9z-Q" name="governmentEmail" dataType="_pI2MJ44DEe6oJNYCkEJN7w"/>
+                    </expressions>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFnLFKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFnbFKEe6UsoUGUy9z-Q" name="governmentPhoneNumber" content="governmentPhoneNumber" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFnrFKEe6UsoUGUy9z-Q" name="newScript()" content="'+381658989583'" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT"/>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpFn7FKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFoLFKEe6UsoUGUy9z-Q" name="todayDate" content="todayDate" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpFobFKEe6UsoUGUy9z-Q" name="newScript()" content="import java.time.LocalDate&#xD;&#xA;import java.time.format.DateTimeFormatter&#xD;&#xA;&#xD;&#xA;// Get today's date&#xD;&#xA;def today = LocalDate.now()&#xD;&#xA;&#xD;&#xA;// Format the date if needed (optional)&#xD;&#xA;def formattedToday = today.format(DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd&quot;))&#xD;&#xA;&#xD;&#xA;return formattedToday" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT"/>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpsoLFKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpsobFKEe6UsoUGUy9z-Q" name="agencyManagerName" content="agencyManagerName" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpsorFKEe6UsoUGUy9z-Q" name="newScript()" content="apiAccessor.getIdentityAPI().getUser(taskAssigneeId).getFirstName()" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="expression:Expression" xmi:id="_VFYAkbFLEe6UsoUGUy9z-Q" name="apiAccessor" content="apiAccessor" type="TYPE_ENGINE_CONSTANT" returnType="org.bonitasoft.engine.api.APIAccessor"/>
+                      <referencedElements xmi:type="expression:Expression" xmi:id="_VFYAkrFLEe6UsoUGUy9z-Q" name="taskAssigneeId" content="taskAssigneeId" type="TYPE_ENGINE_CONSTANT" returnType="java.lang.Long"/>
+                    </expressions>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_urpso7FKEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpspLFKEe6UsoUGUy9z-Q" name="agencyManagerSurname" content="agencyManagerSurname" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_urpspbFKEe6UsoUGUy9z-Q" name="newScript()" content="apiAccessor.getIdentityAPI().getUser(taskAssigneeId).getLastName()" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="expression:Expression" xmi:id="_VFYnoLFLEe6UsoUGUy9z-Q" name="apiAccessor" content="apiAccessor" type="TYPE_ENGINE_CONSTANT" returnType="org.bonitasoft.engine.api.APIAccessor"/>
+                      <referencedElements xmi:type="expression:Expression" xmi:id="_VFYnobFLEe6UsoUGUy9z-Q" name="taskAssigneeId" content="taskAssigneeId" type="TYPE_ENGINE_CONSTANT" returnType="java.lang.Long"/>
+                    </expressions>
+                  </expressions>
+                  <expressions xmi:type="expression:ListExpression" xmi:id="_p0l6QLFOEe6UsoUGUy9z-Q">
+                    <expressions xmi:type="expression:Expression" xmi:id="_p0l6QbFOEe6UsoUGUy9z-Q" name="governmentName" content="governmentName" returnTypeFixed="true"/>
+                    <expressions xmi:type="expression:Expression" xmi:id="_p0l6QrFOEe6UsoUGUy9z-Q" name="newScript()" content="government.administrationName" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_p0l6Q7FOEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                    </expressions>
+                  </expressions>
+                </expression>
+              </parameters>
+              <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_vb9kvbFJEe6UsoUGUy9z-Q" key="outputFileName">
+                <expression xmi:type="expression:Expression" xmi:id="_vb9kvrFJEe6UsoUGUy9z-Q" name="ServiceOfferDocument.docx" content="ServiceOfferDocument.docx" returnTypeFixed="true"/>
+              </parameters>
+            </configuration>
+            <outputs xmi:type="expression:Operation" xmi:id="_vb9kv7FJEe6UsoUGUy9z-Q">
+              <leftOperand xmi:type="expression:Expression" xmi:id="_vb9kwLFJEe6UsoUGUy9z-Q" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE">
+                <referencedElements xmi:type="process:Document" xmi:id="_vb9kwbFJEe6UsoUGUy9z-Q" name="serviceOfferOutput"/>
+              </leftOperand>
+              <rightOperand xmi:type="expression:Expression" xmi:id="_vb9kwrFJEe6UsoUGUy9z-Q" name="document" content="document" type="CONNECTOR_OUTPUT_TYPE" returnType="org.bonitasoft.engine.bpm.document.DocumentValue">
+                <referencedElements xmi:type="definition:Output" xmi:id="_vb9kw7FJEe6UsoUGUy9z-Q" name="document" type="org.bonitasoft.engine.bpm.document.DocumentValue"/>
+              </rightOperand>
+              <operator xmi:type="expression:Operator" xmi:id="_vb9kxLFJEe6UsoUGUy9z-Q" type="DOCUMENT_CREATE_UPDATE"/>
+            </outputs>
+          </connectors>
+          <operations xmi:type="expression:Operation" xmi:id="_Co94C7E9Ee6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_Co94DLE9Ee6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Co94DbE9Ee6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_olcbnpIKEe6Jgs8Mfcywvw" name="serviceOfferInput.totalPrice" content="serviceOfferInput?.totalPrice" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_olcbn5IKEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_Co94DrE9Ee6UsoUGUy9z-Q" name="serviceOfferInput.totalPrice" content="def totalPrice = 0&#xD;&#xA;&#xD;&#xA;// For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each { currentServiceOfferItemInput ->&#xD;&#xA;&#x9;totalPrice += (currentServiceOfferItemInput.price ?: 0) * 12&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;return totalPrice&#xD;&#xA;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Double">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_MAQVgLFTEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_olcboJIKEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setTotalPrice">
+            <operator xmi:type="expression:Operator" xmi:id="_Co94ELE9Ee6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setTotalPrice">
               <inputTypes>java.lang.Double</inputTypes>
             </operator>
           </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_olcboZIKEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_olcbopIKEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_olcbo5IKEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <operations xmi:type="expression:Operation" xmi:id="_Co94EbE9Ee6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_Co94ErE9Ee6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Co94E7E9Ee6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_olcbpJIKEe6Jgs8Mfcywvw" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = serviceOffer.serviceOfferItems.find { it.persistenceId.toString() == currentServiceOfferItemInput.persistenceId_string} ?: new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = currentServiceOfferItemInput.yearlyPrice&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_olcbpZIKEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_olcbppIKEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_Co94FLE9Ee6UsoUGUy9z-Q" name="serviceOfferInput.serviceOfferItems" content="def serviceOfferItemList = []&#xD;&#xA;//For each item collected in multiple input&#xD;&#xA;serviceOfferInput?.serviceOfferItems.each{&#xD;&#xA;&#x9;//Add ServiceOfferItem instance&#xD;&#xA;&#x9;serviceOfferItemList.add({ currentServiceOfferItemInput ->&#xD;&#xA;&#x9;&#x9;def serviceOfferItemVar = serviceOffer.serviceOfferItems.find { it.persistenceId.toString() == currentServiceOfferItemInput.persistenceId_string} ?: new rs.wepublishlaws.model.ServiceOfferItem()&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.name = currentServiceOfferItemInput.name&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.price = currentServiceOfferItemInput.price&#xD;&#xA;&#x9;&#x9;serviceOfferItemVar.yearlyPrice = (currentServiceOfferItemInput.price * 12).toString()&#xD;&#xA;&#x9;&#x9;return serviceOfferItemVar&#xD;&#xA;&#x9;}(it))&#xD;&#xA;}&#xD;&#xA;return serviceOfferItemList" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_Kqp0gLFTEe6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Kqp0gbFTEe6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_olcbp5IKEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setServiceOfferItems">
+            <operator xmi:type="expression:Operator" xmi:id="_Co94F7E9Ee6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setServiceOfferItems">
               <inputTypes>java.util.List</inputTypes>
             </operator>
           </operations>
-          <operations xmi:type="expression:Operation" xmi:id="_olcbqJIKEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_olcbqZIKEe6Jgs8Mfcywvw" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_olcbqpIKEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
+          <operations xmi:type="expression:Operation" xmi:id="_Co94GLE9Ee6UsoUGUy9z-Q">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_Co94GbE9Ee6UsoUGUy9z-Q" name="serviceOffer" content="serviceOffer" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.ServiceOffer">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Co94GrE9Ee6UsoUGUy9z-Q" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
             </leftOperand>
-            <rightOperand xmi:type="expression:Expression" xmi:id="_olcbq5IKEe6Jgs8Mfcywvw" name="serviceOfferInput.isApproved" content="serviceOfferInput?.isApproved" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean">
-              <referencedElements xmi:type="process:ContractInput" xmi:id="_olcbrJIKEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_Co94G7E9Ee6UsoUGUy9z-Q" name="serviceOfferInput.isApproved" content="serviceOfferInput?.isApproved" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_Co94HLE9Ee6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" createMode="false"/>
             </rightOperand>
-            <operator xmi:type="expression:Operator" xmi:id="_olcbrZIKEe6Jgs8Mfcywvw" type="JAVA_METHOD" expression="setIsApproved">
+            <operator xmi:type="expression:Operator" xmi:id="_Co94HbE9Ee6UsoUGUy9z-Q" type="JAVA_METHOD" expression="setIsApproved">
               <inputTypes>java.lang.Boolean</inputTypes>
             </operator>
           </operations>
@@ -767,26 +883,26 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_9dqC6I4gEe6oJNYCkEJN7w" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_9dqC544gEe6oJNYCkEJN7w" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="__C2v2ZB1Ee6idrAe4Z9Fcw">
-            <targetForm xmi:type="expression:Expression" xmi:id="_rB4BwJIKEe6Jgs8Mfcywvw" name="approveServiceOfferForm" content="de80a939-34ba-4635-bef0-c53eff1c5028" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_VUKPALFBEe6UsoUGUy9z-Q" name="approveServiceOfferForm" content="de80a939-34ba-4635-bef0-c53eff1c5028" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="__C2v2JB1Ee6idrAe4Z9Fcw">
-            <inputs xmi:type="process:ContractInput" xmi:id="_olcbkJIKEe6Jgs8Mfcywvw" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer" createMode="false">
-              <inputs xmi:type="process:ContractInput" xmi:id="_olcbkZIKEe6Jgs8Mfcywvw" name="totalPrice" type="DECIMAL" createMode="false"/>
-              <inputs xmi:type="process:ContractInput" xmi:id="_olcbkpIKEe6Jgs8Mfcywvw" name="serviceOfferItems" type="COMPLEX" multiple="true" createMode="false">
-                <inputs xmi:type="process:ContractInput" xmi:id="_olcbk5IKEe6Jgs8Mfcywvw" name="persistenceId_string" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_olcblJIKEe6Jgs8Mfcywvw" name="name" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_olcblZIKEe6Jgs8Mfcywvw" name="price" type="DECIMAL" createMode="false"/>
-                <inputs xmi:type="process:ContractInput" xmi:id="_olcblpIKEe6Jgs8Mfcywvw" name="yearlyPrice" createMode="false"/>
+            <inputs xmi:type="process:ContractInput" xmi:id="_Co94ALE9Ee6UsoUGUy9z-Q" name="serviceOfferInput" type="COMPLEX" dataReference="serviceOffer" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_Co94AbE9Ee6UsoUGUy9z-Q" name="totalPrice" type="DECIMAL" createMode="false"/>
+              <inputs xmi:type="process:ContractInput" xmi:id="_Co94ArE9Ee6UsoUGUy9z-Q" name="serviceOfferItems" type="COMPLEX" multiple="true" createMode="false">
+                <inputs xmi:type="process:ContractInput" xmi:id="_Co94A7E9Ee6UsoUGUy9z-Q" name="persistenceId_string" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_Co94BLE9Ee6UsoUGUy9z-Q" name="name" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_Co94BbE9Ee6UsoUGUy9z-Q" name="price" type="DECIMAL" createMode="false"/>
+                <inputs xmi:type="process:ContractInput" xmi:id="_Co94BrE9Ee6UsoUGUy9z-Q" name="yearlyPrice" createMode="false"/>
               </inputs>
-              <inputs xmi:type="process:ContractInput" xmi:id="_olcbl5IKEe6Jgs8Mfcywvw" name="isApproved" type="BOOLEAN" createMode="false"/>
+              <inputs xmi:type="process:ContractInput" xmi:id="_Co94B7E9Ee6UsoUGUy9z-Q" name="isApproved" type="BOOLEAN" createMode="false"/>
             </inputs>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_olcbmJIKEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_Co94CLE9Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.name.flatten().every{it!=null}" errorMessage="name is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_name">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_olcbmZIKEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_Co94CbE9Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.price.flatten().every{it!=null}" errorMessage="price is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_price">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
-            <constraints xmi:type="process:ContractConstraint" xmi:id="_olcbmpIKEe6Jgs8Mfcywvw" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
+            <constraints xmi:type="process:ContractConstraint" xmi:id="_Co94CrE9Ee6UsoUGUy9z-Q" expression="serviceOfferInput?.serviceOfferItems?.yearlyPrice.flatten().every{it!=null}" errorMessage="yearlyPrice is mandatory for ServiceOfferItem" name="mandatory_serviceOfferInput_serviceOfferItems_yearlyPrice">
               <inputNames>serviceOfferInput</inputNames>
             </constraints>
           </contract>
@@ -894,7 +1010,7 @@
             <condition xmi:type="expression:Expression" xmi:id="_ek_DUI7VEe6Zct0Q5EMB3g" name="15 Days 00:00:00" content="1296000000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
           </BoundaryIntermediateEvents>
           <formMapping xmi:type="process:FormMapping" xmi:id="_YZWAeo7VEe6Zct0Q5EMB3g">
-            <targetForm xmi:type="expression:Expression" xmi:id="_kluvgbDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_LGNHEbFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_YZWAeY7VEe6Zct0Q5EMB3g"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_YZWAfI7VEe6Zct0Q5EMB3g" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -940,35 +1056,6 @@
       <data xmi:type="process:Data" xmi:id="_I1EJYJB5Ee6idrAe4Z9Fcw" name="governmentEmail" dataType="_pI2MJ44DEe6oJNYCkEJN7w">
         <defaultValue xmi:type="expression:Expression" xmi:id="_I1EJYZB5Ee6idrAe4Z9Fcw" content=""/>
       </data>
-      <connectors xmi:type="process:Connector" xmi:id="_lSeaYLDUEe6mWJ9kDPOC8A" name="Create service offer" definitionId="document-templating" event="ON_ENTER" definitionVersion="1.0.1">
-        <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_lSeaYbDUEe6mWJ9kDPOC8A" definitionId="document-templating" version="1.0.1" modelVersion="8">
-          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaYrDUEe6mWJ9kDPOC8A" key="documentInput">
-            <expression xmi:type="expression:Expression" xmi:id="_lSeaY7DUEe6mWJ9kDPOC8A" name="serviceOfferTemplate" content="serviceOfferTemplate" type="DOCUMENT_REF_TYPE" returnTypeFixed="true">
-              <referencedElements xmi:type="process:Document" xmi:id="_lSeaZLDUEe6mWJ9kDPOC8A" name="serviceOfferTemplate"/>
-            </expression>
-          </parameters>
-          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaZbDUEe6mWJ9kDPOC8A" key="replacements">
-            <expression xmi:type="expression:TableExpression" xmi:id="_lSeaZrDUEe6mWJ9kDPOC8A">
-              <expressions xmi:type="expression:ListExpression" xmi:id="_oj2c0LDaEe6mWJ9kDPOC8A">
-                <expressions xmi:type="expression:Expression" xmi:id="_oj2c0bDaEe6mWJ9kDPOC8A" name="agencyAddress" content="agencyAddress" returnTypeFixed="true"/>
-                <expressions xmi:type="expression:Expression" xmi:id="_oj2c0rDaEe6mWJ9kDPOC8A" name="Test Address" content="Test Address"/>
-              </expressions>
-            </expression>
-          </parameters>
-          <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_lSeaarDUEe6mWJ9kDPOC8A" key="outputFileName">
-            <expression xmi:type="expression:Expression" xmi:id="_lSeaa7DUEe6mWJ9kDPOC8A" name="ServiceOfferDocument.docx" content="ServiceOfferDocument.docx" returnTypeFixed="true"/>
-          </parameters>
-        </configuration>
-        <outputs xmi:type="expression:Operation" xmi:id="_lSeabLDUEe6mWJ9kDPOC8A">
-          <leftOperand xmi:type="expression:Expression" xmi:id="_lSeabbDUEe6mWJ9kDPOC8A" name="serviceOfferOutput" content="serviceOfferOutput" type="DOCUMENT_REF_TYPE">
-            <referencedElements xmi:type="process:Document" xmi:id="_rcFc8LDUEe6mWJ9kDPOC8A" name="serviceOfferOutput"/>
-          </leftOperand>
-          <rightOperand xmi:type="expression:Expression" xmi:id="_lSeabrDUEe6mWJ9kDPOC8A" name="document" content="document" type="CONNECTOR_OUTPUT_TYPE" returnType="org.bonitasoft.engine.bpm.document.DocumentValue">
-            <referencedElements xmi:type="definition:Output" xmi:id="_lSeab7DUEe6mWJ9kDPOC8A" name="document" type="org.bonitasoft.engine.bpm.document.DocumentValue"/>
-          </rightOperand>
-          <operator xmi:type="expression:Operator" xmi:id="_lSeacLDUEe6mWJ9kDPOC8A" type="DOCUMENT_CREATE_UPDATE"/>
-        </outputs>
-      </connectors>
       <formMapping xmi:type="process:FormMapping" xmi:id="_pI1lFI4DEe6oJNYCkEJN7w">
         <targetForm xmi:type="expression:Expression" xmi:id="_6e_UQJOwEe6M7_Eqh-p1Tw" name="startGovernmentRegistrationForm" content="ec002072-c690-4099-853f-035fc12742c1" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
@@ -1059,7 +1146,7 @@
           <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_xWWeQJIPEe6Jgs8Mfcywvw" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer"/>
         </condition>
       </connections>
-      <connections xmi:type="process:SequenceFlow" xmi:id="_c54MIJRWEe6BePktufZAHw" target="_o-WmcJRdEe6DRpmUKklzdQ" source="_Zz9kEJRWEe6BePktufZAHw">
+      <connections xmi:type="process:SequenceFlow" xmi:id="_c54MIJRWEe6BePktufZAHw" target="_xRwmgLE6Ee6UsoUGUy9z-Q" source="_Zz9kEJRWEe6BePktufZAHw">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_c54MIZRWEe6BePktufZAHw"/>
         <condition xmi:type="expression:Expression" xmi:id="_c54MIpRWEe6BePktufZAHw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
@@ -1067,7 +1154,7 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_uhuzoZRWEe6BePktufZAHw"/>
         <condition xmi:type="expression:Expression" xmi:id="_uhuzopRWEe6BePktufZAHw" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <connections xmi:type="process:SequenceFlow" xmi:id="_vyB5sJRdEe6DRpmUKklzdQ" target="_Jel6oI4gEe6oJNYCkEJN7w" source="_o-WmcJRdEe6DRpmUKklzdQ">
+      <connections xmi:type="process:SequenceFlow" xmi:id="_vyB5sJRdEe6DRpmUKklzdQ" target="_Jel6oI4gEe6oJNYCkEJN7w" source="_xRwmgLE6Ee6UsoUGUy9z-Q">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_vyJ1gJRdEe6DRpmUKklzdQ"/>
         <condition xmi:type="expression:Expression" xmi:id="_vyJ1gZRdEe6DRpmUKklzdQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
@@ -1081,10 +1168,15 @@
         <url xmi:type="expression:Expression" xmi:id="_U6T5IrDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
         <initialMultipleContent xmi:type="expression:Expression" xmi:id="_U6T5I7DUEe6mWJ9kDPOC8A" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
       </documents>
-      <documents xmi:type="process:Document" xmi:id="_XZ-ZgLDUEe6mWJ9kDPOC8A" name="serviceOfferTemplate" defaultValueIdOfDocumentStore="ServiceOfferTemplate.docx" documentType="INTERNAL">
-        <mimeType xmi:type="expression:Expression" xmi:id="_XZ-ZgbDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
-        <url xmi:type="expression:Expression" xmi:id="_XZ-ZgrDUEe6mWJ9kDPOC8A" name="" content="" returnTypeFixed="true"/>
-        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_XZ-Zg7DUEe6mWJ9kDPOC8A" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
+      <documents xmi:type="process:Document" xmi:id="_UVtLQLFYEe668JIpnBNYLQ" name="serviceOfferTemplate3" defaultValueIdOfDocumentStore="ServiceOfferTemplate3.docx" documentType="INTERNAL">
+        <mimeType xmi:type="expression:Expression" xmi:id="_UVtLQbFYEe668JIpnBNYLQ" name="" content="" returnTypeFixed="true"/>
+        <url xmi:type="expression:Expression" xmi:id="_UVtLQrFYEe668JIpnBNYLQ" name="" content="" returnTypeFixed="true"/>
+        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_UVtLQ7FYEe668JIpnBNYLQ" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
+      </documents>
+      <documents xmi:type="process:Document" xmi:id="_iJ7hYLFeEe668JIpnBNYLQ" name="serviceOfferOutputPDF">
+        <mimeType xmi:type="expression:Expression" xmi:id="_iJ7hYbFeEe668JIpnBNYLQ" name="" content="" returnTypeFixed="true"/>
+        <url xmi:type="expression:Expression" xmi:id="_iJ7hYrFeEe668JIpnBNYLQ" name="" content="" returnTypeFixed="true"/>
+        <initialMultipleContent xmi:type="expression:Expression" xmi:id="_iJ7hY7FeEe668JIpnBNYLQ" name="" content="" type="TYPE_READ_ONLY_SCRIPT" returnType="java.util.List" returnTypeFixed="true"/>
       </documents>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_pI2ME44DEe6oJNYCkEJN7w">
         <name xmi:type="expression:Expression" xmi:id="_pI2MFI4DEe6oJNYCkEJN7w" content="" returnTypeFixed="true"/>
@@ -1203,14 +1295,14 @@
         <condition xmi:type="expression:Expression" xmi:id="_FLoOIJRWEe6BePktufZAHw" name="12:00:00" content="43200000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="_iwz_wJRVEe6BePktufZAHw">
-        <targetForm xmi:type="expression:Expression" xmi:id="_jeQKELDcEe6mWJ9kDPOC8A" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_LKuasLFeEe668JIpnBNYLQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_iwz_wpRVEe6BePktufZAHw">
         <targetForm xmi:type="expression:Expression" xmi:id="_iwz_w5RVEe6BePktufZAHw" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </overviewFormMapping>
       <connections xmi:type="process:SequenceFlow" xmi:id="_rWLTEJRVEe6BePktufZAHw" name="Employee Available" target="_1xKEMJRVEe6BePktufZAHw" source="_rWI20JRVEe6BePktufZAHw">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_rWLTEZRVEe6BePktufZAHw"/>
-        <condition xmi:type="expression:Expression" xmi:id="_rWLTEpRVEe6BePktufZAHw" name="newScript()" content="1 == 1" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+        <condition xmi:type="expression:Expression" xmi:id="_rWLTEpRVEe6BePktufZAHw" name="newScript()" content="true" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
       <connections xmi:type="process:SequenceFlow" xmi:id="_rWL6IJRVEe6BePktufZAHw" name="No Available Employee" target="_rWKE8JRVEe6BePktufZAHw" source="_rWI20JRVEe6BePktufZAHw" isDefault="true">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_rWL6IZRVEe6BePktufZAHw"/>
@@ -1343,9 +1435,9 @@
               <children xmi:type="notation:DecorationNode" xmi:id="_Zz-LIpRWEe6BePktufZAHw" type="5093" element="_Zz9kEJRWEe6BePktufZAHw"/>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Zz-LIZRWEe6BePktufZAHw" x="117" y="132" width="154" height="77"/>
             </children>
-            <children xmi:type="notation:Shape" xmi:id="_o-X0kJRdEe6DRpmUKklzdQ" type="3028" element="_o-WmcJRdEe6DRpmUKklzdQ" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
-              <children xmi:type="notation:DecorationNode" xmi:id="_o-X0kZRdEe6DRpmUKklzdQ" type="5018" element="_o-WmcJRdEe6DRpmUKklzdQ"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_o-X0kpRdEe6DRpmUKklzdQ" x="326" y="132" width="144" height="72"/>
+            <children xmi:type="notation:Shape" xmi:id="_xRxNkbE6Ee6UsoUGUy9z-Q" type="3028" element="_xRwmgLE6Ee6UsoUGUy9z-Q" fontName="Segoe UI" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_xRxNk7E6Ee6UsoUGUy9z-Q" type="5018"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xRxNkrE6Ee6UsoUGUy9z-Q" x="324" y="132" width="144" height="72"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_S5jLcY4bEe6oJNYCkEJN7w"/>
@@ -1475,7 +1567,7 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_b-S6tI4hEe6oJNYCkEJN7w" y="-10"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_b-S6sY4hEe6oJNYCkEJN7w" fontName="Segoe UI"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_b-S6so4hEe6oJNYCkEJN7w" points="[62, -1, -109, 573]$[168, -1, -3, 573]$[168, -544, -3, 30]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_b-S6so4hEe6oJNYCkEJN7w" points="[99, -2, -36, 663]$[150, -2, 15, 663]$[150, -635, 15, 30]"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_wCBuwI4hEe6oJNYCkEJN7w" type="4001" element="_wCBHt44hEe6oJNYCkEJN7w" source="_obCvTY4hEe6oJNYCkEJN7w" target="_wd5LYI4hEe6oJNYCkEJN7w" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_wCBuw44hEe6oJNYCkEJN7w" type="6001" element="_wCBHt44hEe6oJNYCkEJN7w">
@@ -1638,7 +1730,7 @@
       <styles xmi:type="notation:FontStyle" xmi:id="__gjhsZRVEe6BePktufZAHw" fontName="Segoe UI"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__gjhspRVEe6BePktufZAHw" points="[-15, -2, 177, -97]$[-192, -2, 0, -97]$[-192, 74, 0, -21]"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_c54MI5RWEe6BePktufZAHw" type="4001" element="_c54MIJRWEe6BePktufZAHw" source="_Zz-LIJRWEe6BePktufZAHw" target="_o-X0kJRdEe6DRpmUKklzdQ" roundedBendpointsRadius="10" routing="Rectilinear">
+    <edges xmi:type="notation:Connector" xmi:id="_c54MI5RWEe6BePktufZAHw" type="4001" element="_c54MIJRWEe6BePktufZAHw" source="_Zz-LIJRWEe6BePktufZAHw" target="_xRxNkbE6Ee6UsoUGUy9z-Q" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_c54MJpRWEe6BePktufZAHw" type="6001" element="_c54MIJRWEe6BePktufZAHw">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_c54MJ5RWEe6BePktufZAHw" y="-10"/>
       </children>
@@ -1656,7 +1748,7 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uhwBwJRWEe6BePktufZAHw" id="(1.0,0.48333333333333334)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uhwBwZRWEe6BePktufZAHw" id="(0.43333333333333335,0.03333333333333333)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_vyTmgJRdEe6DRpmUKklzdQ" type="4001" element="_vyB5sJRdEe6DRpmUKklzdQ" source="_o-X0kJRdEe6DRpmUKklzdQ" target="_JemhsI4gEe6oJNYCkEJN7w" roundedBendpointsRadius="10" routing="Rectilinear">
+    <edges xmi:type="notation:Connector" xmi:id="_vyTmgJRdEe6DRpmUKklzdQ" type="4001" element="_vyB5sJRdEe6DRpmUKklzdQ" source="_xRxNkbE6Ee6UsoUGUy9z-Q" target="_JemhsI4gEe6oJNYCkEJN7w" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_vyU0oJRdEe6DRpmUKklzdQ" type="6001" element="_vyB5sJRdEe6DRpmUKklzdQ">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_vyU0oZRdEe6DRpmUKklzdQ" y="-10"/>
       </children>
