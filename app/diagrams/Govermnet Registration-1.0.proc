@@ -13,8 +13,8 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_pI1lCY4DEe6oJNYCkEJN7w" name="Fill the registration form" content="Fill the registration form" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_pI1lCo4DEe6oJNYCkEJN7w" name="Goverment registered" content="Goverment registered" returnTypeFixed="true"/>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIoJICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIoZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIopICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIoZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIopICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCIo5ICEe6Jgs8Mfcywvw" name="governmentInput.administrationName" content="governmentInput?.administrationName" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCIpJICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -24,8 +24,8 @@
             </operator>
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIppICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIp5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIqJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIp5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIqJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCIqZICEe6Jgs8Mfcywvw" name="governmentInput.administrationLevel" content="governmentInput?.administrationLevel" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCIqpICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -35,8 +35,8 @@
             </operator>
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIrJICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIrZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIrpICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIrZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIrpICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCIr5ICEe6Jgs8Mfcywvw" name="governmentInput.location" content="governmentInput?.location" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCIsJICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -46,8 +46,8 @@
             </operator>
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIspICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIs5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCItJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIs5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCItJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCItZICEe6Jgs8Mfcywvw" name="governmentInput.postalCode" content="governmentInput?.postalCode" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCItpICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -57,8 +57,8 @@
             </operator>
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIuJICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIuZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIupICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIuZICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIupICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCIu5ICEe6Jgs8Mfcywvw" name="governmentInput.numberOfUsers" content="governmentInput?.numberOfUsers" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Integer">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCIvJICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -68,8 +68,8 @@
             </operator>
           </operations>
           <operations xmi:type="expression:Operation" xmi:id="_5YCIvpICEe6Jgs8Mfcywvw">
-            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIv5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIwJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+            <leftOperand xmi:type="expression:Expression" xmi:id="_5YCIv5ICEe6Jgs8Mfcywvw" name="government" content="government" type="TYPE_VARIABLE" returnType="rs.wepublishlaws.model2.Government">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_5YCIwJICEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_5YCIwZICEe6Jgs8Mfcywvw" name="governmentInput.mustReviewLaws" content="governmentInput?.mustReviewLaws" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean">
               <referencedElements xmi:type="process:ContractInput" xmi:id="_5YCIwpICEe6Jgs8Mfcywvw" name="governmentInput" type="COMPLEX"/>
@@ -488,7 +488,7 @@
               <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_mSr2Po7SEe6Zct0Q5EMB3g" name="contract" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Contract"/>
             </leftOperand>
             <rightOperand xmi:type="expression:Expression" xmi:id="_mSr2P47SEe6Zct0Q5EMB3g" name="governmentFromProcess" content="/*/Retrieve aggregated Government using its DAO and persistenceId&#xD;&#xA;def governmentVar = governmentDAO.findByPersistenceId(contractInput?.government?.persistenceId_string?.trim() ? contractInput.government.persistenceId_string.toLong() : null)&#xD;&#xA;if (!governmentVar) {&#xD;&#xA;&#x9;if (contractInput?.government?.persistenceId_string?.trim() ? contractInput.government.persistenceId_string.toLong() : null) {&#xD;&#xA;&#x9;&#x9;throw new IllegalArgumentException(&quot;The aggregated reference of type `Government` with the persistence id &quot; + contractInput?.government?.persistenceId_string?.trim() ? contractInput.government.persistenceId_string.toLong() : null + &quot; has not been found.&quot;)&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;return null&#xD;&#xA;}&#xD;&#xA;return governmentVar*/&#xD;&#xA;government" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="rs.wepublishlaws.model.Government">
-              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_7pmPsJIPEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_7pmPsJIPEe6Jgs8Mfcywvw" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
             </rightOperand>
             <operator xmi:type="expression:Operator" xmi:id="_mSr2Qo7SEe6Zct0Q5EMB3g" type="JAVA_METHOD" expression="setGovernment">
               <inputTypes>rs.wepublishlaws.model.Government</inputTypes>
@@ -784,13 +784,13 @@
                   <expressions xmi:type="expression:ListExpression" xmi:id="_urpFk7FKEe6UsoUGUy9z-Q">
                     <expressions xmi:type="expression:Expression" xmi:id="_urpFlLFKEe6UsoUGUy9z-Q" name="governmentAdministrationLevel" content="governmentAdministrationLevel" returnTypeFixed="true"/>
                     <expressions xmi:type="expression:Expression" xmi:id="_urpFlbFKEe6UsoUGUy9z-Q" name="newScript()" content="government.administrationLevel" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
-                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8LFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8LFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
                     </expressions>
                   </expressions>
                   <expressions xmi:type="expression:ListExpression" xmi:id="_urpFlrFKEe6UsoUGUy9z-Q">
                     <expressions xmi:type="expression:Expression" xmi:id="_urpFl7FKEe6UsoUGUy9z-Q" name="governmentAddress" content="governmentAddress" returnTypeFixed="true"/>
                     <expressions xmi:type="expression:Expression" xmi:id="_urpFmLFKEe6UsoUGUy9z-Q" name="newScript()" content="government.location" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
-                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8bFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_8WfE8bFKEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
                     </expressions>
                   </expressions>
                   <expressions xmi:type="expression:ListExpression" xmi:id="_urpFmbFKEe6UsoUGUy9z-Q">
@@ -824,7 +824,7 @@
                   <expressions xmi:type="expression:ListExpression" xmi:id="_p0l6QLFOEe6UsoUGUy9z-Q">
                     <expressions xmi:type="expression:Expression" xmi:id="_p0l6QbFOEe6UsoUGUy9z-Q" name="governmentName" content="governmentName" returnTypeFixed="true"/>
                     <expressions xmi:type="expression:Expression" xmi:id="_p0l6QrFOEe6UsoUGUy9z-Q" name="newScript()" content="government.administrationName" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
-                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_p0l6Q7FOEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government"/>
+                      <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_p0l6Q7FOEe6UsoUGUy9z-Q" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government"/>
                     </expressions>
                   </expressions>
                 </expression>
@@ -1041,7 +1041,7 @@
           <stepSummary xmi:type="expression:Expression" xmi:id="_q6TaM47VEe6Zct0Q5EMB3g" name="" content="" returnTypeFixed="true"/>
         </elements>
       </elements>
-      <data xmi:type="process:BusinessObjectData" xmi:id="_-3TvsI4bEe6oJNYCkEJN7w" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.Government">
+      <data xmi:type="process:BusinessObjectData" xmi:id="_-3TvsI4bEe6oJNYCkEJN7w" name="government" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model2.Government">
         <defaultValue xmi:type="expression:Expression" xmi:id="_Po6rto4cEe6oJNYCkEJN7w" name="" content=""/>
       </data>
       <data xmi:type="process:BusinessObjectData" xmi:id="_hjIRsI4gEe6oJNYCkEJN7w" name="serviceOffer" dataType="_pI2MKo4DEe6oJNYCkEJN7w" className="rs.wepublishlaws.model.ServiceOffer">

@@ -2,7 +2,7 @@
 <organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
   <customUserInfoDefinitions>
     <customUserInfoDefinition>
-      <name>Information1</name>
+      <name>Government</name>
       <description></description>
     </customUserInfoDefinition>
   </customUserInfoDefinitions>
@@ -16,7 +16,7 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
@@ -35,7 +35,7 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
@@ -54,7 +54,7 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
@@ -68,7 +68,7 @@
       <password encrypted="false">2</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
@@ -77,7 +77,7 @@
       <firstName>Government</firstName>
       <lastName>Employee</lastName>
       <jobTitle>Government Employee</jobTitle>
-      <manager>22</manager>
+      <manager>12</manager>
       <personalData>
         <email>test@yopmail.com</email>
       </personalData>
@@ -87,7 +87,7 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
@@ -101,8 +101,8 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
-          <value></value>
+          <name>Government</name>
+          <value>Vlada 1</value>
         </customUserInfoValue>
       </customUserInfoValues>
     </user>
@@ -118,7 +118,7 @@
       <password encrypted="false">1</password>
       <customUserInfoValues>
         <customUserInfoValue>
-          <name>Information1</name>
+          <name>Government</name>
           <value></value>
         </customUserInfoValue>
       </customUserInfoValues>
